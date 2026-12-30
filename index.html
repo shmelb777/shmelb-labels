@@ -396,7 +396,7 @@
     @media (hover: hover) {
       button:hover { background: var(--bg); border-color: var(--line-thin); }
       .style-tile.active:hover { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); filter: brightness(1.06); }
-      .nav-next-btn:hover { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); filter: brightness(1.08); }
+      .copy-cta-btn:hover { background: var(--ok-bg); border-color: var(--ok-bg); color: var(--ok-ink); filter: brightness(1.1); }
       .skip-btn.is-skipped-btn:hover { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); filter: brightness(1.08); }
       #theme-toggle-btn:hover { background: var(--bg); }
       .copy-fav-btn:hover { border-color: var(--accent); color: var(--accent); }
@@ -852,16 +852,10 @@
     }
     .mixer-actions,
     .filter-actions,
-    .page-banner-actions,
     .comment-actions {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 8px;
-    }
-    .page-step-btns {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
       gap: 8px;
     }
     .sec-btn {
@@ -870,72 +864,112 @@
       color: var(--text);
       border-radius: 0;
       padding: 6px 12px;
-      min-block-size: 36px;
+      min-block-size: 38px;
       font-weight: 600;
+      white-space: normal;
+      overflow-wrap: break-word;
+      line-height: 1.25;
     }
     .sec-btn.copied { background: var(--ok-bg); border-color: var(--ok-bg); color: var(--ok-ink); }
     .sec-btn.danger-arm { background: #b82121; border-color: #b82121; color: #fff; }
-    .style-switcher {
-      border: var(--stroke-main) solid var(--line-main);
-      background: var(--surface-2);
-      padding: 10px 12px;
+    .copy-cta-btn {
+      background: var(--ok-bg);
+      border: var(--stroke-main) solid var(--ok-bg);
+      color: var(--ok-ink);
+      border-radius: 0;
+      padding: 9px 16px;
+      min-block-size: 46px;
+      font-size: 13.5px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      white-space: normal;
+      overflow-wrap: break-word;
+      line-height: 1.25;
+      text-align: center;
+    }
+    .copy-cta-btn.copied { filter: brightness(1.15); }
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
+      font-size: 12.5px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .zone-card {
+      border: 2px solid var(--line-main);
+      border-top: 4px solid var(--accent);
+      background: var(--surface);
+      padding: 12px;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 10px;
+      box-shadow: 0 3px 0 rgba(0, 0, 0, 0.08);
     }
-    .style-switcher-head {
+    .zone-head {
       display: flex;
       flex-wrap: wrap;
-      align-items: baseline;
+      align-items: center;
       justify-content: space-between;
-      gap: 6px 12px;
+      gap: 8px 12px;
     }
-    .switcher-title-wrap {
+    .zone-title-wrap {
       display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      gap: 6px 10px;
+      align-items: center;
+      gap: 8px;
       min-width: 0;
     }
-    .switcher-title {
-      font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
-      font-size: 11.5px;
-      font-weight: 800;
-      letter-spacing: 0.03em;
+    .zone-title {
+      margin: 0;
+      font-family: 'Roboto Condensed', 'Arial Narrow', 'Inter', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
       color: var(--text);
-    }
-    .switcher-hint {
-      font-size: 12px;
-      color: var(--muted);
+      line-height: 1.2;
     }
     .switcher-progress {
       font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
       font-size: 11.5px;
-      font-weight: 700;
+      font-weight: 800;
       color: var(--accent);
+      border: 1.5px solid var(--accent);
+      background: var(--surface-2);
+      padding: 4px 8px;
       white-space: nowrap;
+    }
+    .switcher-progress.is-complete {
+      background: var(--ok-bg);
+      border-color: var(--ok-bg);
+      color: var(--ok-ink);
     }
     .style-grid {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 8px;
+      gap: 10px;
     }
     .style-tile {
       display: flex;
       flex-direction: column;
       align-items: stretch;
       justify-content: space-between;
-      gap: 4px;
+      gap: 5px;
       width: 100%;
       min-width: 0;
-      min-block-size: 58px;
-      padding: 9px 10px;
+      min-block-size: 72px;
+      padding: 10px 11px;
       text-align: left;
       white-space: normal;
       overflow-wrap: break-word;
       line-height: 1.25;
-      background: var(--surface);
-      border: var(--stroke-main) solid var(--line-main);
+      background: var(--surface-2);
+      border: 2px solid var(--line-main);
+      box-shadow: 0 2px 0 var(--line-main);
       color: var(--text);
     }
     .tile-top {
@@ -946,108 +980,76 @@
       font-family: 'JetBrains Mono', monospace;
       font-size: 10.5px;
     }
-    .tile-step { color: var(--muted); font-weight: 700; }
-    .tile-state { color: var(--muted); font-weight: 600; text-align: right; }
+    .tile-step { color: var(--muted); font-weight: 700; white-space: nowrap; }
+    .tile-state { color: var(--muted); font-weight: 700; text-align: right; white-space: nowrap; }
     .tile-name {
       font-family: 'Roboto Condensed', 'Arial Narrow', 'Inter', sans-serif;
-      font-size: 15px;
+      font-size: 16px;
       font-weight: 700;
       color: inherit;
+    }
+    .tile-foot {
+      font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--muted);
     }
     .style-tile.active {
       background: var(--accent);
       border-color: var(--accent);
+      box-shadow: 0 2px 0 rgba(0, 0, 0, 0.25);
       color: var(--accent-ink);
     }
     .style-tile.active .tile-step,
-    .style-tile.active .tile-state { color: var(--accent-ink); opacity: 0.92; }
+    .style-tile.active .tile-state,
+    .style-tile.active .tile-foot { color: var(--accent-ink); opacity: 0.95; }
     .style-tile.has-picks:not(.active) {
       border-color: var(--ok-bg);
-      box-shadow: inset 0 -3px 0 var(--ok-bg);
+      box-shadow: 0 2px 0 var(--ok-bg);
+      background: var(--surface);
     }
-    .style-tile.has-picks:not(.active) .tile-state { color: var(--ok-bg); font-weight: 700; }
+    .style-tile.has-picks:not(.active) .tile-state,
+    .style-tile.has-picks:not(.active) .tile-foot { color: var(--ok-bg); }
     .style-tile.is-skipped:not(.active) {
       background: var(--surface-2);
       border-style: dashed;
       border-color: var(--muted);
+      box-shadow: none;
       color: var(--muted);
     }
     .style-tile.is-skipped:not(.active) .tile-name { text-decoration: line-through; }
-    .page-banner {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      padding: 12px;
-      background: var(--surface);
-      border: var(--stroke-main) solid var(--line-main);
-      border-left: 4px solid var(--accent);
-    }
-    .page-banner-top {
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-      min-width: 0;
-    }
-    .page-banner-kicker {
+    .active-sheet-bar {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 8px;
+      justify-content: space-between;
+      gap: 8px 12px;
+      padding-top: 10px;
+      border-top: var(--stroke-thin) solid var(--line-thin);
+    }
+    .active-sheet-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 6px 10px;
+      min-width: 0;
+    }
+    .active-sheet-meta strong {
+      font-family: 'Roboto Condensed', 'Arial Narrow', 'Inter', sans-serif;
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .active-sheet-meta span {
       font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
       font-size: 11px;
       color: var(--muted);
-    }
-    .page-banner-kicker strong { color: var(--accent); font-weight: 700; }
-    .step-dots { display: inline-flex; align-items: center; gap: 4px; }
-    .step-dot {
-      width: 10px;
-      height: 10px;
-      border: 1.5px solid var(--line-main);
-      background: transparent;
-      display: inline-block;
-    }
-    .step-dot.is-done { background: var(--ok-bg); border-color: var(--ok-bg); }
-    .step-dot.is-skipped { background: var(--muted); border-color: var(--muted); border-style: dashed; }
-    .step-dot.is-active { background: var(--accent); border-color: var(--accent); }
-    .page-banner-title {
-      margin: 0;
-      font-family: 'Roboto Condensed', 'Arial Narrow', 'Inter', sans-serif;
-      font-size: 19px;
-      font-weight: 700;
-      color: var(--text);
-    }
-    .page-nav-big {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
-      gap: 8px;
-      width: 100%;
-    }
-    .nav-arrow-btn {
-      width: 100%;
-      min-width: 0;
-      min-block-size: 46px;
-      padding: 9px 12px;
-      font-size: 13.5px;
-      font-weight: 700;
-      white-space: normal;
-      overflow-wrap: break-word;
-      line-height: 1.25;
-      text-align: center;
-      border: var(--stroke-main) solid var(--line-main);
-      background: var(--surface-2);
-      color: var(--text);
-    }
-    .nav-next-btn {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: var(--accent-ink);
     }
     .page-util-row {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 8px;
-      width: 100%;
     }
     .skip-btn,
     #reset-page-btn {
@@ -1056,8 +1058,8 @@
       line-height: 1.25;
     }
     .skip-btn {
-      min-block-size: 42px;
-      padding: 8px 12px;
+      min-block-size: 40px;
+      padding: 7px 12px;
       font-size: 12.5px;
       font-weight: 700;
       border: var(--stroke-thin) solid var(--line-main);
@@ -1078,7 +1080,14 @@
       line-height: 1.4;
     }
     .skip-notice[hidden] { display: none; }
-    .lab-mode-bar { padding: 8px 10px; }
+    .zone-fonts-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 2px;
+    }
     .comment-panel {
       border: var(--stroke-main) solid var(--line-main);
       background: var(--surface-2);
@@ -1086,6 +1095,12 @@
       display: flex;
       flex-direction: column;
       gap: 10px;
+    }
+    .comment-panel-top {
+      border: var(--stroke-thin) solid var(--line-thin);
+      background: var(--surface);
+      padding: 9px 11px;
+      gap: 6px;
     }
     .comment-head {
       display: flex;
@@ -1098,25 +1113,30 @@
       display: flex;
       flex-wrap: wrap;
       align-items: baseline;
-      gap: 8px;
+      gap: 6px 8px;
       min-width: 0;
     }
     .comment-heading {
       font-family: 'Roboto Condensed', 'Arial Narrow', 'Inter', sans-serif;
-      font-size: 15px;
+      font-size: 14.5px;
       font-weight: 700;
       color: var(--text);
     }
+    .comment-panel-top .comment-heading {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 600;
+    }
     .comment-status {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
+      font-size: 10.5px;
       color: var(--muted);
     }
     .comment-panel textarea {
       width: 100%;
-      min-block-size: 82px;
+      min-block-size: 80px;
       resize: vertical;
-      padding: 9px 10px;
+      padding: 8px 10px;
       border: var(--stroke-thin) solid var(--line-main);
       border-radius: 0;
       background: var(--surface);
@@ -1125,9 +1145,12 @@
       font-size: 13.5px;
       line-height: 1.45;
     }
+    .comment-panel-top textarea {
+      min-block-size: 46px;
+      border-color: var(--line-thin);
+      background: var(--surface-2);
+    }
     .comment-panel textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
-    .comment-panel-top { padding: 10px 12px; gap: 6px; }
-    .comment-panel-top textarea { min-block-size: 56px; }
     .comment-actions { justify-content: space-between; }
     .comment-copy-btns {
       display: flex;
@@ -1135,45 +1158,77 @@
       align-items: center;
       gap: 8px;
     }
+    .sticky-dock {
+      position: sticky;
+      bottom: 0;
+      z-index: 20;
+      border-top: 2px solid var(--line-main);
+      background: var(--surface);
+      box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.14);
+      padding: 8px 12px max(8px, env(safe-area-inset-bottom, 0px));
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: 8px;
+      align-items: stretch;
+    }
+    .dock-designs-btn {
+      background: var(--surface-2);
+      border: var(--stroke-main) solid var(--line-main);
+      color: var(--text);
+      border-radius: 0;
+      padding: 9px 12px;
+      min-block-size: 46px;
+      font-size: 13px;
+      font-weight: 700;
+      white-space: normal;
+      overflow-wrap: break-word;
+      line-height: 1.2;
+    }
+    .dock-designs-btn:hover { border-color: var(--accent); color: var(--accent); }
 
     @media (max-width: 960px) {
       .mixer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (pointer: coarse), (max-width: 860px) {
       .mixer-field select { min-block-size: 44px; font-size: 16px; }
-      .comment-panel textarea { min-block-size: 96px; font-size: 16px; }
-      .comment-panel-top textarea { min-block-size: 76px; font-size: 16px; }
-      .style-tile { min-block-size: 62px; padding: 9px; }
-      .nav-arrow-btn { min-block-size: 48px; font-size: 13.5px; padding: 10px 10px; }
-      .skip-btn { min-block-size: 44px; flex: 1 1 200px; }
-      .page-banner button, .filter-actions button, .comment-actions button, .mixer-actions button {
+      .comment-panel textarea { min-block-size: 92px; font-size: 16px; }
+      .comment-panel-top textarea { min-block-size: 56px; font-size: 16px; }
+      .style-tile { min-block-size: 74px; padding: 10px; }
+      .skip-btn, .sec-btn, .copy-cta-btn, .dock-designs-btn { min-block-size: 46px; }
+      .filter-actions button, .comment-actions button, .mixer-actions button {
         min-block-size: 44px;
         min-inline-size: 44px;
       }
-      .lab-bar .ctrl-group { width: 100%; flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; padding: 5px; gap: 6px; }
-      .lab-bar .ctrl-group button { flex-shrink: 0; }
     }
     @media (max-width: 860px) {
+      .stamp-title { padding: 10px 12px; }
+      .stamp-title h1 { font-size: 18px; }
+      .zone-card { padding: 10px; gap: 8px; }
+      .zone-title { font-size: 16px; }
       .style-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .active-sheet-bar { flex-direction: column; align-items: stretch; }
+      .page-util-row {
+        display: grid;
+        grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+        gap: 8px;
+        width: 100%;
+      }
       .filter-actions, .comment-actions, .comment-copy-btns, .mixer-actions {
         width: 100%;
       }
-      .filter-actions .copy-fav-btn, .filter-actions .sec-btn,
-      .comment-copy-btns .copy-fav-btn, .comment-copy-btns .sec-btn,
+      .filter-actions .copy-cta-btn, .filter-actions .sec-btn,
+      .comment-copy-btns .copy-cta-btn, .comment-copy-btns .sec-btn,
       .mixer-actions .copy-fav-btn, .mixer-actions .sec-btn,
-      #skip-page-bottom-btn {
+      #skip-page-bottom-btn, #scroll-top-designs-btn {
         width: 100%;
       }
-      .page-util-row {
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 8px;
+      .sticky-dock {
+        padding: 8px 10px max(8px, env(safe-area-inset-bottom, 0px));
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr);
       }
-      .page-step-btns {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
-        gap: 8px;
-        width: 100%;
+      .dock-designs-btn, .sticky-dock .copy-cta-btn {
+        padding: 8px 10px;
+        font-size: 12.5px;
       }
     }
     @media (max-width: 520px) {
@@ -1204,8 +1259,8 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
         <header class="eskd-head">
           <div class="eskd-stamp">
             <div class="stamp-title">
-              <h1>Шрифтовая лаборатория — shmelb / ШМЕЛЬ</h1>
-              <p>4 независимых листа (#49, #216, #57, #113) × 32 проверенных шрифта с кириллицей. Выбор шрифтов, параметры и комментарий хранятся отдельно для каждого стиля и копируются пачкой.</p>
+              <h1>Выбор наклейки — shmelb / ШМЕЛЬ</h1>
+              <p>Пройдись по 4 макетам, отметь понравившиеся шрифты звёздочкой ☆ и нажми зелёную кнопку «Скопировать всё».</p>
             </div>
             <div class="stamp-meta">
               <div class="stamp-cell span-2">
@@ -1227,11 +1282,16 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
 
           <details id="settings-drawer" class="settings">
             <summary class="settings-summary">
-              <span class="summary-left">Настройки</span>
+              <span class="summary-left">Настройки и миксер</span>
               <span class="summary-status" id="summary-status">Авто / Все 4 / Лист 1/4 (#49) / Студентам</span>
             </summary>
             <div class="settings-body">
               <div class="ctrl-row">
+                <div class="ctrl-group" id="lab-mode-controls">
+                  <span class="ctrl-label">Режим</span>
+                  <button type="button" data-labmode="matrix" class="active">Сравнить 32 шрифта</button>
+                  <button type="button" data-labmode="mixer">Миксер: Лат ≠ Кир</button>
+                </div>
                 <div class="ctrl-group" id="theme-controls">
                   <span class="ctrl-label">Тема</span>
                   <button type="button" data-theme-choice="system">Система</button>
@@ -1326,33 +1386,24 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
         </header>
 
         <main class="sheet-main">
-          <section class="style-switcher" id="style-switcher" aria-label="Выбор макета наклейки">
-            <div class="style-switcher-head">
-              <div class="switcher-title-wrap">
-                <span class="switcher-title">МАКЕТЫ НАКЛЕЕК (4 ВАРИАНТА)</span>
-                <span class="switcher-hint">Пройдись по всем 4 — нажимай на карточки или стрелки ниже</span>
+          <section class="zone-card zone-designs" id="style-switcher" aria-label="Шаг 1: выбор макета наклейки">
+            <div class="zone-head">
+              <div class="zone-title-wrap">
+                <span class="step-badge">1</span>
+                <h2 class="zone-title">Выбери макет наклейки (4 шт.)</h2>
               </div>
               <strong class="switcher-progress" id="switcher-progress">Пройдено: 0 из 4</strong>
             </div>
             <div class="style-grid" id="design-controls" role="tablist" aria-label="Стили наклеек"></div>
-          </section>
-
-          <section class="page-banner" id="page-banner" aria-live="polite">
-            <div class="page-banner-top">
-              <div class="page-banner-kicker">
-                <strong id="page-sheet-num">Макет 1 из 4</strong>
-                <span class="step-dots" id="page-step-dots" aria-hidden="true"></span>
+            <div class="active-sheet-bar" id="page-banner" aria-live="polite">
+              <div class="active-sheet-meta">
+                <strong id="page-sheet-title">#49 — Streetwear Box</strong>
                 <span id="page-sheet-stats">★0 · без комментария</span>
               </div>
-              <h2 class="page-banner-title" id="page-sheet-title">#49 — Streetwear Box</h2>
-            </div>
-            <div class="page-nav-big">
-              <button type="button" class="nav-arrow-btn nav-prev-btn" id="nav-prev-top" data-step="-1">← Пред.: #113</button>
-              <button type="button" class="nav-arrow-btn nav-next-btn" id="nav-next-top" data-step="1">След. макет: #216 →</button>
-            </div>
-            <div class="page-util-row">
-              <button type="button" class="skip-btn" id="skip-page-btn">✕ Пропустить макет (не нравится)</button>
-              <button type="button" class="sec-btn" id="reset-page-btn">Сбросить лист</button>
+              <div class="page-util-row">
+                <button type="button" class="skip-btn" id="skip-page-btn">✕ Пропустить макет</button>
+                <button type="button" class="sec-btn" id="reset-page-btn">Сбросить</button>
+              </div>
             </div>
             <div class="skip-notice" id="skip-notice" hidden></div>
           </section>
@@ -1361,20 +1412,12 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
             <div class="comment-head">
               <div class="comment-title-wrap">
                 <span class="ctrl-label" id="comment-top-sheet-code">Макет #49</span>
-                <label class="comment-heading" id="comment-top-heading" for="design-comment-top">Комментарий к стилю «Streetwear Box»</label>
+                <label class="comment-heading" id="comment-top-heading" for="design-comment-top">Комментарий к #49 (необязательно, дублируется внизу)</label>
               </div>
               <span class="comment-status" id="comment-top-status"></span>
             </div>
-            <textarea id="design-comment-top" rows="2" maxlength="600" placeholder="Заметка по стилю (дублируется внизу)"></textarea>
+            <textarea id="design-comment-top" rows="1" maxlength="600" placeholder="Заметка по макету (дублируется внизу)"></textarea>
           </section>
-
-          <div class="lab-bar lab-mode-bar">
-            <div class="ctrl-group" id="lab-mode-controls">
-              <span class="ctrl-label">Режим лабы</span>
-              <button type="button" data-labmode="matrix" class="active">Сравнить 32 шрифта</button>
-              <button type="button" data-labmode="mixer">Миксер: Лат ≠ Кир</button>
-            </div>
-          </div>
 
           <section class="mixer-panel" id="mixer-panel" hidden>
             <div class="mixer-grid">
@@ -1407,10 +1450,17 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
             </div>
           </section>
 
+          <div class="zone-fonts-head">
+            <div class="zone-title-wrap">
+              <span class="step-badge">2</span>
+              <h2 class="zone-title">Отметь 1–3 лучших шрифта звёздочкой ☆</h2>
+            </div>
+          </div>
+
           <div class="filter-bar" id="matrix-filter-bar">
             <div class="filter-pills" id="filter-pills"></div>
             <div class="filter-actions">
-              <button type="button" class="copy-fav-btn" id="copy-fav-btn">Скопировать всё пачкой (0 стилей)</button>
+              <button type="button" class="copy-cta-btn" id="copy-fav-btn">Скопировать всё (0 из 4)</button>
               <button type="button" class="sec-btn" id="copy-current-btn">Только #49 (0)</button>
             </div>
           </div>
@@ -1437,17 +1487,19 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
             <textarea id="design-comment" rows="3" maxlength="600" placeholder="Заметка к этому стилю (шрифты, кириллица, что поправить) — попадёт в блок этого стиля при копировании пачкой"></textarea>
             <div class="comment-actions">
               <div class="comment-copy-btns">
-                <button type="button" class="copy-fav-btn" id="copy-batch-bottom-btn">Скопировать всё пачкой (0 стилей)</button>
+                <button type="button" class="copy-cta-btn" id="copy-batch-bottom-btn">Скопировать всё (0 из 4)</button>
                 <button type="button" class="sec-btn" id="copy-current-bottom-btn">Только #49 (0)</button>
               </div>
               <button type="button" class="skip-btn" id="skip-page-bottom-btn">✕ Пропустить макет</button>
-              <div class="page-step-btns">
-                <button type="button" class="nav-arrow-btn nav-prev-btn" id="nav-prev-bot" data-step="-1">← #113</button>
-                <button type="button" class="nav-arrow-btn nav-next-btn" id="nav-next-bot" data-step="1">След.: #216 →</button>
-              </div>
+              <button type="button" class="sec-btn" id="scroll-top-designs-btn">↑ К выбору макетов</button>
             </div>
           </section>
         </main>
+
+        <div class="sticky-dock" id="sticky-dock" role="region" aria-label="Быстрые действия">
+          <button type="button" class="dock-designs-btn" id="dock-designs-btn">↑ Макеты (0/4)</button>
+          <button type="button" class="copy-cta-btn" id="dock-copy-btn">Скопировать всё (0 из 4)</button>
+        </div>
 
         <footer class="eskd-foot">
           <div class="foot-cell"><span>Ветка</span><strong>font-lab</strong></div>
@@ -1928,18 +1980,15 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     const styleSwitcher = document.getElementById('style-switcher');
     const switcherProgress = document.getElementById('switcher-progress');
     const designControls = document.getElementById('design-controls');
-    const pageSheetNum = document.getElementById('page-sheet-num');
-    const pageStepDots = document.getElementById('page-step-dots');
     const pageSheetStats = document.getElementById('page-sheet-stats');
     const pageSheetTitle = document.getElementById('page-sheet-title');
-    const navPrevTop = document.getElementById('nav-prev-top');
-    const navNextTop = document.getElementById('nav-next-top');
-    const navPrevBot = document.getElementById('nav-prev-bot');
-    const navNextBot = document.getElementById('nav-next-bot');
     const skipPageBtn = document.getElementById('skip-page-btn');
     const skipPageBottomBtn = document.getElementById('skip-page-bottom-btn');
     const skipNotice = document.getElementById('skip-notice');
     const resetPageBtn = document.getElementById('reset-page-btn');
+    const scrollTopDesignsBtn = document.getElementById('scroll-top-designs-btn');
+    const dockDesignsBtn = document.getElementById('dock-designs-btn');
+    const dockCopyBtn = document.getElementById('dock-copy-btn');
     const footSheet = document.getElementById('foot-sheet');
     const filterPills = document.getElementById('filter-pills');
     const matrixFilterBar = document.getElementById('matrix-filter-bar');
@@ -2044,8 +2093,13 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     }
     function renderDesignTabs() {
       const b = getBatchStats();
+      const allDone = b.styles === DESIGN_ORDER.length;
       if (switcherProgress) {
-        switcherProgress.textContent = `Пройдено: ${b.styles} из ${DESIGN_ORDER.length}` + (b.styles === DESIGN_ORDER.length ? ' · все готовы!' : '');
+        switcherProgress.classList.toggle('is-complete', allDone);
+        switcherProgress.textContent = `Пройдено: ${b.styles} из ${DESIGN_ORDER.length}` + (allDone ? ' · готово!' : '');
+      }
+      if (dockDesignsBtn) {
+        dockDesignsBtn.textContent = `↑ Макеты (${b.styles}/${DESIGN_ORDER.length})`;
       }
       designControls.innerHTML = DESIGN_ORDER.map((num, idx) => {
         const p = state.pages[num];
@@ -2054,38 +2108,25 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
         const isActive = num === state.designNum;
         const isSkipped = Boolean(p.skipped);
         const hasPicks = !isSkipped && (fc > 0 || hasC);
-        const stateText = isSkipped ? '✕ пропущен' : (fc > 0 ? `✓ ★${fc}${hasC ? ' ✎' : ''}` : (hasC ? '✓ ✎' : 'не оценён'));
+        const stateText = isSkipped ? '✕ пропуск' : (fc > 0 ? `✓ ★${fc}${hasC ? ' ✎' : ''}` : (hasC ? '✓ ✎' : 'пусто'));
+        const footText = isActive ? '● Открыт сейчас' : (isSkipped ? 'Нажми, чтобы вернуть' : (hasPicks ? 'Оценён' : 'Нажми, чтобы открыть'));
         const cls = ['style-tile', isActive ? 'active' : '', isSkipped ? 'is-skipped' : '', hasPicks ? 'has-picks' : ''].filter(Boolean).join(' ');
-        return `<button type="button" role="tab" aria-selected="${isActive}" data-design="${num}" class="${cls}"><span class="tile-top"><span class="tile-step">${idx + 1}/${DESIGN_ORDER.length} · #${num}</span><span class="tile-state">${stateText}</span></span><span class="tile-name">${esc(DESIGN_SHORT[num] || num)}</span></button>`;
+        return `<button type="button" role="tab" aria-selected="${isActive}" data-design="${num}" class="${cls}"><span class="tile-top"><span class="tile-step">${idx + 1}/${DESIGN_ORDER.length} · #${num}</span><span class="tile-state">${stateText}</span></span><span class="tile-name">${esc(DESIGN_SHORT[num] || num)}</span><span class="tile-foot">${footText}</span></button>`;
       }).join('');
     }
     function renderPageBanner() {
       const curIdx = DESIGN_ORDER.indexOf(state.designNum);
       const idx = curIdx + 1;
-      const prevNum = DESIGN_ORDER[(curIdx - 1 + DESIGN_ORDER.length) % DESIGN_ORDER.length];
-      const nextNum = DESIGN_ORDER[(curIdx + 1) % DESIGN_ORDER.length];
       const d = getDesignMeta(state.designNum);
       const p = curPage();
       const fc = p.favs.size;
       const hasC = p.comment.trim().length > 0;
       const b = getBatchStats();
-      pageSheetNum.textContent = `Макет ${idx} из ${DESIGN_ORDER.length}`;
-      if (pageStepDots) {
-        pageStepDots.innerHTML = DESIGN_ORDER.map(num => {
-          const sp = state.pages[num];
-          const cls = num === state.designNum ? 'step-dot is-active' : (sp.skipped ? 'step-dot is-skipped' : (isPageDone(num) ? 'step-dot is-done' : 'step-dot'));
-          return `<span class="${cls}"></span>`;
-        }).join('');
-      }
       pageSheetStats.textContent = p.skipped ? '✕ пропущен (не понравился)' : `★${fc} · ${hasC ? 'комментарий сохранён' : 'без комментария'}`;
       pageSheetTitle.textContent = `#${d.num} — ${d.name}`;
-      if (navPrevTop) navPrevTop.textContent = `← Пред.: #${prevNum} ${DESIGN_SHORT[prevNum]}`;
-      if (navNextTop) navNextTop.textContent = `След. макет: #${nextNum} ${DESIGN_SHORT[nextNum]} →`;
-      if (navPrevBot) navPrevBot.textContent = `← #${prevNum} ${DESIGN_SHORT[prevNum]}`;
-      if (navNextBot) navNextBot.textContent = `След.: #${nextNum} ${DESIGN_SHORT[nextNum]} →`;
       if (skipPageBtn) {
         skipPageBtn.classList.toggle('is-skipped-btn', Boolean(p.skipped));
-        skipPageBtn.textContent = p.skipped ? `↩ Вернуть макет #${d.num}` : '✕ Пропустить макет (не нравится)';
+        skipPageBtn.textContent = p.skipped ? `↩ Вернуть макет #${d.num}` : '✕ Пропустить макет';
       }
       if (skipPageBottomBtn) {
         skipPageBottomBtn.classList.toggle('is-skipped-btn', Boolean(p.skipped));
@@ -2094,17 +2135,17 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       if (skipNotice) {
         skipNotice.hidden = !p.skipped;
         if (p.skipped) {
-          skipNotice.textContent = `Макет #${d.num} пропущен (попадёт в статистику). Нажмите «Вернуть макет» или отметьте ☆ на любом шрифте, чтобы оценить его.` + (b.styles === DESIGN_ORDER.length ? ' Все 4 макета пройдены — можно жать «Скопировать всё пачкой».' : '');
+          skipNotice.textContent = `Макет #${d.num} пропущен (попадёт в статистику). Нажмите «Вернуть макет» или отметьте ☆ на любом шрифте.` + (b.styles === DESIGN_ORDER.length ? ' Все 4 макета пройдены — жмите зелёную кнопку «Скопировать всё».' : '');
         }
       }
       if (footSheet) footSheet.textContent = `${idx} / ${DESIGN_ORDER.length}`;
-      const statusTxt = hasC ? `${p.comment.trim().length} симв. · в пачке` : 'попадёт в блок при копировании пачкой';
+      const statusTxt = hasC ? `${p.comment.trim().length} симв. · в пачке` : '';
       if (commentTopSheetCode) commentTopSheetCode.textContent = `Макет #${d.num}`;
-      if (commentTopHeading) commentTopHeading.textContent = `Комментарий к стилю «${d.name}»`;
+      if (commentTopHeading) commentTopHeading.textContent = `Комментарий к #${d.num} (необязательно, дублируется внизу)`;
       if (commentTopStatus) commentTopStatus.textContent = statusTxt;
       commentSheetCode.textContent = `Макет #${d.num}`;
       commentHeading.textContent = `Комментарий к стилю «${d.name}»`;
-      commentStatus.textContent = statusTxt;
+      commentStatus.textContent = statusTxt || 'попадёт в блок при копировании';
       if (document.activeElement !== designCommentTop && designCommentTop.value !== p.comment) {
         designCommentTop.value = p.comment;
       }
@@ -2113,16 +2154,18 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       }
       if (!resetArmed) {
         resetPageBtn.classList.remove('danger-arm');
-        resetPageBtn.textContent = 'Сбросить лист';
+        resetPageBtn.textContent = 'Сбросить';
       }
     }
     function syncCopyButtons() {
       const b = getBatchStats();
       const curCount = curPage().favs.size;
-      const batchLabel = `Скопировать всё пачкой (${b.styles} ст.)`;
+      const donePrefix = b.styles === DESIGN_ORDER.length ? '✓ ' : '';
+      const batchLabel = `${donePrefix}Скопировать всё (${b.styles} из ${DESIGN_ORDER.length})`;
       const curLabel = `Только #${state.designNum} (${curCount})`;
       if (!copyFavBtn.classList.contains('copied')) copyFavBtn.textContent = batchLabel;
       if (!copyBatchBottomBtn.classList.contains('copied')) copyBatchBottomBtn.textContent = batchLabel;
+      if (dockCopyBtn && !dockCopyBtn.classList.contains('copied')) dockCopyBtn.textContent = batchLabel;
       if (!copyCurrentBtn.classList.contains('copied')) copyCurrentBtn.textContent = curLabel;
       if (!copyCurrentBottomBtn.classList.contains('copied')) copyCurrentBottomBtn.textContent = curLabel;
     }
@@ -2153,7 +2196,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       if (resetArmTimer) { clearTimeout(resetArmTimer); resetArmTimer = null; }
       resetArmed = false;
       resetPageBtn.classList.remove('danger-arm');
-      resetPageBtn.textContent = 'Сбросить лист';
+      resetPageBtn.textContent = 'Сбросить';
     }
     function switchDesign(num, scrollToBar = false) {
       if (!DESIGN_ORDER.includes(num)) return;
@@ -2461,8 +2504,16 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
 
     copyFavBtn.addEventListener('click', () => triggerBatchCopy(copyFavBtn, false));
     copyBatchBottomBtn.addEventListener('click', () => triggerBatchCopy(copyBatchBottomBtn, true));
+    if (dockCopyBtn) dockCopyBtn.addEventListener('click', () => triggerBatchCopy(dockCopyBtn, true));
     copyCurrentBtn.addEventListener('click', () => triggerSingleCopy(copyCurrentBtn, false));
     copyCurrentBottomBtn.addEventListener('click', () => triggerSingleCopy(copyCurrentBottomBtn, true));
+    const scrollToDesigns = () => {
+      if (styleSwitcher && typeof styleSwitcher.scrollIntoView === 'function') {
+        styleSwitcher.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    };
+    if (dockDesignsBtn) dockDesignsBtn.addEventListener('click', scrollToDesigns);
+    if (scrollTopDesignsBtn) scrollTopDesignsBtn.addEventListener('click', scrollToDesigns);
     copyMixerBtn.addEventListener('click', () => {
       handleCopy(copyMixerBtn, mixerRecipeText(), 'Рецепт скопирован', 'mixer', false);
     });
@@ -2544,25 +2595,6 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       switchDesign(btn.dataset.design, false);
     });
 
-    document.querySelector('.lab-bar').addEventListener('click', e => {
-      const btn = e.target.closest('button');
-      if (!btn) return;
-      if (btn.closest('#lab-mode-controls')) {
-        state.labMode = btn.dataset.labmode;
-        clearActive('#lab-mode-controls button'); btn.classList.add('active');
-        renderCards();
-      }
-    });
-
-    document.addEventListener('click', e => {
-      const stepBtn = e.target.closest('button[data-step]');
-      if (!stepBtn) return;
-      const step = parseInt(stepBtn.dataset.step, 10);
-      const curIdx = DESIGN_ORDER.indexOf(state.designNum);
-      const nextIdx = (curIdx + step + DESIGN_ORDER.length) % DESIGN_ORDER.length;
-      switchDesign(DESIGN_ORDER[nextIdx], Boolean(stepBtn.closest('#design-comment-box')));
-    });
-
     resetPageBtn.addEventListener('click', () => {
       if (!resetArmed) {
         resetArmed = true;
@@ -2609,7 +2641,8 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       const btn = e.target.closest('button');
       if (!btn) return;
       const pg = curPage();
-      if (btn.closest('#theme-controls')) { applyTheme(btn.dataset.themeChoice); }
+      if (btn.closest('#lab-mode-controls')) { state.labMode = btn.dataset.labmode; clearActive('#lab-mode-controls button'); btn.classList.add('active'); renderCards(); }
+      else if (btn.closest('#theme-controls')) { applyTheme(btn.dataset.themeChoice); }
       else if (btn.closest('#format-controls')) { state.format = btn.dataset.format; clearActive('#format-controls button'); btn.classList.add('active'); updateSummary(); renderCards(); }
       else if (btn.closest('#latcase-controls')) { pg.latCase = btn.dataset.latcase; savePages(); clearActive('#latcase-controls button'); btn.classList.add('active'); renderCards(); syncCopyBoxIfOpen(); }
       else if (btn.closest('#cyrtrack-controls')) { pg.cyrTrack = parseFloat(btn.dataset.cyrtrack); savePages(); clearActive('#cyrtrack-controls button'); btn.classList.add('active'); renderCards(); syncCopyBoxIfOpen(); }
