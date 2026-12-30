@@ -2304,16 +2304,24 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       const isAuto = state.scale === 'auto';
       cardsRoot.classList.toggle('single-col', !isAuto && state.scale >= 2);
       document.querySelectorAll('.tape-stage').forEach(st => st.classList.toggle('fit-auto', isAuto));
-      document.querySelectorAll('.tape-svg').forEach(svg => {
-        const w = parseFloat(svg.dataset.w), h = parseFloat(svg.dataset.h);
-        const frame = svg.closest('.tape-frame');
-        if (isAuto) {
-          if (frame) { frame.style.width = '100%'; frame.style.maxWidth = `${w * 2.5}mm`; }
-          svg.style.width = '100%'; svg.style.maxWidth = 'none'; svg.style.height = 'auto';
-        } else {
-          if (frame) { frame.style.width = ''; frame.style.maxWidth = ''; }
-          svg.style.width = `${w * state.scale}mm`; svg.style.maxWidth = 'none'; svg.style.height = `${h * state.scale}mm`;
-        }
+      document.querySelectorAll('.card').forEach(card => {
+        const svgs = [...card.querySelectorAll('.tape-svg')];
+        if (!svgs.length) return;
+        const refW = Math.max(...svgs.map(s => parseFloat(s.dataset.w) || 74));
+        svgs.forEach(svg => {
+          const w = parseFloat(svg.dataset.w), h = parseFloat(svg.dataset.h);
+          const frame = svg.closest('.tape-frame');
+          if (isAuto) {
+            if (frame) {
+              frame.style.width = `${(w / refW * 100).toFixed(4)}%`;
+              frame.style.maxWidth = `${(w * 2.5).toFixed(2)}mm`;
+            }
+            svg.style.width = '100%'; svg.style.maxWidth = 'none'; svg.style.height = 'auto';
+          } else {
+            if (frame) { frame.style.width = ''; frame.style.maxWidth = ''; }
+            svg.style.width = `${w * state.scale}mm`; svg.style.maxWidth = 'none'; svg.style.height = `${h * state.scale}mm`;
+          }
+        });
       });
     }
 
@@ -2324,12 +2332,12 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
         const d = getData(lk);
         const lTag = lk === 'lat' ? ' · shmelb' : ' · ШМЕЛЬ';
         if (fmtMode === 'all4' || fmtMode === 'big') {
-          html += `<div class="variant-row"><div class="variant-label">24 мм${lTag}</div><div class="tape-stage"><div class="tape-frame">${item.r24(d)}</div></div></div>`;
-          html += `<div class="variant-row"><div class="variant-label">12 мм${lTag}</div><div class="tape-stage"><div class="tape-frame">${item.r12(d)}</div></div></div>`;
+          html += `<div class="variant-row"><div class="variant-label">24×72 мм${lTag}</div><div class="tape-stage"><div class="tape-frame">${item.r24(d)}</div></div></div>`;
+          html += `<div class="variant-row"><div class="variant-label">12×54 мм${lTag}</div><div class="tape-stage"><div class="tape-frame">${item.r12(d)}</div></div></div>`;
         }
         if (fmtMode === 'all4' || fmtMode === 'small') {
-          html += `<div class="variant-row"><div class="variant-label">9 мм (shmlb/шмлб)${lTag}</div><div class="tape-stage"><div class="tape-frame">${item.r9(d)}</div></div></div>`;
-          html += `<div class="variant-row"><div class="variant-label">Хлястик на провод 12 мм (центр 18 мм пустой)${lTag}</div><div class="tape-stage"><div class="tape-frame">${item.rFlag(d)}</div></div></div>`;
+          html += `<div class="variant-row"><div class="variant-label">9×40 мм (shmlb/шмлб)${lTag}</div><div class="tape-stage"><div class="tape-frame">${item.r9(d)}</div></div></div>`;
+          html += `<div class="variant-row"><div class="variant-label">Хлястик 12×74 мм (центр 18 мм пустой)${lTag}</div><div class="tape-stage"><div class="tape-frame">${item.rFlag(d)}</div></div></div>`;
         }
       });
       return html;
@@ -2765,27 +2773,3 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
   </script>
 </body>
 </html>
-
-
-## Авто-индекс
-
-<!-- AUTO-INDEX:START -->
-# 14 files · 20,386 lines · full ≈ 310,491 tok · map ≈ 1,219 tok (0.4%)
-```text
-PROJECT_MAP.md                     51L  -> # PROJECT_MAP — shmelb-labels:1, ## Принцип и инварианты:3, ## Навигатор правок:12, ## Авто-индекс:30, # 14 files · 20,256 lines · full ≈ 309,...:33
-catalog-100.html                  938L  -> <style>:10-288, <script inline-lib>:289-298, <details#settings-drawer>:306, <script>:387-936, CONTACT:388, PRESETS:389, CATEGORIES:396, CAT_LABELS:408, TAPES:418, FAV_KEY:427, loadFavs:428, saveFavs:432, IS_MOBILE:434, state:435, clipSeq:442, qrCache:443, esc:444, getQrPayload:445, qrSvg:447, txt:468
-catalog-50.html                  2109L  -> <style>:10-718, <script inline-lib>:719-728, <details#settings-drawer>:736, <script>:836-2107, CONTACT:840, PRESETS:847, CATEGORIES:855, CAT_LABELS:866, TAPES:875, FAV_KEY:884, loadFavs:885, saveFavs:895, IS_MOBILE:901, state:903, clipSeq:923, qrCache:924, esc:926, getQrPayload:930, qrSvg:937, txt:965
-explore-16.html                  1997L  -> <script>:7-15, <style>:20-754, <script inline-lib>:755-764, <details#settings-drawer>:800, <script>:916-1995, CONTACT:917, PRESETS:918, CATEGORIES:925, CAT_LABELS:933, TAPES:939, FAV_KEY:948, loadFavs:949, saveFavs:953, IS_MOBILE:955, state:956, clipSeq:963, qrCache:964, esc:965, getQrPayload:966, qrSvg:968
-final-10.html                    1697L  -> <script>:7-15, <style>:20-735, <script inline-lib>:736-745, <details#settings-drawer>:781, <script>:884-1695, CONTACT:885, PRESETS:886, CATEGORIES:893, CAT_LABELS:900, TAPES:905, FAV_KEY:914, loadFavs:915, saveFavs:919, IS_MOBILE:921, state:922, clipSeq:929, qrCache:930, esc:931, getQrPayload:932, qrSvg:934
-final-17.html                    1595L  -> <script>:7-15, <style>:20-735, <script inline-lib>:736-745, <details#settings-drawer>:781, <script>:884-1593, CONTACT:885, PRESETS:886, CATEGORIES:893, CAT_LABELS:900, TAPES:905, FAV_KEY:914, loadFavs:915, saveFavs:919, IS_MOBILE:921, state:922, clipSeq:929, qrCache:930, esc:931, getQrPayload:932, qrSvg:934
-font-lab.html                    2767L  -> <script>:7-15, <style>:24-1287, <script inline-lib>:1288-1297, <details#settings-drawer>:1333, <section#style-switcher>:1439, <section#design-comment-top-box>:1461, <section#mixer-panel>:1472, <section#design-comment-box>:1529, <script>:1563-2765, CONTACT:1564, PRESETS:1565, TAPES:1572, FONT_CATS:1581, FONT_CAT_LABELS:1589, LAB_FONTS:1597, EXTRA_CYR_MIX:1632, LAT_ONLY_MIX:1637, MONO_OPTIONS:1644, ALL_FONT_META:1656, VALID_FONT_IDS:1662
-preview.html                     1355L  -> <style>:10-633, <script inline-lib>:634-643, <details#settings-drawer>:651, <script>:743-1353, CONTACT:747, PRESETS:754, FONTS:762, TAPES:776, FONT_MAP:785, IS_MOBILE_INITIAL:786, state:788, esc:805, getQrPayload:813, qrSvg:821, txt:843, wrapSvg:852, getData:856, cableFlag:871, DESIGNS:895, drawer:1067
-qa-audit.mjs                      646L  -> htmlArg:7, outDirArg:8, htmlPath:15, outDir:16, CHROME_CANDIDATES:19, chromePath:25, sleep:31, waitForJson:33, start:34, CDP:45, id:73, evalInPage:84, res:85, saveShot:96, buildTouchAuditExpression:101, issues:103, stats:104, effectiveHitRect:111, isVisible:130, selectors:139, +1
-research.md                        99L  -> # Ресерч культовых систем маркировки и ...:1, ## Главный закон перевода культовых брен...:5, ## 6 школ и 50 референсов:16, ## Как выбирать финалистов из каталога `...:94
-shortlist-47.html                1060L  -> <style>:10-288, <script inline-lib>:289-298, <details#settings-drawer>:306, <script>:387-1058, CONTACT:388, PRESETS:389, CATEGORIES:396, CAT_LABELS:403, TAPES:408, FAV_KEY:417, loadFavs:418, saveFavs:422, IS_MOBILE:424, state:425, clipSeq:432, qrCache:433, esc:434, getQrPayload:435, qrSvg:437, txt:458
-winners-6.html                   1618L  -> <script>:7-15, <style>:20-754, <script inline-lib>:755-764, <details#settings-drawer>:800, <script>:916-1616, CONTACT:917, PRESETS:918, CATEGORIES:925, CAT_LABELS:931, TAPES:935, FAV_KEY:944, loadFavs:945, saveFavs:949, IS_MOBILE:951, state:952, clipSeq:959, qrCache:960, esc:961, getQrPayload:962, qrSvg:964
-winners-8.html                   1687L  -> <script>:7-15, <style>:20-754, <script inline-lib>:755-764, <details#settings-drawer>:800, <script>:916-1685, CONTACT:917, PRESETS:918, CATEGORIES:925, CAT_LABELS:931, TAPES:935, FAV_KEY:944, loadFavs:945, saveFavs:949, IS_MOBILE:951, state:952, clipSeq:959, qrCache:960, esc:961, getQrPayload:962, qrSvg:964
-deploy/                               
-  index.html                     2767L  -> <script>:7-15, <style>:24-1287, <script inline-lib>:1288-1297, <details#settings-drawer>:1333, <section#style-switcher>:1439, <section#design-comment-top-box>:1461, <section#mixer-panel>:1472, <section#design-comment-box>:1529, <script>:1563-2765, CONTACT:1564, PRESETS:1565, TAPES:1572, FONT_CATS:1581, FONT_CAT_LABELS:1589, LAB_FONTS:1597, EXTRA_CYR_MIX:1632, LAT_ONLY_MIX:1637, MONO_OPTIONS:1644, ALL_FONT_META:1656, VALID_FONT_IDS:1662
-```
-<!-- AUTO-INDEX:END -->
