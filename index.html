@@ -1,0 +1,2670 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <script>
+    try {
+      var savedTheme = localStorage.getItem('shmelb_eskd_theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+        document.documentElement.dataset.theme = savedTheme;
+      }
+    } catch (e) {}
+  </script>
+  <title>ШМЛБ.ШР.2026-ЛБ — Шрифтовая лаборатория (4 листа × 32 шрифта)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@600;700;800;900&family=Fira+Sans:wght@600;700;800;900&family=Geist:wght@700;800;900&family=Geologica:wght@600;700;800;900&family=Golos+Text:wght@600;700;800;900&family=IBM+Plex+Sans:wght@600;700&family=Inter:wght@600;700;800;900&family=Inter+Tight:wght@700;800;900&family=Jost:wght@600;700;800;900&family=Manrope:wght@700;800&family=Montserrat:wght@600;700;800;900&family=Onest:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Alumni+Sans:wght@700;800;900&family=Bitter:wght@700;800&family=Cuprum:wght@600;700&family=Fira+Sans+Condensed:wght@700;800&family=Fira+Sans+Extra+Condensed:wght@700;800&family=Handjet:wght@600;700;800&family=Jura:wght@600;700&family=Oswald:wght@600;700&family=Overpass:wght@700;800;900&family=Play:wght@700&family=PT+Sans:wght@700&family=PT+Sans+Narrow:wght@700&family=Roboto+Condensed:wght@700&family=Rubik:wght@700;800;900&family=Russo+One&family=Scada:wght@700&family=Sofia+Sans+Condensed:wght@700;800&family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Tektur:wght@700;800&family=Unbounded:wght@700;800;900&family=Wix+Madefor+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Mono:wght@500;700&family=Geist+Mono:wght@600;700;800&family=IBM+Plex+Mono:wght@500;600;700&family=JetBrains+Mono:wght@600;700;800&family=Martian+Mono:wght@600;700;800&family=Overpass+Mono:wght@600;700&family=PT+Mono&family=Roboto+Mono:wght@600;700&family=Ubuntu+Mono:wght@700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Barlow+Condensed:wght@700;800&family=Chakra+Petch:wght@700&family=IBM+Plex+Sans+Condensed:wght@700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Alumni+Sans:ital,wght@1,700;1,800;1,900&family=Cuprum:ital,wght@1,700&family=Fira+Sans:ital,wght@1,700;1,800;1,900&family=Fira+Sans+Condensed:ital,wght@1,700;1,800&family=Fira+Sans+Extra+Condensed:ital,wght@1,700;1,800&family=Geist:ital,wght@1,700;1,800;1,900&family=IBM+Plex+Sans:ital,wght@1,600;1,700&family=Inter:ital,wght@1,700;1,800;1,900&family=Inter+Tight:ital,wght@1,700;1,800;1,900&family=Jost:ital,wght@1,700;1,800;1,900&family=Montserrat:ital,wght@1,700;1,800;1,900&family=Overpass:ital,wght@1,700;1,800;1,900&family=PT+Sans:ital,wght@1,700&family=Roboto+Condensed:ital,wght@1,700&family=Rubik:ital,wght@1,700;1,800;1,900&family=Scada:ital,wght@1,700&family=Sofia+Sans+Condensed:ital,wght@1,700;1,800&family=Sofia+Sans+Extra+Condensed:ital,wght@1,700;1,800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light dark;
+
+      /* Light (Ватман ГОСТ) */
+      --bg-l: #ebe8de;
+      --surface-l: #f6f4ec;
+      --surface-2-l: #e4e0d3;
+      --stage-l: #d5d0c2;
+      --text-l: #14171c;
+      --muted-l: #49505c;
+      --line-main-l: #1a1f26;
+      --line-thin-l: #9ca2ac;
+      --accent-l: #1a4d8f;
+      --accent-ink-l: #ffffff;
+      --grid-l: rgba(26, 31, 38, 0.055);
+      --ok-bg-l: #1d5c38;
+      --ok-ink-l: #ffffff;
+
+      /* Dark (САПР кульман) */
+      --bg-d: #10141a;
+      --surface-d: #161b23;
+      --surface-2-d: #1d242e;
+      --stage-d: #0b0e12;
+      --text-d: #e6ebf2;
+      --muted-d: #8d99a8;
+      --line-main-d: #5c6b7e;
+      --line-thin-d: #2c3542;
+      --accent-d: #e0a82e;
+      --accent-ink-d: #111418;
+      --grid-d: rgba(180, 200, 225, 0.045);
+      --ok-bg-d: #2b643b;
+      --ok-ink-d: #ffffff;
+
+      /* Fallback defaults (light) */
+      --bg: var(--bg-l);
+      --surface: var(--surface-l);
+      --surface-2: var(--surface-2-l);
+      --stage: var(--stage-l);
+      --text: var(--text-l);
+      --muted: var(--muted-l);
+      --line-main: var(--line-main-l);
+      --line-thin: var(--line-thin-l);
+      --accent: var(--accent-l);
+      --accent-ink: var(--accent-ink-l);
+      --grid: var(--grid-l);
+      --ok-bg: var(--ok-bg-l);
+      --ok-ink: var(--ok-ink-l);
+
+      --stroke-main: 1.5px;
+      --stroke-thin: 1px;
+      --guide-opacity: 0;
+      --radius: 0px;
+      --radius-sm: 0px;
+      --target-size: 24px;
+
+      accent-color: var(--accent);
+      scrollbar-color: var(--line-main) var(--surface-2);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: var(--bg-d);
+        --surface: var(--surface-d);
+        --surface-2: var(--surface-2-d);
+        --stage: var(--stage-d);
+        --text: var(--text-d);
+        --muted: var(--muted-d);
+        --line-main: var(--line-main-d);
+        --line-thin: var(--line-thin-d);
+        --accent: var(--accent-d);
+        --accent-ink: var(--accent-ink-d);
+        --grid: var(--grid-d);
+        --ok-bg: var(--ok-bg-d);
+        --ok-ink: var(--ok-ink-d);
+      }
+    }
+
+    :root:has(> head > meta[name="color-scheme"][content="dark"]),
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: var(--bg-d);
+      --surface: var(--surface-d);
+      --surface-2: var(--surface-2-d);
+      --stage: var(--stage-d);
+      --text: var(--text-d);
+      --muted: var(--muted-d);
+      --line-main: var(--line-main-d);
+      --line-thin: var(--line-thin-d);
+      --accent: var(--accent-d);
+      --accent-ink: var(--accent-ink-d);
+      --grid: var(--grid-d);
+      --ok-bg: var(--ok-bg-d);
+      --ok-ink: var(--ok-ink-d);
+    }
+
+    :root:has(> head > meta[name="color-scheme"][content="light"]),
+    :root[data-theme="light"] {
+      color-scheme: light;
+      --bg: var(--bg-l);
+      --surface: var(--surface-l);
+      --surface-2: var(--surface-2-l);
+      --stage: var(--stage-l);
+      --text: var(--text-l);
+      --muted: var(--muted-l);
+      --line-main: var(--line-main-l);
+      --line-thin: var(--line-thin-l);
+      --accent: var(--accent-l);
+      --accent-ink: var(--accent-ink-l);
+      --grid: var(--grid-l);
+      --ok-bg: var(--ok-bg-l);
+      --ok-ink: var(--ok-ink-l);
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(var(--bg-l), var(--bg-d));
+        --surface: light-dark(var(--surface-l), var(--surface-d));
+        --surface-2: light-dark(var(--surface-2-l), var(--surface-2-d));
+        --stage: light-dark(var(--stage-l), var(--stage-d));
+        --text: light-dark(var(--text-l), var(--text-d));
+        --muted: light-dark(var(--muted-l), var(--muted-d));
+        --line-main: light-dark(var(--line-main-l), var(--line-main-d));
+        --line-thin: light-dark(var(--line-thin-l), var(--line-thin-d));
+        --accent: light-dark(var(--accent-l), var(--accent-d));
+        --accent-ink: light-dark(var(--accent-ink-l), var(--accent-ink-d));
+        --grid: light-dark(var(--grid-l), var(--grid-d));
+        --ok-bg: light-dark(var(--ok-bg-l), var(--ok-bg-d));
+        --ok-ink: light-dark(var(--ok-ink-l), var(--ok-ink-d));
+      }
+    }
+
+    @media (pointer: coarse) {
+      :root { --target-size: 44px; }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        linear-gradient(to right, var(--grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
+      background-size: 24px 24px;
+      color: var(--text);
+      line-height: 1.45;
+      overflow-wrap: break-word;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .sheet-wrap {
+      max-width: 1580px;
+      margin: 0 auto;
+      padding: 16px max(16px, env(safe-area-inset-right, 0px)) max(24px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+    }
+
+    .sheet {
+      display: grid;
+      grid-template-columns: 28px minmax(0, 1fr);
+      background: var(--surface);
+      border: var(--stroke-main) solid var(--line-main);
+    }
+
+    .sheet-margin {
+      border-right: var(--stroke-thin) solid var(--line-main);
+      background: var(--surface-2);
+      display: grid;
+      grid-template-rows: 1fr 1fr 1fr;
+      user-select: none;
+    }
+    .margin-cell {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-top: var(--stroke-thin) solid var(--line-thin);
+      overflow: hidden;
+    }
+    .margin-cell:first-child { border-top: 0; }
+    .margin-cell span {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      font-family: 'JetBrains Mono', 'Consolas', monospace;
+      font-size: 9.5px;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      white-space: nowrap;
+      padding: 8px 0;
+    }
+
+    .sheet-content { min-width: 0; display: flex; flex-direction: column; }
+
+    /* ЕСКД Header Stamp (основная надпись) */
+    .eskd-head {
+      border-bottom: var(--stroke-main) solid var(--line-main);
+      background: var(--surface);
+    }
+    .eskd-stamp {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 320px;
+      border-bottom: var(--stroke-main) solid var(--line-main);
+    }
+    .stamp-title {
+      padding: 14px 18px;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 4px;
+    }
+    .stamp-title h1 {
+      margin: 0;
+      font-family: 'Roboto Condensed', 'Arial Narrow', 'Inter', sans-serif;
+      font-size: clamp(1.2rem, 1rem + 0.7vw, 1.55rem);
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      line-height: 1.15;
+      color: var(--text);
+      text-wrap: balance;
+    }
+    .stamp-title p {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--muted);
+      max-width: 72ch;
+    }
+
+    .stamp-meta {
+      border-left: var(--stroke-main) solid var(--line-main);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--surface-2);
+    }
+    .stamp-cell {
+      padding: 6px 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 1px;
+      border-top: var(--stroke-thin) solid var(--line-thin);
+      border-left: var(--stroke-thin) solid var(--line-thin);
+      min-width: 0;
+    }
+    .stamp-cell:first-child { border-top: 0; border-left: 0; }
+    .stamp-cell.span-2 { grid-column: 1 / -1; border-top: 0; border-left: 0; }
+    .stamp-cell.row-start { border-left: 0; }
+    .stamp-k {
+      font-family: 'JetBrains Mono', 'Consolas', monospace;
+      font-size: 9.5px;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+    .stamp-v {
+      font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .stamp-theme-cell { padding: 0; }
+    #theme-toggle-btn {
+      width: 100%;
+      height: 100%;
+      min-block-size: 44px;
+      padding: 6px 10px;
+      border: 0;
+      border-radius: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 1px;
+      background: var(--surface-2);
+      color: var(--text);
+      text-align: left;
+    }
+    #theme-toggle-btn .stamp-v { color: var(--accent); }
+
+    /* Native <details> settings drawer in normal flow */
+    .settings {
+      background: var(--surface);
+      border: 0;
+      border-radius: 0;
+    }
+    .settings-summary {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-block-size: 46px;
+      padding: 8px 18px;
+      cursor: pointer;
+      user-select: none;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+      background: var(--surface-2);
+    }
+    .settings-summary::-webkit-details-marker { display: none; }
+    .settings-summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+    .summary-left { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; color: var(--text); white-space: nowrap; }
+    .summary-left::before {
+      content: "";
+      width: 7px; height: 7px;
+      border-right: 2px solid var(--accent);
+      border-bottom: 2px solid var(--accent);
+      transform: rotate(-45deg);
+      margin-top: -1px;
+      flex-shrink: 0;
+    }
+    .settings[open] .summary-left::before { transform: rotate(45deg); margin-top: -3px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .summary-left::before { transition: transform 0.16s ease; }
+    }
+    .summary-status {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--muted);
+      text-align: right;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .settings-body {
+      border-top: var(--stroke-thin) solid var(--line-main);
+      padding: 12px 18px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: var(--surface);
+    }
+
+    .ctrl-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .ctrl-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2px;
+      background: var(--surface-2);
+      border: var(--stroke-thin) solid var(--line-main);
+      border-radius: 0;
+      padding: 2px;
+    }
+    .ctrl-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      color: var(--muted);
+      padding: 0 7px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    button {
+      position: relative;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-family: inherit;
+      font-size: 12px;
+      color: var(--text);
+      background: transparent;
+      border: var(--stroke-thin) solid transparent;
+      border-radius: 0;
+      min-block-size: 34px;
+      padding: 5px 11px;
+      cursor: pointer;
+      white-space: nowrap;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    button > * { pointer-events: none; }
+    @media (hover: hover) {
+      button:hover { background: var(--bg); border-color: var(--line-thin); }
+      .style-tile.active:hover { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); filter: brightness(1.06); }
+      .nav-next-btn:hover { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); filter: brightness(1.08); }
+      .skip-btn.is-skipped-btn:hover { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); filter: brightness(1.08); }
+      #theme-toggle-btn:hover { background: var(--bg); }
+      .copy-fav-btn:hover { border-color: var(--accent); color: var(--accent); }
+      .settings-summary:hover { background: var(--bg); }
+    }
+    button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+    button.active {
+      color: var(--accent-ink);
+      background: var(--accent);
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+
+    .swatch {
+      position: relative;
+      width: 26px; min-inline-size: 26px; min-block-size: 26px; height: 26px; padding: 0;
+      border-radius: 0; border: 1px solid var(--line-main);
+      display: inline-flex; align-items: center; justify-content: center;
+      font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 800; flex-shrink: 0;
+    }
+    .swatch.active { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    .data-inputs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .field {
+      display: flex; align-items: center; gap: 6px; min-block-size: 36px;
+      background: var(--surface-2); border: var(--stroke-thin) solid var(--line-main); border-radius: 0; padding: 0 9px;
+    }
+    .field label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px; color: var(--muted); white-space: nowrap;
+    }
+    .field input {
+      background: transparent; border: 0; color: var(--text);
+      font-family: 'JetBrains Mono', monospace; font-size: 12.5px; font-weight: 700;
+      min-block-size: 34px; width: 96px; padding: 0;
+    }
+    .field input#in-spec { width: 76px; }
+    .field input#in-num { width: 38px; text-align: center; }
+
+    .sheet-main {
+      padding: 16px 18px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      min-width: 0;
+    }
+
+    .filter-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .filter-bar[hidden] { display: none; }
+    .filter-pills { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .pill {
+      background: var(--surface-2); border: var(--stroke-thin) solid var(--line-main); border-radius: 0;
+      color: var(--text); padding: 6px 11px; min-block-size: 36px; font-size: 12px;
+    }
+    .pill.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 700; }
+
+    .copy-fav-btn {
+      background: var(--surface-2); border: var(--stroke-thin) solid var(--line-main); color: var(--text);
+      border-radius: 0; padding: 6px 12px; min-block-size: 36px; font-weight: 700;
+    }
+    .copy-fav-btn.copied { background: var(--ok-bg); border-color: var(--ok-bg); color: var(--ok-ink); }
+
+    .copy-box {
+      border: var(--stroke-main) solid var(--line-main);
+      background: var(--surface-2);
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .copy-box[hidden] { display: none; }
+    .copy-box-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .copy-box-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .copy-box-actions button {
+      border: var(--stroke-thin) solid var(--line-main);
+      background: var(--surface);
+      color: var(--text);
+      font-weight: 600;
+    }
+    .copy-box-actions button.copied { background: var(--ok-bg); border-color: var(--ok-bg); color: var(--ok-ink); }
+    .copy-box textarea {
+      width: 100%;
+      min-block-size: 112px;
+      resize: vertical;
+      padding: 8px 10px;
+      border: var(--stroke-thin) solid var(--line-main);
+      border-radius: 0;
+      background: var(--surface);
+      color: var(--text);
+      font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
+      font-size: 12.5px;
+      line-height: 1.45;
+    }
+
+    .empty-state {
+      padding: 36px 20px; text-align: center; background: var(--surface-2);
+      border: var(--stroke-thin) dashed var(--line-main); border-radius: 0; color: var(--muted); font-size: 13.5px;
+    }
+
+    .cards-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .cards-grid.single-col { grid-template-columns: 1fr; }
+
+    .card {
+      background: var(--surface);
+      border: var(--stroke-main) solid var(--line-main);
+      border-radius: 0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+    .card.is-fav { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+
+    .card-head {
+      display: flex;
+      align-items: stretch;
+      justify-content: space-between;
+      border-bottom: var(--stroke-thin) solid var(--line-main);
+      background: var(--surface-2);
+      min-width: 0;
+    }
+    .card-head-left {
+      min-width: 0;
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 10px 12px;
+    }
+    .card-title-row { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+    .card-num {
+      font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      padding-right: 8px;
+      border-right: var(--stroke-thin) solid var(--line-thin);
+      white-space: nowrap;
+    }
+    .card-name {
+      margin: 0;
+      font-family: 'Roboto Condensed', 'Arial Narrow', 'Inter', sans-serif;
+      font-size: 15.5px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: var(--text);
+      text-wrap: balance;
+    }
+    .card-cat { font-size: 11px; color: var(--muted); }
+    .card-desc { font-size: 11.5px; color: var(--muted); line-height: 1.35; }
+
+    .fav-btn {
+      width: 44px; min-inline-size: 44px; min-block-size: 44px; padding: 0;
+      border: 0;
+      border-left: var(--stroke-thin) solid var(--line-main);
+      border-radius: 0;
+      background: var(--surface-2);
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    .fav-btn.active { background: var(--accent); color: var(--accent-ink); }
+
+    .card-body { padding: 12px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+    .variant-row { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+    .variant-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--muted); }
+
+    .tape-stage {
+      padding: 8px;
+      border-radius: 0;
+      background: var(--stage);
+      border: var(--stroke-thin) solid var(--line-thin);
+      display: flex;
+      align-items: center;
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    .tape-stage.fit-auto .tape-frame { width: 100%; flex-shrink: 1; }
+    .tape-frame {
+      display: inline-block;
+      background: var(--tape-bg);
+      border: 1px solid var(--tape-border);
+      border-radius: 0;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.22);
+      line-height: 0;
+      flex-shrink: 0;
+    }
+
+    .card-foot {
+      padding: 8px 12px;
+      border-top: var(--stroke-thin) solid var(--line-thin);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--surface-2);
+    }
+    .card-font-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .tape-picker { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+    .tape-picker .swatch { width: 24px; height: 24px; min-height: 24px; font-size: 9px; }
+
+    /* Tape themes */
+    .tape-black  { --tape-bg: #111113; --ink: #FFFFFF; --tape-border: #3a3d45; --guide-color: rgba(224,168,46,0.55); }
+    .tape-silver { --tape-bg: #c6cacf; --ink: #000000; --tape-border: #8e949c; --guide-color: rgba(180,40,40,0.55); }
+    .tape-yellow { --tape-bg: #f0c818; --ink: #000000; --tape-border: #9a7f08; --guide-color: rgba(0,60,180,0.55); }
+    .tape-red    { --tape-bg: #b82121; --ink: #FFFFFF; --tape-border: #781212; --guide-color: rgba(255,255,255,0.5); }
+    .tape-white  { --tape-bg: #f2f2ee; --ink: #000000; --tape-border: #b8b8b0; --guide-color: rgba(220,40,40,0.45); }
+    .tape-clear  { --tape-bg: #26282e; --ink: #FFFFFF; --tape-border: #5c6270; --guide-color: rgba(224,168,46,0.55); }
+    .tape-clear .tape-frame {
+      background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.04) 0, rgba(255,255,255,0.04) 4px, transparent 4px, transparent 8px);
+    }
+
+    .tape-svg { display: block; shape-rendering: crispEdges; }
+    .tape-svg text { shape-rendering: geometricPrecision; fill: var(--ink); }
+    .tape-svg text.ko { fill: var(--tape-bg); }
+    .safe-guide { opacity: var(--guide-opacity); stroke: var(--guide-color); stroke-width: 0.14; stroke-dasharray: 0.8 0.6; fill: none; pointer-events: none; }
+
+    .i-f { fill: var(--ink); }
+    .i-s { stroke: var(--ink); fill: none; }
+    .k-f { fill: var(--tape-bg); }
+    .k-s { stroke: var(--tape-bg); fill: none; }
+    .tape-clear .tape-bg-rect { fill: transparent; }
+
+    .f-inter     { font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif; }
+    .f-jb        { font-family: 'JetBrains Mono', 'Consolas', monospace; }
+    .f-plex      { font-family: 'IBM Plex Mono', 'Consolas', monospace; }
+    .f-cond      { font-family: 'Roboto Condensed', 'Arial Narrow', Arial, sans-serif; }
+    .f-oswald    { font-family: 'Oswald', 'Roboto Condensed', 'Arial Narrow', sans-serif; }
+    .f-russo     { font-family: 'Russo One', 'Arial Black', sans-serif; }
+    .f-rubik     { font-family: 'Rubik Mono One', 'Arial Black', monospace; }
+    .f-pixel     { font-family: 'Press Start 2P', 'Consolas', monospace; }
+    .f-jura      { font-family: 'Jura', 'Segoe UI', sans-serif; }
+    .f-tektur    { font-family: 'Tektur', 'Segoe UI', sans-serif; }
+    .f-unbounded { font-family: 'Unbounded', 'Arial Black', sans-serif; }
+    .f-dela      { font-family: 'Dela Gothic One', 'Arial Black', sans-serif; }
+    .f-serif     { font-family: 'PT Serif', Georgia, serif; }
+    .f-geist  { font-family: 'Geist', 'Inter', 'Segoe UI', sans-serif; }
+    .f-gmono  { font-family: 'Geist Mono', 'JetBrains Mono', 'Consolas', monospace; }
+    .f-golos  { font-family: 'Golos Text', 'Inter', 'Segoe UI', sans-serif; }
+    .f-ptm    { font-family: 'PT Mono', 'Consolas', monospace; }
+    .f-over   { font-family: 'Overpass', 'Segoe UI', Arial, sans-serif; }
+    .f-overm  { font-family: 'Overpass Mono', 'Consolas', monospace; }
+    .f-sofc   { font-family: 'Sofia Sans Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; }
+    .f-sofxc  { font-family: 'Sofia Sans Extra Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; }
+    .f-alum   { font-family: 'Alumni Sans', 'Roboto Condensed', 'Arial Narrow', sans-serif; }
+    .f-fira   { font-family: 'Fira Mono', 'Consolas', monospace; }
+    .f-hand   { font-family: 'Handjet', 'Consolas', monospace; }
+    .f-plexs  { font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif; }
+    .f-cup    { font-family: 'Cuprum', 'Roboto Condensed', sans-serif; }
+    .f-anon   { font-family: 'Anonymous Pro', 'Consolas', monospace; }
+    .f-comm   { font-family: 'Commissioner', 'Inter', sans-serif; }
+    .f-play   { font-family: 'Play', 'Segoe UI', sans-serif; }
+    .f-kelly  { font-family: 'Kelly Slab', 'Consolas', monospace; }
+    .f-bit    { font-family: 'Bitter', Georgia, serif; }
+    .f-pix    { font-family: 'Pixelify Sans', 'Consolas', monospace; }
+
+    /* ЕСКД Bottom Title Strip */
+    .eskd-foot {
+      border-top: var(--stroke-main) solid var(--line-main);
+      background: var(--surface-2);
+      display: grid;
+      grid-template-columns: auto auto auto minmax(0, 1fr);
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    .foot-cell {
+      padding: 8px 12px;
+      border-left: var(--stroke-thin) solid var(--line-thin);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+    .foot-cell:first-child { border-left: 0; }
+    .foot-cell strong {
+      font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
+      color: var(--text);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* Hide clunky scrollbars on touch horizontal strips */
+    .ctrl-group, .filter-pills { scrollbar-width: none; -ms-overflow-style: none; }
+    .ctrl-group::-webkit-scrollbar, .filter-pills::-webkit-scrollbar { display: none; }
+
+    /* Non-overlapping 44x44px hit-area expansion for compact controls on touch/mobile */
+    @media (pointer: coarse), (max-width: 860px) {
+      button:not(.swatch), .pill, .copy-fav-btn, #theme-toggle-btn {
+        min-block-size: 44px;
+        min-inline-size: 44px;
+        padding: 10px 14px;
+        font-size: 13px;
+      }
+      .ctrl-group button, .filter-pills .pill { flex-shrink: 0; }
+      .settings-summary { min-block-size: 52px; padding: 10px 14px; }
+      .fav-btn { width: 44px; height: auto; min-inline-size: 44px; min-block-size: 44px; font-size: 20px; }
+      .swatch, .tape-picker .swatch {
+        position: relative;
+        width: 32px;
+        height: 32px;
+        min-inline-size: 32px;
+        min-block-size: 32px;
+        padding: 0;
+        font-size: 11px;
+      }
+      .swatch::after, .tape-picker .swatch::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 44px;
+        height: 44px;
+      }
+      .tape-picker { gap: 12px; flex-wrap: wrap; }
+      .ctrl-group:has(.swatch) { gap: 12px; padding: 8px 10px; }
+      .field { min-block-size: 44px; }
+      /* 16px prevents iOS Safari auto-zoom on focus */
+      .field input { min-block-size: 44px; font-size: 16px; }
+      .copy-box textarea { font-size: 16px; }
+    }
+
+    @media (max-width: 1180px) { .cards-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 960px) {
+      .sheet { grid-template-columns: 1fr; }
+      .sheet-margin { display: none; }
+      .eskd-foot { grid-template-columns: 1fr 1fr; }
+      .foot-cell.foot-note { grid-column: 1 / -1; border-left: 0; border-top: var(--stroke-thin) solid var(--line-thin); }
+      .foot-cell:nth-child(3) { border-left: 0; border-top: var(--stroke-thin) solid var(--line-thin); }
+    }
+    @media (max-width: 860px) {
+      .sheet-wrap { padding: 8px max(8px, env(safe-area-inset-right, 0px)) max(20px, env(safe-area-inset-bottom, 0px)) max(8px, env(safe-area-inset-left, 0px)); }
+      .eskd-stamp { grid-template-columns: 1fr; }
+      .stamp-title { padding: 12px; }
+      .stamp-meta { border-left: 0; border-top: var(--stroke-main) solid var(--line-main); }
+      .settings-body { padding: 10px; }
+      .sheet-main { padding: 12px 10px 20px; gap: 12px; }
+      .ctrl-group { width: 100%; flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; padding: 5px; gap: 6px; }
+      .filter-pills { width: 100%; flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; padding: 2px 0; gap: 6px; }
+      .copy-fav-btn { width: 100%; }
+      .data-inputs { width: 100%; }
+      .field { flex: 1 1 120px; }
+      .field input, .field input#in-spec, .field input#in-num { width: 100%; min-width: 0; min-inline-size: 44px; }
+      .field-num { flex: 0 0 92px; }
+      .card-head-left { padding: 10px; }
+      .card-body { padding: 10px; }
+      .card-foot { padding: 10px 12px; flex-wrap: wrap; row-gap: 8px; }
+      .tape-stage { padding: 6px; }
+    }
+
+    .f-onest   { font-family: 'Onest', 'Inter', sans-serif; }
+    .f-ptsn    { font-family: 'PT Sans Narrow', 'Roboto Condensed', sans-serif; }
+    .f-firac   { font-family: 'Fira Sans Condensed', 'Roboto Condensed', sans-serif; }
+    .f-firaxc  { font-family: 'Fira Sans Extra Condensed', 'Roboto Condensed', sans-serif; }
+    .f-itight  { font-family: 'Inter Tight', 'Inter', sans-serif; }
+    .f-manrope { font-family: 'Manrope', 'Inter', sans-serif; }
+    .f-wix     { font-family: 'Wix Madefor Display', 'Inter', sans-serif; }
+    .f-rubik2  { font-family: 'Rubik', 'Inter', sans-serif; }
+    .f-rmono   { font-family: 'Roboto Mono', 'Consolas', monospace; }
+    .f-umono   { font-family: 'Ubuntu Mono', 'Consolas', monospace; }
+    .f-jost    { font-family: 'Jost', 'Inter', sans-serif; }
+    .f-geol    { font-family: 'Geologica', 'Inter', sans-serif; }
+    .f-mont    { font-family: 'Montserrat', 'Inter', sans-serif; }
+    .f-firas   { font-family: 'Fira Sans', 'Inter', sans-serif; }
+    .f-pts     { font-family: 'PT Sans', 'Inter', sans-serif; }
+    .f-scada   { font-family: 'Scada', 'Roboto Condensed', sans-serif; }
+    .f-martian { font-family: 'Martian Mono', 'JetBrains Mono', monospace; }
+    /* Latin-only (strictly restricted to shmelb selector in Mixer) */
+    .f-spaceg  { font-family: 'Space Grotesk', 'Inter', sans-serif; }
+    .f-barlowc { font-family: 'Barlow Condensed', 'Roboto Condensed', sans-serif; }
+    .f-archivo { font-family: 'Archivo', 'Inter', sans-serif; }
+    .f-plexsc  { font-family: 'IBM Plex Sans Condensed', 'Roboto Condensed', sans-serif; }
+    .f-chakra  { font-family: 'Chakra Petch', 'Tektur', sans-serif; }
+
+    /* Font Lab bar & Split-Font Mixer panel */
+    .lab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 12px;
+      background: var(--surface-2);
+      border: var(--stroke-main) solid var(--line-main);
+    }
+    .lab-bar .ctrl-group { background: var(--surface); }
+
+    .mixer-panel {
+      background: var(--surface-2);
+      border: var(--stroke-main) solid var(--line-main);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .mixer-panel[hidden] { display: none; }
+    .mixer-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .mixer-field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 0;
+    }
+    .mixer-field label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      color: var(--muted);
+    }
+    .mixer-field select {
+      width: 100%;
+      min-block-size: 38px;
+      padding: 6px 8px;
+      background: var(--surface);
+      color: var(--text);
+      border: var(--stroke-thin) solid var(--line-main);
+      border-radius: 0;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    .mixer-field select:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+    .mixer-summary-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border-top: var(--stroke-thin) solid var(--line-thin);
+      padding-top: 8px;
+    }
+    .mixer-recipe {
+      font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      color: var(--text);
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    .mixer-actions,
+    .filter-actions,
+    .page-banner-actions,
+    .comment-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .page-step-btns {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+      gap: 8px;
+    }
+    .sec-btn {
+      background: var(--surface);
+      border: var(--stroke-thin) solid var(--line-main);
+      color: var(--text);
+      border-radius: 0;
+      padding: 6px 12px;
+      min-block-size: 36px;
+      font-weight: 600;
+    }
+    .sec-btn.copied { background: var(--ok-bg); border-color: var(--ok-bg); color: var(--ok-ink); }
+    .sec-btn.danger-arm { background: #b82121; border-color: #b82121; color: #fff; }
+    .style-switcher {
+      border: var(--stroke-main) solid var(--line-main);
+      background: var(--surface-2);
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .style-switcher-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px 12px;
+    }
+    .switcher-title-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 6px 10px;
+      min-width: 0;
+    }
+    .switcher-title {
+      font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      color: var(--text);
+    }
+    .switcher-hint {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .switcher-progress {
+      font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+    .style-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .style-tile {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: space-between;
+      gap: 4px;
+      width: 100%;
+      min-width: 0;
+      min-block-size: 58px;
+      padding: 9px 10px;
+      text-align: left;
+      white-space: normal;
+      overflow-wrap: break-word;
+      line-height: 1.25;
+      background: var(--surface);
+      border: var(--stroke-main) solid var(--line-main);
+      color: var(--text);
+    }
+    .tile-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+    }
+    .tile-step { color: var(--muted); font-weight: 700; }
+    .tile-state { color: var(--muted); font-weight: 600; text-align: right; }
+    .tile-name {
+      font-family: 'Roboto Condensed', 'Arial Narrow', 'Inter', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: inherit;
+    }
+    .style-tile.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+    .style-tile.active .tile-step,
+    .style-tile.active .tile-state { color: var(--accent-ink); opacity: 0.92; }
+    .style-tile.has-picks:not(.active) {
+      border-color: var(--ok-bg);
+      box-shadow: inset 0 -3px 0 var(--ok-bg);
+    }
+    .style-tile.has-picks:not(.active) .tile-state { color: var(--ok-bg); font-weight: 700; }
+    .style-tile.is-skipped:not(.active) {
+      background: var(--surface-2);
+      border-style: dashed;
+      border-color: var(--muted);
+      color: var(--muted);
+    }
+    .style-tile.is-skipped:not(.active) .tile-name { text-decoration: line-through; }
+    .page-banner {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 12px;
+      background: var(--surface);
+      border: var(--stroke-main) solid var(--line-main);
+      border-left: 4px solid var(--accent);
+    }
+    .page-banner-top {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      min-width: 0;
+    }
+    .page-banner-kicker {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-family: 'IBM Plex Mono', 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .page-banner-kicker strong { color: var(--accent); font-weight: 700; }
+    .step-dots { display: inline-flex; align-items: center; gap: 4px; }
+    .step-dot {
+      width: 10px;
+      height: 10px;
+      border: 1.5px solid var(--line-main);
+      background: transparent;
+      display: inline-block;
+    }
+    .step-dot.is-done { background: var(--ok-bg); border-color: var(--ok-bg); }
+    .step-dot.is-skipped { background: var(--muted); border-color: var(--muted); border-style: dashed; }
+    .step-dot.is-active { background: var(--accent); border-color: var(--accent); }
+    .page-banner-title {
+      margin: 0;
+      font-family: 'Roboto Condensed', 'Arial Narrow', 'Inter', sans-serif;
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .page-nav-big {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+      gap: 8px;
+      width: 100%;
+    }
+    .nav-arrow-btn {
+      width: 100%;
+      min-width: 0;
+      min-block-size: 46px;
+      padding: 9px 12px;
+      font-size: 13.5px;
+      font-weight: 700;
+      white-space: normal;
+      overflow-wrap: break-word;
+      line-height: 1.25;
+      text-align: center;
+      border: var(--stroke-main) solid var(--line-main);
+      background: var(--surface-2);
+      color: var(--text);
+    }
+    .nav-next-btn {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+    .page-util-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+    }
+    .skip-btn,
+    #reset-page-btn {
+      white-space: normal;
+      overflow-wrap: break-word;
+      line-height: 1.25;
+    }
+    .skip-btn {
+      min-block-size: 42px;
+      padding: 8px 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      border: var(--stroke-thin) solid var(--line-main);
+      background: var(--surface-2);
+      color: var(--text);
+    }
+    .skip-btn.is-skipped-btn {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+    .skip-notice {
+      padding: 8px 10px;
+      border: var(--stroke-thin) dashed var(--line-main);
+      background: var(--surface-2);
+      font-size: 12px;
+      color: var(--text);
+      line-height: 1.4;
+    }
+    .skip-notice[hidden] { display: none; }
+    .lab-mode-bar { padding: 8px 10px; }
+    .comment-panel {
+      border: var(--stroke-main) solid var(--line-main);
+      background: var(--surface-2);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .comment-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .comment-title-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px;
+      min-width: 0;
+    }
+    .comment-heading {
+      font-family: 'Roboto Condensed', 'Arial Narrow', 'Inter', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .comment-status {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .comment-panel textarea {
+      width: 100%;
+      min-block-size: 82px;
+      resize: vertical;
+      padding: 9px 10px;
+      border: var(--stroke-thin) solid var(--line-main);
+      border-radius: 0;
+      background: var(--surface);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      font-size: 13.5px;
+      line-height: 1.45;
+    }
+    .comment-panel textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+    .comment-panel-top { padding: 10px 12px; gap: 6px; }
+    .comment-panel-top textarea { min-block-size: 56px; }
+    .comment-actions { justify-content: space-between; }
+    .comment-copy-btns {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    @media (max-width: 960px) {
+      .mixer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (pointer: coarse), (max-width: 860px) {
+      .mixer-field select { min-block-size: 44px; font-size: 16px; }
+      .comment-panel textarea { min-block-size: 96px; font-size: 16px; }
+      .comment-panel-top textarea { min-block-size: 76px; font-size: 16px; }
+      .style-tile { min-block-size: 62px; padding: 9px; }
+      .nav-arrow-btn { min-block-size: 48px; font-size: 13.5px; padding: 10px 10px; }
+      .skip-btn { min-block-size: 44px; flex: 1 1 200px; }
+      .page-banner button, .filter-actions button, .comment-actions button, .mixer-actions button {
+        min-block-size: 44px;
+        min-inline-size: 44px;
+      }
+      .lab-bar .ctrl-group { width: 100%; flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; padding: 5px; gap: 6px; }
+      .lab-bar .ctrl-group button { flex-shrink: 0; }
+    }
+    @media (max-width: 860px) {
+      .style-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .filter-actions, .comment-actions, .comment-copy-btns, .mixer-actions {
+        width: 100%;
+      }
+      .filter-actions .copy-fav-btn, .filter-actions .sec-btn,
+      .comment-copy-btns .copy-fav-btn, .comment-copy-btns .sec-btn,
+      .mixer-actions .copy-fav-btn, .mixer-actions .sec-btn,
+      #skip-page-bottom-btn {
+        width: 100%;
+      }
+      .page-util-row {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+      .page-step-btns {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+        gap: 8px;
+        width: 100%;
+      }
+    }
+    @media (max-width: 520px) {
+      .mixer-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <script>
+/**
+ * Minified by jsDelivr using Terser v5.37.0.
+ * Original file: /npm/qrcode-generator@1.4.4/qrcode.js
+ *
+ * Do NOT use SRI with dynamically generated files! More information: https://www.jsdelivr.com/using-sri-with-dynamic-files
+ */
+var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],f={},c=function(t,r){o=function(t){for(var r=new Array(t),e=0;e<t;e+=1){r[e]=new Array(t);for(var n=0;n<t;n+=1)r[e][n]=null}return r}(i=4*e+17),l(0,0),l(i-7,0),l(0,i-7),s(),h(),d(t,r),e>=7&&v(t),null==a&&(a=p(e,n,u)),w(a,r)},l=function(t,r){for(var e=-1;e<=7;e+=1)if(!(t+e<=-1||i<=t+e))for(var n=-1;n<=7;n+=1)r+n<=-1||i<=r+n||(o[t+e][r+n]=0<=e&&e<=6&&(0==n||6==n)||0<=n&&n<=6&&(0==e||6==e)||2<=e&&e<=4&&2<=n&&n<=4)},h=function(){for(var t=8;t<i-8;t+=1)null==o[t][6]&&(o[t][6]=t%2==0);for(var r=8;r<i-8;r+=1)null==o[6][r]&&(o[6][r]=r%2==0)},s=function(){for(var t=B.getPatternPosition(e),r=0;r<t.length;r+=1)for(var n=0;n<t.length;n+=1){var i=t[r],a=t[n];if(null==o[i][a])for(var u=-2;u<=2;u+=1)for(var f=-2;f<=2;f+=1)o[i+u][a+f]=-2==u||2==u||-2==f||2==f||0==u&&0==f}},v=function(t){for(var r=B.getBCHTypeNumber(e),n=0;n<18;n+=1){var a=!t&&1==(r>>n&1);o[Math.floor(n/3)][n%3+i-8-3]=a}for(n=0;n<18;n+=1){a=!t&&1==(r>>n&1);o[n%3+i-8-3][Math.floor(n/3)]=a}},d=function(t,r){for(var e=n<<3|r,a=B.getBCHTypeInfo(e),u=0;u<15;u+=1){var f=!t&&1==(a>>u&1);u<6?o[u][8]=f:u<8?o[u+1][8]=f:o[i-15+u][8]=f}for(u=0;u<15;u+=1){f=!t&&1==(a>>u&1);u<8?o[8][i-u-1]=f:u<9?o[8][15-u-1+1]=f:o[8][15-u-1]=f}o[i-8][8]=!t},w=function(t,r){for(var e=-1,n=i-1,a=7,u=0,f=B.getMaskFunction(r),c=i-1;c>0;c-=2)for(6==c&&(c-=1);;){for(var g=0;g<2;g+=1)if(null==o[n][c-g]){var l=!1;u<t.length&&(l=1==(t[u]>>>a&1)),f(n,c-g)&&(l=!l),o[n][c-g]=l,-1==(a-=1)&&(u+=1,a=7)}if((n+=e)<0||i<=n){n-=e,e=-e;break}}},p=function(t,r,e){for(var n=A.getRSBlocks(t,r),o=b(),i=0;i<e.length;i+=1){var a=e[i];o.put(a.getMode(),4),o.put(a.getLength(),B.getLengthInBits(a.getMode(),t)),a.write(o)}var u=0;for(i=0;i<n.length;i+=1)u+=n[i].dataCount;if(o.getLengthInBits()>8*u)throw"code length overflow. ("+o.getLengthInBits()+">"+8*u+")";for(o.getLengthInBits()+4<=8*u&&o.put(0,4);o.getLengthInBits()%8!=0;)o.putBit(!1);for(;!(o.getLengthInBits()>=8*u||(o.put(236,8),o.getLengthInBits()>=8*u));)o.put(17,8);return function(t,r){for(var e=0,n=0,o=0,i=new Array(r.length),a=new Array(r.length),u=0;u<r.length;u+=1){var f=r[u].dataCount,c=r[u].totalCount-f;n=Math.max(n,f),o=Math.max(o,c),i[u]=new Array(f);for(var g=0;g<i[u].length;g+=1)i[u][g]=255&t.getBuffer()[g+e];e+=f;var l=B.getErrorCorrectPolynomial(c),h=k(i[u],l.getLength()-1).mod(l);for(a[u]=new Array(l.getLength()-1),g=0;g<a[u].length;g+=1){var s=g+h.getLength()-a[u].length;a[u][g]=s>=0?h.getAt(s):0}}var v=0;for(g=0;g<r.length;g+=1)v+=r[g].totalCount;var d=new Array(v),w=0;for(g=0;g<n;g+=1)for(u=0;u<r.length;u+=1)g<i[u].length&&(d[w]=i[u][g],w+=1);for(g=0;g<o;g+=1)for(u=0;u<r.length;u+=1)g<a[u].length&&(d[w]=a[u][g],w+=1);return d}(o,n)};f.addData=function(t,r){var e=null;switch(r=r||"Byte"){case"Numeric":e=M(t);break;case"Alphanumeric":e=x(t);break;case"Byte":e=m(t);break;case"Kanji":e=L(t);break;default:throw"mode:"+r}u.push(e),a=null},f.isDark=function(t,r){if(t<0||i<=t||r<0||i<=r)throw t+","+r;return o[t][r]},f.getModuleCount=function(){return i},f.make=function(){if(e<1){for(var t=1;t<40;t++){for(var r=A.getRSBlocks(t,n),o=b(),i=0;i<u.length;i++){var a=u[i];o.put(a.getMode(),4),o.put(a.getLength(),B.getLengthInBits(a.getMode(),t)),a.write(o)}var g=0;for(i=0;i<r.length;i++)g+=r[i].dataCount;if(o.getLengthInBits()<=8*g)break}e=t}c(!1,function(){for(var t=0,r=0,e=0;e<8;e+=1){c(!0,e);var n=B.getLostPoint(f);(0==e||t>n)&&(t=n,r=e)}return r}())},f.createTableTag=function(t,r){t=t||2;var e="";e+='<table style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: "+(r=void 0===r?4*t:r)+"px;",e+='">',e+="<tbody>";for(var n=0;n<f.getModuleCount();n+=1){e+="<tr>";for(var o=0;o<f.getModuleCount();o+=1)e+='<td style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: 0px;",e+=" width: "+t+"px;",e+=" height: "+t+"px;",e+=" background-color: ",e+=f.isDark(n,o)?"#000000":"#ffffff",e+=";",e+='"/>';e+="</tr>"}return e+="</tbody>",e+="</table>"},f.createSvgTag=function(t,r,e,n){var o={};"object"==typeof arguments[0]&&(t=(o=arguments[0]).cellSize,r=o.margin,e=o.alt,n=o.title),t=t||2,r=void 0===r?4*t:r,(e="string"==typeof e?{text:e}:e||{}).text=e.text||null,e.id=e.text?e.id||"qrcode-description":null,(n="string"==typeof n?{text:n}:n||{}).text=n.text||null,n.id=n.text?n.id||"qrcode-title":null;var i,a,u,c,g=f.getModuleCount()*t+2*r,l="";for(c="l"+t+",0 0,"+t+" -"+t+",0 0,-"+t+"z ",l+='<svg version="1.1" xmlns="http://www.w3.org/2000/svg"',l+=o.scalable?"":' width="'+g+'px" height="'+g+'px"',l+=' viewBox="0 0 '+g+" "+g+'" ',l+=' preserveAspectRatio="xMinYMin meet"',l+=n.text||e.text?' role="img" aria-labelledby="'+y([n.id,e.id].join(" ").trim())+'"':"",l+=">",l+=n.text?'<title id="'+y(n.id)+'">'+y(n.text)+"</title>":"",l+=e.text?'<description id="'+y(e.id)+'">'+y(e.text)+"</description>":"",l+='<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>',l+='<path d="',a=0;a<f.getModuleCount();a+=1)for(u=a*t+r,i=0;i<f.getModuleCount();i+=1)f.isDark(a,i)&&(l+="M"+(i*t+r)+","+u+c);return l+='" stroke="transparent" fill="black"/>',l+="</svg>"},f.createDataURL=function(t,r){t=t||2,r=void 0===r?4*t:r;var e=f.getModuleCount()*t+2*r,n=r,o=e-r;return I(e,e,(function(r,e){if(n<=r&&r<o&&n<=e&&e<o){var i=Math.floor((r-n)/t),a=Math.floor((e-n)/t);return f.isDark(a,i)?0:1}return 1}))},f.createImgTag=function(t,r,e){t=t||2,r=void 0===r?4*t:r;var n=f.getModuleCount()*t+2*r,o="";return o+="<img",o+=' src="',o+=f.createDataURL(t,r),o+='"',o+=' width="',o+=n,o+='"',o+=' height="',o+=n,o+='"',e&&(o+=' alt="',o+=y(e),o+='"'),o+="/>"};var y=function(t){for(var r="",e=0;e<t.length;e+=1){var n=t.charAt(e);switch(n){case"<":r+="&lt;";break;case">":r+="&gt;";break;case"&":r+="&amp;";break;case'"':r+="&quot;";break;default:r+=n}}return r};return f.createASCII=function(t,r){if((t=t||1)<2)return function(t){t=void 0===t?2:t;var r,e,n,o,i,a=1*f.getModuleCount()+2*t,u=t,c=a-t,g={"██":"█","█ ":"▀"," █":"▄","  ":" "},l={"██":"▀","█ ":"▀"," █":" ","  ":" "},h="";for(r=0;r<a;r+=2){for(n=Math.floor((r-u)/1),o=Math.floor((r+1-u)/1),e=0;e<a;e+=1)i="█",u<=e&&e<c&&u<=r&&r<c&&f.isDark(n,Math.floor((e-u)/1))&&(i=" "),u<=e&&e<c&&u<=r+1&&r+1<c&&f.isDark(o,Math.floor((e-u)/1))?i+=" ":i+="█",h+=t<1&&r+1>=c?l[i]:g[i];h+="\n"}return a%2&&t>0?h.substring(0,h.length-a-1)+Array(a+1).join("▀"):h.substring(0,h.length-1)}(r);t-=1,r=void 0===r?2*t:r;var e,n,o,i,a=f.getModuleCount()*t+2*r,u=r,c=a-r,g=Array(t+1).join("██"),l=Array(t+1).join("  "),h="",s="";for(e=0;e<a;e+=1){for(o=Math.floor((e-u)/t),s="",n=0;n<a;n+=1)i=1,u<=n&&n<c&&u<=e&&e<c&&f.isDark(o,Math.floor((n-u)/t))&&(i=0),s+=i?g:l;for(o=0;o<t;o+=1)h+=s+"\n"}return h.substring(0,h.length-1)},f.renderTo2dContext=function(t,r){r=r||2;for(var e=f.getModuleCount(),n=0;n<e;n++)for(var o=0;o<e;o++)t.fillStyle=f.isDark(n,o)?"black":"white",t.fillRect(n*r,o*r,r,r)},f};t.stringToBytes=(t.stringToBytesFuncs={default:function(t){for(var r=[],e=0;e<t.length;e+=1){var n=t.charCodeAt(e);r.push(255&n)}return r}}).default,t.createStringToBytes=function(t,r){var e=function(){for(var e=S(t),n=function(){var t=e.read();if(-1==t)throw"eof";return t},o=0,i={};;){var a=e.read();if(-1==a)break;var u=n(),f=n()<<8|n();i[String.fromCharCode(a<<8|u)]=f,o+=1}if(o!=r)throw o+" != "+r;return i}(),n="?".charCodeAt(0);return function(t){for(var r=[],o=0;o<t.length;o+=1){var i=t.charCodeAt(o);if(i<128)r.push(i);else{var a=e[t.charAt(o)];"number"==typeof a?(255&a)==a?r.push(a):(r.push(a>>>8),r.push(255&a)):r.push(n)}}return r}};var r,e,n,o,i,a=1,u=2,f=4,c=8,g={L:1,M:0,Q:3,H:2},l=0,h=1,s=2,v=3,d=4,w=5,p=6,y=7,B=(r=[[],[6,18],[6,22],[6,26],[6,30],[6,34],[6,22,38],[6,24,42],[6,26,46],[6,28,50],[6,30,54],[6,32,58],[6,34,62],[6,26,46,66],[6,26,48,70],[6,26,50,74],[6,30,54,78],[6,30,56,82],[6,30,58,86],[6,34,62,90],[6,28,50,72,94],[6,26,50,74,98],[6,30,54,78,102],[6,28,54,80,106],[6,32,58,84,110],[6,30,58,86,114],[6,34,62,90,118],[6,26,50,74,98,122],[6,30,54,78,102,126],[6,26,52,78,104,130],[6,30,56,82,108,134],[6,34,60,86,112,138],[6,30,58,86,114,142],[6,34,62,90,118,146],[6,30,54,78,102,126,150],[6,24,50,76,102,128,154],[6,28,54,80,106,132,158],[6,32,58,84,110,136,162],[6,26,54,82,110,138,166],[6,30,58,86,114,142,170]],e=1335,n=7973,i=function(t){for(var r=0;0!=t;)r+=1,t>>>=1;return r},(o={}).getBCHTypeInfo=function(t){for(var r=t<<10;i(r)-i(e)>=0;)r^=e<<i(r)-i(e);return 21522^(t<<10|r)},o.getBCHTypeNumber=function(t){for(var r=t<<12;i(r)-i(n)>=0;)r^=n<<i(r)-i(n);return t<<12|r},o.getPatternPosition=function(t){return r[t-1]},o.getMaskFunction=function(t){switch(t){case l:return function(t,r){return(t+r)%2==0};case h:return function(t,r){return t%2==0};case s:return function(t,r){return r%3==0};case v:return function(t,r){return(t+r)%3==0};case d:return function(t,r){return(Math.floor(t/2)+Math.floor(r/3))%2==0};case w:return function(t,r){return t*r%2+t*r%3==0};case p:return function(t,r){return(t*r%2+t*r%3)%2==0};case y:return function(t,r){return(t*r%3+(t+r)%2)%2==0};default:throw"bad maskPattern:"+t}},o.getErrorCorrectPolynomial=function(t){for(var r=k([1],0),e=0;e<t;e+=1)r=r.multiply(k([1,C.gexp(e)],0));return r},o.getLengthInBits=function(t,r){if(1<=r&&r<10)switch(t){case a:return 10;case u:return 9;case f:case c:return 8;default:throw"mode:"+t}else if(r<27)switch(t){case a:return 12;case u:return 11;case f:return 16;case c:return 10;default:throw"mode:"+t}else{if(!(r<41))throw"type:"+r;switch(t){case a:return 14;case u:return 13;case f:return 16;case c:return 12;default:throw"mode:"+t}}},o.getLostPoint=function(t){for(var r=t.getModuleCount(),e=0,n=0;n<r;n+=1)for(var o=0;o<r;o+=1){for(var i=0,a=t.isDark(n,o),u=-1;u<=1;u+=1)if(!(n+u<0||r<=n+u))for(var f=-1;f<=1;f+=1)o+f<0||r<=o+f||0==u&&0==f||a==t.isDark(n+u,o+f)&&(i+=1);i>5&&(e+=3+i-5)}for(n=0;n<r-1;n+=1)for(o=0;o<r-1;o+=1){var c=0;t.isDark(n,o)&&(c+=1),t.isDark(n+1,o)&&(c+=1),t.isDark(n,o+1)&&(c+=1),t.isDark(n+1,o+1)&&(c+=1),0!=c&&4!=c||(e+=3)}for(n=0;n<r;n+=1)for(o=0;o<r-6;o+=1)t.isDark(n,o)&&!t.isDark(n,o+1)&&t.isDark(n,o+2)&&t.isDark(n,o+3)&&t.isDark(n,o+4)&&!t.isDark(n,o+5)&&t.isDark(n,o+6)&&(e+=40);for(o=0;o<r;o+=1)for(n=0;n<r-6;n+=1)t.isDark(n,o)&&!t.isDark(n+1,o)&&t.isDark(n+2,o)&&t.isDark(n+3,o)&&t.isDark(n+4,o)&&!t.isDark(n+5,o)&&t.isDark(n+6,o)&&(e+=40);var g=0;for(o=0;o<r;o+=1)for(n=0;n<r;n+=1)t.isDark(n,o)&&(g+=1);return e+=Math.abs(100*g/r/r-50)/5*10},o),C=function(){for(var t=new Array(256),r=new Array(256),e=0;e<8;e+=1)t[e]=1<<e;for(e=8;e<256;e+=1)t[e]=t[e-4]^t[e-5]^t[e-6]^t[e-8];for(e=0;e<255;e+=1)r[t[e]]=e;var n={glog:function(t){if(t<1)throw"glog("+t+")";return r[t]},gexp:function(r){for(;r<0;)r+=255;for(;r>=256;)r-=255;return t[r]}};return n}();function k(t,r){if(void 0===t.length)throw t.length+"/"+r;var e=function(){for(var e=0;e<t.length&&0==t[e];)e+=1;for(var n=new Array(t.length-e+r),o=0;o<t.length-e;o+=1)n[o]=t[o+e];return n}(),n={getAt:function(t){return e[t]},getLength:function(){return e.length},multiply:function(t){for(var r=new Array(n.getLength()+t.getLength()-1),e=0;e<n.getLength();e+=1)for(var o=0;o<t.getLength();o+=1)r[e+o]^=C.gexp(C.glog(n.getAt(e))+C.glog(t.getAt(o)));return k(r,0)},mod:function(t){if(n.getLength()-t.getLength()<0)return n;for(var r=C.glog(n.getAt(0))-C.glog(t.getAt(0)),e=new Array(n.getLength()),o=0;o<n.getLength();o+=1)e[o]=n.getAt(o);for(o=0;o<t.getLength();o+=1)e[o]^=C.gexp(C.glog(t.getAt(o))+r);return k(e,0).mod(t)}};return n}var A=function(){var t=[[1,26,19],[1,26,16],[1,26,13],[1,26,9],[1,44,34],[1,44,28],[1,44,22],[1,44,16],[1,70,55],[1,70,44],[2,35,17],[2,35,13],[1,100,80],[2,50,32],[2,50,24],[4,25,9],[1,134,108],[2,67,43],[2,33,15,2,34,16],[2,33,11,2,34,12],[2,86,68],[4,43,27],[4,43,19],[4,43,15],[2,98,78],[4,49,31],[2,32,14,4,33,15],[4,39,13,1,40,14],[2,121,97],[2,60,38,2,61,39],[4,40,18,2,41,19],[4,40,14,2,41,15],[2,146,116],[3,58,36,2,59,37],[4,36,16,4,37,17],[4,36,12,4,37,13],[2,86,68,2,87,69],[4,69,43,1,70,44],[6,43,19,2,44,20],[6,43,15,2,44,16],[4,101,81],[1,80,50,4,81,51],[4,50,22,4,51,23],[3,36,12,8,37,13],[2,116,92,2,117,93],[6,58,36,2,59,37],[4,46,20,6,47,21],[7,42,14,4,43,15],[4,133,107],[8,59,37,1,60,38],[8,44,20,4,45,21],[12,33,11,4,34,12],[3,145,115,1,146,116],[4,64,40,5,65,41],[11,36,16,5,37,17],[11,36,12,5,37,13],[5,109,87,1,110,88],[5,65,41,5,66,42],[5,54,24,7,55,25],[11,36,12,7,37,13],[5,122,98,1,123,99],[7,73,45,3,74,46],[15,43,19,2,44,20],[3,45,15,13,46,16],[1,135,107,5,136,108],[10,74,46,1,75,47],[1,50,22,15,51,23],[2,42,14,17,43,15],[5,150,120,1,151,121],[9,69,43,4,70,44],[17,50,22,1,51,23],[2,42,14,19,43,15],[3,141,113,4,142,114],[3,70,44,11,71,45],[17,47,21,4,48,22],[9,39,13,16,40,14],[3,135,107,5,136,108],[3,67,41,13,68,42],[15,54,24,5,55,25],[15,43,15,10,44,16],[4,144,116,4,145,117],[17,68,42],[17,50,22,6,51,23],[19,46,16,6,47,17],[2,139,111,7,140,112],[17,74,46],[7,54,24,16,55,25],[34,37,13],[4,151,121,5,152,122],[4,75,47,14,76,48],[11,54,24,14,55,25],[16,45,15,14,46,16],[6,147,117,4,148,118],[6,73,45,14,74,46],[11,54,24,16,55,25],[30,46,16,2,47,17],[8,132,106,4,133,107],[8,75,47,13,76,48],[7,54,24,22,55,25],[22,45,15,13,46,16],[10,142,114,2,143,115],[19,74,46,4,75,47],[28,50,22,6,51,23],[33,46,16,4,47,17],[8,152,122,4,153,123],[22,73,45,3,74,46],[8,53,23,26,54,24],[12,45,15,28,46,16],[3,147,117,10,148,118],[3,73,45,23,74,46],[4,54,24,31,55,25],[11,45,15,31,46,16],[7,146,116,7,147,117],[21,73,45,7,74,46],[1,53,23,37,54,24],[19,45,15,26,46,16],[5,145,115,10,146,116],[19,75,47,10,76,48],[15,54,24,25,55,25],[23,45,15,25,46,16],[13,145,115,3,146,116],[2,74,46,29,75,47],[42,54,24,1,55,25],[23,45,15,28,46,16],[17,145,115],[10,74,46,23,75,47],[10,54,24,35,55,25],[19,45,15,35,46,16],[17,145,115,1,146,116],[14,74,46,21,75,47],[29,54,24,19,55,25],[11,45,15,46,46,16],[13,145,115,6,146,116],[14,74,46,23,75,47],[44,54,24,7,55,25],[59,46,16,1,47,17],[12,151,121,7,152,122],[12,75,47,26,76,48],[39,54,24,14,55,25],[22,45,15,41,46,16],[6,151,121,14,152,122],[6,75,47,34,76,48],[46,54,24,10,55,25],[2,45,15,64,46,16],[17,152,122,4,153,123],[29,74,46,14,75,47],[49,54,24,10,55,25],[24,45,15,46,46,16],[4,152,122,18,153,123],[13,74,46,32,75,47],[48,54,24,14,55,25],[42,45,15,32,46,16],[20,147,117,4,148,118],[40,75,47,7,76,48],[43,54,24,22,55,25],[10,45,15,67,46,16],[19,148,118,6,149,119],[18,75,47,31,76,48],[34,54,24,34,55,25],[20,45,15,61,46,16]],r=function(t,r){var e={};return e.totalCount=t,e.dataCount=r,e},e={};return e.getRSBlocks=function(e,n){var o=function(r,e){switch(e){case g.L:return t[4*(r-1)+0];case g.M:return t[4*(r-1)+1];case g.Q:return t[4*(r-1)+2];case g.H:return t[4*(r-1)+3];default:return}}(e,n);if(void 0===o)throw"bad rs block @ typeNumber:"+e+"/errorCorrectionLevel:"+n;for(var i=o.length/3,a=[],u=0;u<i;u+=1)for(var f=o[3*u+0],c=o[3*u+1],l=o[3*u+2],h=0;h<f;h+=1)a.push(r(c,l));return a},e}(),b=function(){var t=[],r=0,e={getBuffer:function(){return t},getAt:function(r){var e=Math.floor(r/8);return 1==(t[e]>>>7-r%8&1)},put:function(t,r){for(var n=0;n<r;n+=1)e.putBit(1==(t>>>r-n-1&1))},getLengthInBits:function(){return r},putBit:function(e){var n=Math.floor(r/8);t.length<=n&&t.push(0),e&&(t[n]|=128>>>r%8),r+=1}};return e},M=function(t){var r=a,e=t,n={getMode:function(){return r},getLength:function(t){return e.length},write:function(t){for(var r=e,n=0;n+2<r.length;)t.put(o(r.substring(n,n+3)),10),n+=3;n<r.length&&(r.length-n==1?t.put(o(r.substring(n,n+1)),4):r.length-n==2&&t.put(o(r.substring(n,n+2)),7))}},o=function(t){for(var r=0,e=0;e<t.length;e+=1)r=10*r+i(t.charAt(e));return r},i=function(t){if("0"<=t&&t<="9")return t.charCodeAt(0)-"0".charCodeAt(0);throw"illegal char :"+t};return n},x=function(t){var r=u,e=t,n={getMode:function(){return r},getLength:function(t){return e.length},write:function(t){for(var r=e,n=0;n+1<r.length;)t.put(45*o(r.charAt(n))+o(r.charAt(n+1)),11),n+=2;n<r.length&&t.put(o(r.charAt(n)),6)}},o=function(t){if("0"<=t&&t<="9")return t.charCodeAt(0)-"0".charCodeAt(0);if("A"<=t&&t<="Z")return t.charCodeAt(0)-"A".charCodeAt(0)+10;switch(t){case" ":return 36;case"$":return 37;case"%":return 38;case"*":return 39;case"+":return 40;case"-":return 41;case".":return 42;case"/":return 43;case":":return 44;default:throw"illegal char :"+t}};return n},m=function(r){var e=f,n=t.stringToBytes(r),o={getMode:function(){return e},getLength:function(t){return n.length},write:function(t){for(var r=0;r<n.length;r+=1)t.put(n[r],8)}};return o},L=function(r){var e=c,n=t.stringToBytesFuncs.SJIS;if(!n)throw"sjis not supported.";!function(){var t=n("友");if(2!=t.length||38726!=(t[0]<<8|t[1]))throw"sjis not supported."}();var o=n(r),i={getMode:function(){return e},getLength:function(t){return~~(o.length/2)},write:function(t){for(var r=o,e=0;e+1<r.length;){var n=(255&r[e])<<8|255&r[e+1];if(33088<=n&&n<=40956)n-=33088;else{if(!(57408<=n&&n<=60351))throw"illegal char at "+(e+1)+"/"+n;n-=49472}n=192*(n>>>8&255)+(255&n),t.put(n,13),e+=2}if(e<r.length)throw"illegal char at "+(e+1)}};return i},D=function(){var t=[],r={writeByte:function(r){t.push(255&r)},writeShort:function(t){r.writeByte(t),r.writeByte(t>>>8)},writeBytes:function(t,e,n){e=e||0,n=n||t.length;for(var o=0;o<n;o+=1)r.writeByte(t[o+e])},writeString:function(t){for(var e=0;e<t.length;e+=1)r.writeByte(t.charCodeAt(e))},toByteArray:function(){return t},toString:function(){var r="";r+="[";for(var e=0;e<t.length;e+=1)e>0&&(r+=","),r+=t[e];return r+="]"}};return r},S=function(t){var r=t,e=0,n=0,o=0,i={read:function(){for(;o<8;){if(e>=r.length){if(0==o)return-1;throw"unexpected end of file./"+o}var t=r.charAt(e);if(e+=1,"="==t)return o=0,-1;t.match(/^\s$/)||(n=n<<6|a(t.charCodeAt(0)),o+=6)}var i=n>>>o-8&255;return o-=8,i}},a=function(t){if(65<=t&&t<=90)return t-65;if(97<=t&&t<=122)return t-97+26;if(48<=t&&t<=57)return t-48+52;if(43==t)return 62;if(47==t)return 63;throw"c:"+t};return i},I=function(t,r,e){for(var n=function(t,r){var e=t,n=r,o=new Array(t*r),i={setPixel:function(t,r,n){o[r*e+t]=n},write:function(t){t.writeString("GIF87a"),t.writeShort(e),t.writeShort(n),t.writeByte(128),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(255),t.writeByte(255),t.writeByte(255),t.writeString(","),t.writeShort(0),t.writeShort(0),t.writeShort(e),t.writeShort(n),t.writeByte(0);var r=a(2);t.writeByte(2);for(var o=0;r.length-o>255;)t.writeByte(255),t.writeBytes(r,o,255),o+=255;t.writeByte(r.length-o),t.writeBytes(r,o,r.length-o),t.writeByte(0),t.writeString(";")}},a=function(t){for(var r=1<<t,e=1+(1<<t),n=t+1,i=u(),a=0;a<r;a+=1)i.add(String.fromCharCode(a));i.add(String.fromCharCode(r)),i.add(String.fromCharCode(e));var f,c,g,l=D(),h=(f=l,c=0,g=0,{write:function(t,r){if(t>>>r!=0)throw"length over";for(;c+r>=8;)f.writeByte(255&(t<<c|g)),r-=8-c,t>>>=8-c,g=0,c=0;g|=t<<c,c+=r},flush:function(){c>0&&f.writeByte(g)}});h.write(r,n);var s=0,v=String.fromCharCode(o[s]);for(s+=1;s<o.length;){var d=String.fromCharCode(o[s]);s+=1,i.contains(v+d)?v+=d:(h.write(i.indexOf(v),n),i.size()<4095&&(i.size()==1<<n&&(n+=1),i.add(v+d)),v=d)}return h.write(i.indexOf(v),n),h.write(e,n),h.flush(),l.toByteArray()},u=function(){var t={},r=0,e={add:function(n){if(e.contains(n))throw"dup key:"+n;t[n]=r,r+=1},size:function(){return r},indexOf:function(r){return t[r]},contains:function(r){return void 0!==t[r]}};return e};return i}(t,r),o=0;o<r;o+=1)for(var i=0;i<t;i+=1)n.setPixel(i,o,e(i,o));var a=D();n.write(a);for(var u=function(){var t=0,r=0,e=0,n="",o={},i=function(t){n+=String.fromCharCode(a(63&t))},a=function(t){if(t<0);else{if(t<26)return 65+t;if(t<52)return t-26+97;if(t<62)return t-52+48;if(62==t)return 43;if(63==t)return 47}throw"n:"+t};return o.writeByte=function(n){for(t=t<<8|255&n,r+=8,e+=1;r>=6;)i(t>>>r-6),r-=6},o.flush=function(){if(r>0&&(i(t<<6-r),t=0,r=0),e%3!=0)for(var o=3-e%3,a=0;a<o;a+=1)n+="="},o.toString=function(){return n},o}(),f=a.toByteArray(),c=0;c<f.length;c+=1)u.writeByte(f[c]);return u.flush(),"data:image/gif;base64,"+u};return t}();qrcode.stringToBytesFuncs["UTF-8"]=function(t){return function(t){for(var r=[],e=0;e<t.length;e++){var n=t.charCodeAt(e);n<128?r.push(n):n<2048?r.push(192|n>>6,128|63&n):n<55296||n>=57344?r.push(224|n>>12,128|n>>6&63,128|63&n):(e++,n=65536+((1023&n)<<10|1023&t.charCodeAt(e)),r.push(240|n>>18,128|n>>12&63,128|n>>6&63,128|63&n))}return r}(t)},function(t){"function"==typeof define&&define.amd?define([],t):"object"==typeof exports&&(module.exports=t())}((function(){return qrcode}));
+//# sourceMappingURL=/sm/26b4b0d0b1e283d6b3ec9857ac597d7a60c76ac17be1ef4c965f03086de426bb.map
+  </script>
+</head>
+<body>
+  <div class="sheet-wrap">
+    <div class="sheet">
+      <aside class="sheet-margin" aria-hidden="true">
+        <div class="margin-cell"><span>Инв. № подл.</span></div>
+        <div class="margin-cell"><span>Подп. и дата</span></div>
+        <div class="margin-cell"><span>ГОСТ 2.104 · 2.303</span></div>
+      </aside>
+
+      <div class="sheet-content">
+        <header class="eskd-head">
+          <div class="eskd-stamp">
+            <div class="stamp-title">
+              <h1>Шрифтовая лаборатория — shmelb / ШМЕЛЬ</h1>
+              <p>4 независимых листа (#49, #216, #57, #113) × 32 проверенных шрифта с кириллицей. Выбор шрифтов, параметры и комментарий хранятся отдельно для каждого стиля и копируются пачкой.</p>
+            </div>
+            <div class="stamp-meta">
+              <div class="stamp-cell span-2">
+                <span class="stamp-k">Обозначение</span>
+                <span class="stamp-v">ШМЛБ.ШР.2026-ЛБ</span>
+              </div>
+              <div class="stamp-cell row-start">
+                <span class="stamp-k">Масштаб</span>
+                <span class="stamp-v" id="stamp-scale">Авто</span>
+              </div>
+              <div class="stamp-cell stamp-theme-cell">
+                <button type="button" id="theme-toggle-btn" aria-label="Переключить тему оформления">
+                  <span class="stamp-k">Тема</span>
+                  <span class="stamp-v" id="theme-toggle-label">Авто</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <details id="settings-drawer" class="settings">
+            <summary class="settings-summary">
+              <span class="summary-left">Настройки</span>
+              <span class="summary-status" id="summary-status">Авто / Все 4 / Лист 1/4 (#49) / Студентам</span>
+            </summary>
+            <div class="settings-body">
+              <div class="ctrl-row">
+                <div class="ctrl-group" id="theme-controls">
+                  <span class="ctrl-label">Тема</span>
+                  <button type="button" data-theme-choice="system">Система</button>
+                  <button type="button" data-theme-choice="light">Ватман</button>
+                  <button type="button" data-theme-choice="dark">САПР</button>
+                </div>
+                <div class="ctrl-group" id="format-controls">
+                  <span class="ctrl-label">Формат</span>
+                  <button type="button" data-format="big">24 + 12 мм</button>
+                  <button type="button" data-format="all4" class="active">Все 4</button>
+                  <button type="button" data-format="small">9 мм + Хлястик</button>
+                </div>
+                <div class="ctrl-group" id="latcase-controls">
+                  <span class="ctrl-label">Регистр Лат</span>
+                  <button type="button" data-latcase="auto" class="active">По макету</button>
+                  <button type="button" data-latcase="lower">shmelb</button>
+                  <button type="button" data-latcase="upper">SHMELB</button>
+                </div>
+                <div class="ctrl-group" id="cyrtrack-controls">
+                  <span class="ctrl-label">Трекинг Кир</span>
+                  <button type="button" data-cyrtrack="0" class="active">0</button>
+                  <button type="button" data-cyrtrack="0.25">+0.25</button>
+                  <button type="button" data-cyrtrack="0.5">+0.5</button>
+                </div>
+                <div class="ctrl-group" id="weight-controls">
+                  <span class="ctrl-label">Вес</span>
+                  <button type="button" data-weight="auto" class="active">По макету</button>
+                  <button type="button" data-weight="700">700</button>
+                  <button type="button" data-weight="800">800</button>
+                  <button type="button" data-weight="900">900</button>
+                </div>
+                <div class="ctrl-group" id="mono-controls">
+                  <span class="ctrl-label">Mono</span>
+                  <button type="button" data-mono="auto" class="active">По макету</button>
+                  <button type="button" data-mono="f-plex">Plex</button>
+                  <button type="button" data-mono="f-ptm">PT Mono</button>
+                  <button type="button" data-mono="f-gmono">Geist</button>
+                  <button type="button" data-mono="f-fira">Fira</button>
+                  <button type="button" data-mono="f-jb">JetBrains</button>
+                  <button type="button" data-mono="f-martian">Martian</button>
+                </div>
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-group" id="mode-controls">
+                  <span class="ctrl-label">Режим</span>
+                  <button type="button" data-mode="student" class="active">Студентам</button>
+                  <button type="button" data-mode="home">Дома</button>
+                </div>
+                <div class="ctrl-group" id="qr-controls">
+                  <span class="ctrl-label">QR</span>
+                  <button type="button" data-qr="tg">Telegram</button>
+                  <button type="button" data-qr="tel">Телефон</button>
+                  <button type="button" data-qr="both" class="active">Оба</button>
+                </div>
+                <div class="ctrl-group" id="scale-controls">
+                  <span class="ctrl-label">Масштаб</span>
+                  <button type="button" data-scale="auto" class="active">Авто</button>
+                  <button type="button" data-scale="1">1:1</button>
+                  <button type="button" data-scale="2">2×</button>
+                  <button type="button" data-scale="3">3×</button>
+                </div>
+                <div class="ctrl-group" id="global-tape-controls">
+                  <span class="ctrl-label">Все ленты</span>
+                  <button type="button" class="swatch" data-tape="tape-black" title="Белый на черной" style="background:#111113;color:#fff;">A</button>
+                  <button type="button" class="swatch" data-tape="tape-silver" title="Черный на серебре" style="background:#c6cacf;color:#000;">A</button>
+                  <button type="button" class="swatch" data-tape="tape-yellow" title="Черный на желтой" style="background:#f0c818;color:#000;">A</button>
+                  <button type="button" class="swatch" data-tape="tape-red" title="Белый на красной" style="background:#b82121;color:#fff;">A</button>
+                  <button type="button" class="swatch active" data-tape="tape-white" title="Черный на белой" style="background:#f2f2ee;color:#000;">A</button>
+                  <button type="button" class="swatch" data-tape="tape-clear" title="Белый на прозрачной" style="background:#2d3038;color:#fff;border-style:dashed;">A</button>
+                </div>
+                <div class="ctrl-group">
+                  <button type="button" id="toggle-guides">Поля</button>
+                </div>
+              </div>
+              <div class="ctrl-row">
+                <div class="ctrl-group" id="preset-controls">
+                  <span class="ctrl-label">Пример</span>
+                  <button type="button" data-preset="filter" class="active">Фильтр</button>
+                  <button type="button" data-preset="batt">АКБ</button>
+                  <button type="button" data-preset="cable">Кабель</button>
+                  <button type="button" data-preset="charger">Зарядка</button>
+                  <button type="button" data-preset="ssd">Диск</button>
+                </div>
+                <div class="data-inputs">
+                  <div class="field"><label for="in-item">Предмет</label><input id="in-item" type="text" value="BPM 1/8" maxlength="14" /></div>
+                  <div class="field"><label for="in-spec">Параметр</label><input id="in-spec" type="text" value="82mm" maxlength="10" /></div>
+                  <div class="field field-num"><label for="in-num">№</label><input id="in-num" type="text" value="01" maxlength="3" /></div>
+                </div>
+              </div>
+            </div>
+          </details>
+        </header>
+
+        <main class="sheet-main">
+          <section class="style-switcher" id="style-switcher" aria-label="Выбор макета наклейки">
+            <div class="style-switcher-head">
+              <div class="switcher-title-wrap">
+                <span class="switcher-title">МАКЕТЫ НАКЛЕЕК (4 ВАРИАНТА)</span>
+                <span class="switcher-hint">Пройдись по всем 4 — нажимай на карточки или стрелки ниже</span>
+              </div>
+              <strong class="switcher-progress" id="switcher-progress">Пройдено: 0 из 4</strong>
+            </div>
+            <div class="style-grid" id="design-controls" role="tablist" aria-label="Стили наклеек"></div>
+          </section>
+
+          <section class="page-banner" id="page-banner" aria-live="polite">
+            <div class="page-banner-top">
+              <div class="page-banner-kicker">
+                <strong id="page-sheet-num">Макет 1 из 4</strong>
+                <span class="step-dots" id="page-step-dots" aria-hidden="true"></span>
+                <span id="page-sheet-stats">★0 · без комментария</span>
+              </div>
+              <h2 class="page-banner-title" id="page-sheet-title">#49 — Streetwear Box</h2>
+            </div>
+            <div class="page-nav-big">
+              <button type="button" class="nav-arrow-btn nav-prev-btn" id="nav-prev-top" data-step="-1">← Пред.: #113</button>
+              <button type="button" class="nav-arrow-btn nav-next-btn" id="nav-next-top" data-step="1">След. макет: #216 →</button>
+            </div>
+            <div class="page-util-row">
+              <button type="button" class="skip-btn" id="skip-page-btn">✕ Пропустить макет (не нравится)</button>
+              <button type="button" class="sec-btn" id="reset-page-btn">Сбросить лист</button>
+            </div>
+            <div class="skip-notice" id="skip-notice" hidden></div>
+          </section>
+
+          <section class="comment-panel comment-panel-top" id="design-comment-top-box" aria-label="Комментарий к стилю (верхний)">
+            <div class="comment-head">
+              <div class="comment-title-wrap">
+                <span class="ctrl-label" id="comment-top-sheet-code">Макет #49</span>
+                <label class="comment-heading" id="comment-top-heading" for="design-comment-top">Комментарий к стилю «Streetwear Box»</label>
+              </div>
+              <span class="comment-status" id="comment-top-status"></span>
+            </div>
+            <textarea id="design-comment-top" rows="2" maxlength="600" placeholder="Заметка по стилю (дублируется внизу)"></textarea>
+          </section>
+
+          <div class="lab-bar lab-mode-bar">
+            <div class="ctrl-group" id="lab-mode-controls">
+              <span class="ctrl-label">Режим лабы</span>
+              <button type="button" data-labmode="matrix" class="active">Сравнить 32 шрифта</button>
+              <button type="button" data-labmode="mixer">Миксер: Лат ≠ Кир</button>
+            </div>
+          </div>
+
+          <section class="mixer-panel" id="mixer-panel" hidden>
+            <div class="mixer-grid">
+              <div class="mixer-field">
+                <label for="sel-lat">Латиница (shmelb)</label>
+                <select id="sel-lat"></select>
+              </div>
+              <div class="mixer-field">
+                <label for="sel-cyr">Кириллица (ШМЕЛЬ — только CYR)</label>
+                <select id="sel-cyr"></select>
+              </div>
+              <div class="mixer-field">
+                <label for="sel-mono">Данные / контакты (Mono)</label>
+                <select id="sel-mono"></select>
+              </div>
+              <div class="mixer-field">
+                <label for="sel-mixer-scope">Показать в миксере</label>
+                <select id="sel-mixer-scope">
+                  <option value="current">Текущий макет (все 4 формата)</option>
+                  <option value="all4">Все 4 макета (24 + 12 мм)</option>
+                </select>
+              </div>
+            </div>
+            <div class="mixer-summary-row">
+              <div class="mixer-recipe" id="mixer-recipe"></div>
+              <div class="mixer-actions">
+                <button type="button" class="sec-btn" id="add-mixer-note-btn">В заметку стиля</button>
+                <button type="button" class="copy-fav-btn" id="copy-mixer-btn">Скопировать рецепт</button>
+              </div>
+            </div>
+          </section>
+
+          <div class="filter-bar" id="matrix-filter-bar">
+            <div class="filter-pills" id="filter-pills"></div>
+            <div class="filter-actions">
+              <button type="button" class="copy-fav-btn" id="copy-fav-btn">Скопировать всё пачкой (0 стилей)</button>
+              <button type="button" class="sec-btn" id="copy-current-btn">Только #49 (0)</button>
+            </div>
+          </div>
+          <div class="copy-box" id="copy-fallback-box" hidden>
+            <div class="copy-box-head">
+              <span class="ctrl-label">Список / рецепт шрифтов (скопируйте текст ниже)</span>
+              <div class="copy-box-actions">
+                <button type="button" id="copy-select-btn">Выделить и копировать</button>
+                <button type="button" id="copy-close-btn">Закрыть</button>
+              </div>
+            </div>
+            <textarea id="copy-fallback-text" readonly rows="8" aria-label="Скопированный текст"></textarea>
+          </div>
+          <div class="cards-grid" id="cards-root"></div>
+
+          <section class="comment-panel" id="design-comment-box" aria-label="Комментарий к стилю">
+            <div class="comment-head">
+              <div class="comment-title-wrap">
+                <span class="ctrl-label" id="comment-sheet-code">Макет #49</span>
+                <label class="comment-heading" id="comment-heading" for="design-comment">Комментарий к стилю «Streetwear Box»</label>
+              </div>
+              <span class="comment-status" id="comment-status"></span>
+            </div>
+            <textarea id="design-comment" rows="3" maxlength="600" placeholder="Заметка к этому стилю (шрифты, кириллица, что поправить) — попадёт в блок этого стиля при копировании пачкой"></textarea>
+            <div class="comment-actions">
+              <div class="comment-copy-btns">
+                <button type="button" class="copy-fav-btn" id="copy-batch-bottom-btn">Скопировать всё пачкой (0 стилей)</button>
+                <button type="button" class="sec-btn" id="copy-current-bottom-btn">Только #49 (0)</button>
+              </div>
+              <button type="button" class="skip-btn" id="skip-page-bottom-btn">✕ Пропустить макет</button>
+              <div class="page-step-btns">
+                <button type="button" class="nav-arrow-btn nav-prev-btn" id="nav-prev-bot" data-step="-1">← #113</button>
+                <button type="button" class="nav-arrow-btn nav-next-btn" id="nav-next-bot" data-step="1">След.: #216 →</button>
+              </div>
+            </div>
+          </section>
+        </main>
+
+        <footer class="eskd-foot">
+          <div class="foot-cell"><span>Ветка</span><strong>font-lab</strong></div>
+          <div class="foot-cell"><span>Основа</span><strong>winners-8.html</strong></div>
+          <div class="foot-cell"><span>Лист</span><strong id="foot-sheet">1 / 4</strong></div>
+          <div class="foot-cell foot-note">QR-коды работают 100% офлайн. Звёздочки, настройки шрифтов и комментарии сохраняются отдельно для каждого из 4 стилей. Шрифты с пометкой [лат] доступны только для латиницы в миксере.</div>
+        </footer>
+      </div>
+    </div>
+  </div>
+  <script>
+    const CONTACT = { phoneRaw: '+79250997729', phonePretty: '+7 925 099-77-29', tgHandle: '@shmelb777', tgUrl: 'https://t.me/shmelb777' };
+    const PRESETS = {
+      filter:  { item: 'BPM 1/8',  specLat: '82mm',  specCyr: '82мм',  num: '01' },
+      batt:    { item: 'V-MOUNT',  specLat: '98Wh',  specCyr: '98Втч', num: '02' },
+      cable:   { item: 'SDI 12G',  specLat: '1.5m',  specCyr: '1.5м',  num: '03' },
+      charger: { item: 'GaN 140W', specLat: 'USB-C', specCyr: 'USB-C', num: '04' },
+      ssd:     { item: 'SSD 2TB',  specLat: 'NVMe',  specCyr: 'NVMe',  num: '05' }
+    };
+    const TAPES = [
+      { cls: 'tape-black',  title: 'Белый на черной',     bg: '#111113', fg: '#fff' },
+      { cls: 'tape-silver', title: 'Черный на серебре',   bg: '#c6cacf', fg: '#000' },
+      { cls: 'tape-yellow', title: 'Черный на желтой',    bg: '#f0c818', fg: '#000' },
+      { cls: 'tape-red',    title: 'Белый на красной',    bg: '#b82121', fg: '#fff' },
+      { cls: 'tape-white',  title: 'Черный на белой',     bg: '#f2f2ee', fg: '#000' },
+      { cls: 'tape-clear',  title: 'Белый на прозрачной', bg: '#2d3038', fg: '#fff', dashed: true }
+    ];
+
+    const FONT_CATS = [
+      { id: 'all',    label: 'Все' },
+      { id: 'native', label: 'Родная кириллица' },
+      { id: 'narrow', label: 'Узкие DIN/ГОСТ' },
+      { id: 'swiss',  label: 'Швейцария / Техно' },
+      { id: 'char',   label: 'Характерные' },
+      { id: 'fav',    label: '★ Избранные' }
+    ];
+    const FONT_CAT_LABELS = {
+      native: 'Родная кириллица',
+      narrow: 'Узкие DIN/ГОСТ',
+      swiss:  'Швейцария / Техно',
+      char:   'Характерные'
+    };
+
+    // 32 verified CYR_OK fonts for matrix comparison (fsScale normalizes unusually tall glyphs)
+    const LAB_FONTS = [
+      { id: 'F01', cls: 'f-golos',   name: 'Golos Text',              cat: 'native', mono: 'f-ptm',     fsScale: 0.96, note: 'Отечественный неогротеск: ровные Л/Д/М и строгая латиница.' },
+      { id: 'F02', cls: 'f-onest',   name: 'Onest',                   cat: 'native', mono: 'f-ptm',     fsScale: 0.96, note: 'Собранный современный гротеск с широкой читаемостью кириллицы.' },
+      { id: 'F03', cls: 'f-ptsn',    name: 'PT Sans Narrow',          cat: 'narrow', mono: 'f-ptm',     fsScale: 1.00, note: 'Узкий бланочный стандарт РФ, отлично экономит ширину на 12 мм.' },
+      { id: 'F04', cls: 'f-firac',   name: 'Fira Sans Condensed',     cat: 'narrow', mono: 'f-fira',    fsScale: 0.98, note: 'Технически острый узкий гротеск, чёткий в обоих алфавитах.' },
+      { id: 'F05', cls: 'f-firaxc',  name: 'Fira Sans Extra Cond',    cat: 'narrow', mono: 'f-fira',    fsScale: 1.02, note: 'Сверхплотный приборный силуэт, вмещает длинные подписи.' },
+      { id: 'F06', cls: 'f-cond',    name: 'Roboto Condensed',        cat: 'narrow', mono: 'f-plex',    fsScale: 1.00, note: 'Классическая база ГОСТ/DIN, одинаковая плотность Лат и Кир.' },
+      { id: 'F07', cls: 'f-sofc',    name: 'Sofia Sans Condensed',    cat: 'narrow', mono: 'f-plex',    fsScale: 0.98, note: 'Более жёсткий геометричный конкурент Roboto Condensed.' },
+      { id: 'F08', cls: 'f-oswald',  name: 'Oswald',                  cat: 'narrow', mono: 'f-jb',      fsScale: 0.94, note: 'Плакатный узкий шрифт — на 180 dpi держит край без каши.' },
+      { id: 'F09', cls: 'f-geist',   name: 'Geist',                   cat: 'swiss',  mono: 'f-gmono',   fsScale: 0.95, note: 'Холодная точность в духе Teenage Engineering / швейцарских сеток.' },
+      { id: 'F10', cls: 'f-itight',  name: 'Inter Tight',             cat: 'swiss',  mono: 'f-jb',      fsScale: 0.95, note: 'Плотный Inter для заголовков — латиница строгая, кириллица компактна.' },
+      { id: 'F11', cls: 'f-plexs',   name: 'IBM Plex Sans',           cat: 'swiss',  mono: 'f-plex',    fsScale: 0.95, note: 'Промышленный характер IBM, честные пропорции Ш и М.' },
+      { id: 'F12', cls: 'f-over',    name: 'Overpass',                cat: 'swiss',  mono: 'f-overm',   fsScale: 0.95, note: 'По мотивам дорожных знаков Highway Gothic с открытыми формами.' },
+      { id: 'F13', cls: 'f-manrope', name: 'Manrope',                 cat: 'swiss',  mono: 'f-jb',      fsScale: 0.95, note: 'Чистая геометрия; хорош в строчном shmelb и на белой/чёрной ленте.' },
+      { id: 'F14', cls: 'f-wix',     name: 'Wix Madefor Display',     cat: 'swiss',  mono: 'f-gmono',   fsScale: 0.94, note: 'Упругий широкий гротеск с чёткой кириллицей.' },
+      { id: 'F15', cls: 'f-rubik2',  name: 'Rubik',                   cat: 'char',   mono: 'f-plex',    fsScale: 0.94, note: 'Слегка скруглённые углы — мягче брутализма, но технически цепко.' },
+      { id: 'F16', cls: 'f-alum',    name: 'Alumni Sans',             cat: 'char',   mono: 'f-fira',    fsScale: 0.86, note: 'Сверхвысокий плакатный шрифт — на 24 мм выглядит как постер.' },
+      { id: 'F17', cls: 'f-tektur',  name: 'Tektur',                  cat: 'char',   mono: 'f-plex',    fsScale: 0.94, note: 'Угловатая кибер-геометрия: хорошо дружит с 1-битной термопечатью.' },
+      { id: 'F18', cls: 'f-hand',    name: 'Handjet (Dot-Matrix)',    cat: 'char',   mono: 'f-plex',    fsScale: 0.96, note: 'Чёткий точечно-матричный шрифт Nothing OS с читаемой B/Ш.' },
+      { id: 'F19', cls: 'f-jost',    name: 'Jost',                    cat: 'swiss',  mono: 'f-plex',    fsScale: 0.94, note: 'Геометрия в духе Futura / Braun 60-х, ровная чистая кириллица.' },
+      { id: 'F20', cls: 'f-geol',    name: 'Geologica',               cat: 'native', mono: 'f-gmono',   fsScale: 0.94, note: 'Чистая современная кириллица без лишних засечек — собранный ШМЕЛЬ.' },
+      { id: 'F21', cls: 'f-comm',    name: 'Commissioner',            cat: 'native', mono: 'f-plex',    fsScale: 0.95, note: 'Строгий неогротеск в духе Akzidenz / Braun с выверенной кириллицей.' },
+      { id: 'F22', cls: 'f-mont',    name: 'Montserrat',              cat: 'swiss',  mono: 'f-jb',      fsScale: 0.90, note: 'Широкая модернистская геометрия, выразительный ШМЕЛЬ на 24 мм.' },
+      { id: 'F23', cls: 'f-firas',   name: 'Fira Sans',               cat: 'swiss',  mono: 'f-fira',    fsScale: 0.95, note: 'Немецкая инженерная школа (Spiekermann), спокойная читаемая кириллица.' },
+      { id: 'F24', cls: 'f-pts',     name: 'PT Sans',                 cat: 'native', mono: 'f-ptm',     fsScale: 0.96, note: 'Российский стандарт ParaType: естественные пропорции Ш/М/Л.' },
+      { id: 'F25', cls: 'f-inter',   name: 'Inter',                   cat: 'swiss',  mono: 'f-jb',      fsScale: 0.95, note: 'Полный несжатый Inter: спокойный швейцарский нейтрал под сетку Braun.' },
+      { id: 'F26', cls: 'f-scada',   name: 'Scada',                   cat: 'narrow', mono: 'f-ptm',     fsScale: 0.97, note: 'Российский технический гротеск для приборных панелей и складских бирок.' },
+      { id: 'F27', cls: 'f-cup',     name: 'Cuprum',                  cat: 'narrow', mono: 'f-ptm',     fsScale: 0.98, note: 'Узкий советско-индустриальный силуэт, экономит ширину на складе.' },
+      { id: 'F28', cls: 'f-sofxc',   name: 'Sofia Sans Extra Cond',   cat: 'narrow', mono: 'f-plex',    fsScale: 1.00, note: 'Сверхплотный узкий гротеск для штрихкодовых шапок и узких лент.' },
+      { id: 'F29', cls: 'f-play',    name: 'Play',                    cat: 'char',   mono: 'f-plex',    fsScale: 0.94, note: 'Квадратно-технический характер заводского шильдика, крепкий на 180 dpi.' },
+      { id: 'F30', cls: 'f-jura',    name: 'Jura',                    cat: 'char',   mono: 'f-gmono',   fsScale: 0.94, note: 'Рубленая техно-геометрия с плоскими боками, хорошо держит край на складе.' },
+      { id: 'F31', cls: 'f-russo',   name: 'Russo One',               cat: 'char',   mono: 'f-plex',    fsScale: 0.90, fixedWeight: 400, note: 'Тяжёлый российский индустриальный штамп без тонких перемычек.' },
+      { id: 'F32', cls: 'f-martian', name: 'Martian Mono',            cat: 'char',   mono: 'f-martian', fsScale: 0.86, note: 'Плотный российский техно-моноширинный шрифт (Evil Martians), брутальный на складе.' }
+    ];
+
+    const EXTRA_CYR_MIX = [
+      { cls: 'f-bit',       name: 'Bitter (брусковый)', fsScale: 0.94 },
+      { cls: 'f-unbounded', name: 'Unbounded (широкий)', fsScale: 0.84 },
+      { cls: 'f-plex',      name: 'IBM Plex Mono', fsScale: 0.92 }
+    ];
+    const LAT_ONLY_MIX = [
+      { cls: 'f-spaceg',  name: 'Space Grotesk [лат]',          fsScale: 0.94 },
+      { cls: 'f-barlowc', name: 'Barlow Condensed [лат]',       fsScale: 0.98 },
+      { cls: 'f-archivo', name: 'Archivo [лат]',                fsScale: 0.94 },
+      { cls: 'f-plexsc',  name: 'IBM Plex Sans Cond [лат]',     fsScale: 0.98 },
+      { cls: 'f-chakra',  name: 'Chakra Petch [лат]',           fsScale: 0.94 }
+    ];
+    const MONO_OPTIONS = [
+      { cls: 'f-plex',    name: 'IBM Plex Mono' },
+      { cls: 'f-ptm',     name: 'PT Mono' },
+      { cls: 'f-jb',      name: 'JetBrains Mono' },
+      { cls: 'f-gmono',   name: 'Geist Mono' },
+      { cls: 'f-fira',    name: 'Fira Mono' },
+      { cls: 'f-overm',   name: 'Overpass Mono' },
+      { cls: 'f-rmono',   name: 'Roboto Mono' },
+      { cls: 'f-umono',   name: 'Ubuntu Mono' },
+      { cls: 'f-martian', name: 'Martian Mono' }
+    ];
+
+    const ALL_FONT_META = {};
+    LAB_FONTS.forEach(f => { ALL_FONT_META[f.cls] = f; });
+    EXTRA_CYR_MIX.forEach(f => { ALL_FONT_META[f.cls] = f; });
+    LAT_ONLY_MIX.forEach(f => { ALL_FONT_META[f.cls] = f; });
+    MONO_OPTIONS.forEach(f => { if (!ALL_FONT_META[f.cls]) ALL_FONT_META[f.cls] = { ...f, fsScale: 0.94 }; });
+
+    const VALID_FONT_IDS = new Set(LAB_FONTS.map(f => f.id));
+    const DESIGN_ORDER = ['49', '216', '57', '113'];
+    const DESIGN_SHORT = {
+      '49': 'Streetwear', '216': 'Braun×ЕСКД', '57': 'Braun SK-4', '113': 'Warehouse'
+    };
+    const DEFAULT_SEEDS = {
+      '49':  { favs: [], comment: '', globalTape: 'tape-white' },
+      '216': { favs: [], comment: '', globalTape: 'tape-white' },
+      '57':  { favs: [], comment: '', globalTape: 'tape-white' },
+      '113': { favs: [], comment: '', globalTape: 'tape-white' }
+    };
+
+    const STORAGE_KEY = 'shmelb_fontlab_poll_win_v1';
+    function createPage(num, useSeed) {
+      const seed = useSeed ? DEFAULT_SEEDS[num] : null;
+      return {
+        favs: new Set(seed ? seed.favs.filter(id => VALID_FONT_IDS.has(id)) : []),
+        comment: seed ? seed.comment : '',
+        skipped: false,
+        latCase: 'auto',
+        cyrTrack: 0,
+        weightOverride: 'auto',
+        monoOverride: 'auto',
+        mixerLat: 'f-geist',
+        mixerCyr: 'f-golos',
+        mixerMono: 'f-plex',
+        globalTape: 'tape-white',
+        cardTapes: {}
+      };
+    }
+    function hydratePages(parsed, fallbackToSeed) {
+      const pages = {};
+      DESIGN_ORDER.forEach(num => {
+        const src = parsed && parsed[num];
+        if (src && typeof src === 'object') {
+          const p = createPage(num, false);
+          if (Array.isArray(src.favs)) p.favs = new Set(src.favs.filter(id => VALID_FONT_IDS.has(id)));
+          if (typeof src.comment === 'string') p.comment = src.comment.slice(0, 600);
+          p.skipped = Boolean(src.skipped);
+          if (src.latCase === 'auto' || src.latCase === 'lower' || src.latCase === 'upper') p.latCase = src.latCase;
+          if (typeof src.cyrTrack === 'number' && isFinite(src.cyrTrack)) p.cyrTrack = src.cyrTrack;
+          if (['auto', '700', '800', '900'].includes(String(src.weightOverride))) p.weightOverride = String(src.weightOverride);
+          if (typeof src.monoOverride === 'string') p.monoOverride = src.monoOverride;
+          if (typeof src.mixerLat === 'string' && ALL_FONT_META[src.mixerLat]) p.mixerLat = src.mixerLat;
+          if (typeof src.mixerCyr === 'string' && ALL_FONT_META[src.mixerCyr]) p.mixerCyr = src.mixerCyr;
+          if (typeof src.mixerMono === 'string' && ALL_FONT_META[src.mixerMono]) p.mixerMono = src.mixerMono;
+          if (typeof src.globalTape === 'string') p.globalTape = src.globalTape;
+          if (src.cardTapes && typeof src.cardTapes === 'object') p.cardTapes = { ...src.cardTapes };
+          pages[num] = p;
+        } else {
+          pages[num] = createPage(num, fallbackToSeed);
+        }
+      });
+      return pages;
+    }
+    function loadPages() {
+      let raw = null;
+      try { raw = localStorage.getItem(STORAGE_KEY); } catch (e) {}
+      if (raw) {
+        try { return hydratePages(JSON.parse(raw), true); } catch (e) {}
+      }
+      return hydratePages(null, true);
+    }
+    function savePages() {
+      const out = {};
+      DESIGN_ORDER.forEach(num => {
+        const p = state.pages[num];
+        out[num] = {
+          favs: [...p.favs],
+          comment: p.comment,
+          skipped: Boolean(p.skipped),
+          latCase: p.latCase,
+          cyrTrack: p.cyrTrack,
+          weightOverride: p.weightOverride,
+          monoOverride: p.monoOverride,
+          mixerLat: p.mixerLat,
+          mixerCyr: p.mixerCyr,
+          mixerMono: p.mixerMono,
+          globalTape: p.globalTape,
+          cardTapes: p.cardTapes
+        };
+      });
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(out)); } catch (e) {}
+    }
+
+    function readInitialDesign() {
+      const m = /^#style-([0-9]+)$/.exec(location.hash || '');
+      return (m && DESIGN_ORDER.includes(m[1])) ? m[1] : '49';
+    }
+
+    const IS_MOBILE = window.matchMedia('(max-width: 860px)').matches;
+    const state = {
+      labMode: 'matrix', designNum: readInitialDesign(), category: 'all',
+      format: 'all4', mode: 'student', qrMode: 'both', scale: 'auto',
+      guidesOn: false, mixerScope: 'current',
+      item: 'BPM 1/8', specLat: '82mm', specCyr: '82мм', num: '01',
+      customSpec: null, pages: loadPages()
+    };
+    const curPage = () => state.pages[state.designNum];
+
+    let activeLang = 'lat';
+    let activeSpec = { latCls: 'f-golos', cyrCls: 'f-golos', monoCls: 'f-ptm', latScale: 0.96, cyrScale: 0.96, latFixedW: null, cyrFixedW: null };
+
+    /* SVG helpers */
+    let clipSeq = 0;
+    const qrCache = new Map();
+    const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    const getQrPayload = ts => state.qrMode === 'tel' ? `TEL:${CONTACT.phoneRaw}` : state.qrMode === 'tg' ? CONTACT.tgUrl : (ts === 9 ? `TEL:${CONTACT.phoneRaw}` : ts === 12 ? CONTACT.tgUrl : `shmelb ${CONTACT.phoneRaw} ${CONTACT.tgUrl}`);
+
+    function qrSvg(x, y, size, tapeSize = 24, quiet = 0.5) {
+      const payload = getQrPayload(tapeSize);
+      const key = `${payload}|${size}|${quiet}`;
+      let inner = qrCache.get(key);
+      if (inner === undefined) {
+        if (typeof qrcode !== 'function') {
+          inner = `<rect class="i-s" x="0" y="0" width="${size}" height="${size}" stroke-width="0.35"/><text x="${size/2}" y="${size/2}" font-size="1.8" text-anchor="middle" dominant-baseline="central" class="f-jb">QR</text>`;
+        } else {
+          const qr = qrcode(0, 'L'); qr.addData(payload); qr.make();
+          const n = qr.getModuleCount(), cell = (size - quiet * 2) / n;
+          let rStr = `<rect class="k-f" x="0" y="0" width="${size}" height="${size}"/>`;
+          for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (qr.isDark(r, c)) {
+            rStr += `<rect class="i-f" x="${(quiet + c*cell).toFixed(3)}" y="${(quiet + r*cell).toFixed(3)}" width="${(cell+0.025).toFixed(3)}" height="${(cell+0.025).toFixed(3)}"/>`;
+          }
+          inner = rStr;
+        }
+        qrCache.set(key, inner);
+      }
+      return `<g transform="translate(${x} ${y})">${inner}</g>`;
+    }
+
+    const hf = baseCls => {
+      const target = activeLang === 'cyr' ? activeSpec.cyrCls : activeSpec.latCls;
+      return '__H__ ' + baseCls.replace(/\bf-[a-z0-9]+\b/, target);
+    };
+    const mf = baseCls => {
+      const target = activeSpec.monoCls || null;
+      return target ? baseCls.replace(/\bf-[a-z0-9]+\b/, target) : baseCls;
+    };
+
+    const txt = (s, x, y, fs, cls, maxW, o = {}) => {
+      const isHero = cls.includes('__H__ ');
+      const cleanCls = isHero ? cls.replace('__H__ ', '') : cls;
+      let effFs = fs;
+      let effLs = o.ls != null ? o.ls : 0;
+      let effW = o.w || 700;
+      if (isHero) {
+        const pg = curPage();
+        const sc = activeLang === 'cyr' ? activeSpec.cyrScale : activeSpec.latScale;
+        effFs = +(fs * sc).toFixed(2);
+        if (activeLang === 'cyr') effLs = +(effLs + pg.cyrTrack).toFixed(2);
+        if (pg.weightOverride !== 'auto') effW = Number(pg.weightOverride);
+        else {
+          const fw = activeLang === 'cyr' ? activeSpec.cyrFixedW : activeSpec.latFixedW;
+          if (fw) effW = fw;
+        }
+      }
+      const lsAttr = effLs ? ` letter-spacing="${effLs}"` : '';
+      return `<text class="${cleanCls}" x="${x}" y="${y}" font-size="${effFs}" font-weight="${effW}" text-anchor="${o.a||'start'}" dominant-baseline="central" data-max-w="${maxW}" data-orig-fs="${effFs}"${lsAttr}${o.it?' font-style="italic"':''}${o.rot?` transform="rotate(${o.rot} ${x} ${y})"`:''}>${esc(s)}</text>`;
+    };
+    const ln = (x1, y1, x2, y2, sw = 0.35, da = '', cls = 'i-s') =>
+      `<line class="${cls}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke-width="${sw}"${da?` stroke-dasharray="${da}"`:''}/>`;
+    const rc = (x, y, w, h, cls = 'i-s', sw = 0.45, rx = 0) =>
+      `<rect class="${cls}" x="${x}" y="${y}" width="${w}" height="${h}"${cls.includes('-s')?` stroke-width="${sw}"`:''}${rx?` rx="${rx}" ry="${rx}"`:''}/>`;
+    const ci = (cx, cy, r, cls = 'i-f', sw = 0.45) =>
+      `<circle class="${cls}" cx="${cx}" cy="${cy}" r="${r}"${cls.includes('-s')?` stroke-width="${sw}"`:''}/>`;
+    const wrap = (w, h, t, b, inner) =>
+      `<svg class="tape-svg" data-w="${w}" data-h="${h}" viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg"><rect class="k-f tape-bg-rect" x="0" y="0" width="${w}" height="${h}"/>${inner}<line class="safe-guide" x1="0" y1="${t}" x2="${w}" y2="${t}"/><line class="safe-guide" x1="0" y1="${b}" x2="${w}" y2="${b}"/></svg>`;
+
+    function barcode1D(x, y, w, h, seed = 17, mb = 0.36) {
+      let st = seed * 16807 + 31337; const rnd = () => (st = (st * 48271) % 2147483647) / 2147483647;
+      let cx = x, s = '', on = true;
+      [0,1,2].forEach(i => { if (i%2===0) s += rc(cx.toFixed(2), y, mb.toFixed(2), h, 'i-f'); cx += mb; });
+      while (cx < x + w - mb * 3.5) {
+        const bw = mb * (rnd()>0.65?2.1:rnd()>0.35?1.45:1);
+        if (cx + bw > x + w - mb * 3) break;
+        if (on) s += rc(cx.toFixed(2), y, bw.toFixed(2), h, 'i-f'); cx += bw; on = !on;
+      }
+      let ex = x + w - mb * 3;
+      [0,1,2].forEach(i => { if (i%2===0) s += rc(ex.toFixed(2), y, mb.toFixed(2), h, 'i-f'); ex += mb; });
+      return s;
+    }
+    function dotGrid(x, y, cols, rows, gap, r = 0.45) {
+      let s = ''; for (let ro=0;ro<rows;ro++) for (let co=0;co<cols;co++) s += ci((x+co*gap).toFixed(2),(y+ro*gap).toFixed(2),r,'i-f'); return s;
+    }
+
+    function getData(lang) {
+      const isLat = lang === 'lat';
+      const pg = curPage();
+      let owner = isLat ? 'shmelb' : 'ШМЕЛЬ';
+      let ownerU = isLat ? 'SHMELB' : 'ШМЕЛЬ';
+      let ownerS = isLat ? 'shmlb' : 'шмлб';
+      if (isLat && pg.latCase === 'lower') { owner = 'shmelb'; ownerU = 'shmelb'; ownerS = 'shmlb'; }
+      else if (isLat && pg.latCase === 'upper') { owner = 'SHMELB'; ownerU = 'SHMELB'; ownerS = 'SHMLB'; }
+      const item = (state.item || 'BPM 1/8').trim();
+      const spec = state.customSpec !== null ? state.customSpec.trim() : (isLat ? state.specLat : state.specCyr);
+      const num = (state.num || '01').trim();
+      const ser = `${ownerS}-${num}`;
+      const info = spec ? `${item} ${spec}` : item;
+      const foot = state.mode === 'student' ? `${CONTACT.tgHandle}  ${CONTACT.phonePretty}` : ser;
+      const sub12 = state.mode === 'student' ? CONTACT.tgHandle : `${item} ${num}`;
+      return { isLat, owner, ownerU, ownerS, item, spec, num, ser, info, foot, sub12 };
+    }
+
+    const qr12 = () => qrSvg(44.2, 2.0, 8.0, 12, 0.4);
+    const qr9 = () => qrSvg(32.2, 1.4, 6.2, 9, 0.35);
+    const sub9Of = d => state.mode === 'student' ? CONTACT.tgHandle : d.item;
+    const itemLineOf = d => d.spec ? `${d.item} ${d.spec}` : d.item;
+    function wrapFlag(d, leftSvg) {
+      const isStudent = state.mode === 'student';
+      const rTop = isStudent ? CONTACT.tgHandle : d.ser;
+      const rBot = isStudent ? CONTACT.phonePretty : CONTACT.tgHandle;
+      const fold = `${ln(28.0,0.8,28.0,2.2,0.3)}${ln(28.0,9.8,28.0,11.2,0.3)}${ln(37.0,1.6,37.0,10.4,0.28,'0.9 0.7')}${ln(46.0,0.8,46.0,2.2,0.3)}${ln(46.0,9.8,46.0,11.2,0.3)}`;
+      const right = `${txt(rTop,62.8,4.3,1.85,mf('f-jb'),15.6,{a:'end',w:800})}${txt(rBot,62.8,7.8,1.7,mf('f-jb'),15.6,{a:'end',w:700})}${qrSvg(64.2,2.0,8.0,12,0.4)}`;
+      return wrap(74, 12, 1.5, 10.5, `${leftSvg}${fold}${right}`);
+    }
+    const Q = () => qrSvg(56.2, 5.1, 13.8);
+
+    const DESIGNS = [
+      { num: '49', cat: 'ind', name: 'Streetwear Box', font: 'Inter + JetBrains Mono', tape: 'tape-white',
+        desc: 'Наклонный бокс-лого в духе Supreme, двойной слэш // и кавычки с предметом.',
+        r24: d => wrap(72, 24, 3, 21, `
+          ${rc(2.0, 3.8, 38.0, 9.6, 'i-f')}
+          ${txt(d.owner, 21.0, 8.6, 6.8, hf('f-inter ko'), 33, { a: 'middle', w: 900, it: true })}
+          ${txt(`//${d.num}`, 53.8, 8.6, 5.0, mf('f-jb'), 13, { a: 'end', w: 800 })}
+          ${txt(`"${d.info}"`, 2.2, 16.0, 2.25, mf('f-jb'), 51, { w: 800 })}
+          ${txt(d.foot, 2.2, 19.1, 1.75, mf('f-jb'), 51, { w: 700 })}
+          ${Q()}
+        `),
+        r12: d => wrap(54, 12, 1.5, 10.5, `
+          ${rc(1.5, 1.8, 30.0, 5.0, 'i-f')}
+          ${txt(d.owner, 16.5, 4.3, 3.6, hf('f-inter ko'), 26.5, { a: 'middle', w: 900, it: true })}
+          ${txt(`//${d.num}`, 42.2, 4.3, 2.7, mf('f-jb'), 9.5, { a: 'end', w: 800 })}
+          ${txt(d.sub12, 1.8, 8.85, 1.8, mf('f-jb'), 40)}
+          ${qr12()}
+        `),
+        r9: d => wrap(40, 9, 1, 8, `
+          ${rc(1.0, 1.3, 20.5, 3.8, 'i-f')}
+          ${txt(d.ownerS.toUpperCase(), 11.25, 3.2, 2.8, hf('f-inter ko'), 18, { a: 'middle', w: 900, it: true })}
+          ${txt(`//${d.num}`, 30.4, 3.2, 2.1, mf('f-jb'), 8, { a: 'end', w: 800 })}
+          ${txt(sub9Of(d), 1.2, 6.6, 1.65, mf('f-jb'), 29, { w: 700 })}
+          ${qr9()}
+        `),
+        rFlag: d => wrapFlag(d, `
+          ${rc(1.5, 1.8, 25.2, 5.0, 'i-f')}
+          ${txt(d.owner, 14.1, 4.3, 3.3, hf('f-inter ko'), 22.5, { a: 'middle', w: 900, it: true })}
+          ${txt(`"${itemLineOf(d)}"`, 14.1, 8.6, 1.85, mf('f-jb'), 24.5, { a: 'middle', w: 700 })}
+        `) },
+
+      { num: '216', cat: 'braun', name: 'Braun × ЕСКД Matrix', font: 'Golos Text + Overpass Mono', tape: 'tape-white',
+        desc: 'Гибрид: сетка точек 2×2 Braun внутри углового штампа ГОСТ.',
+        r24: d => wrap(72, 24, 3, 21, `
+          ${rc(2.0, 3.4, 52.0, 17.2, 'i-s', 0.55)}
+          ${ln(10.6, 3.4, 10.6, 12.6, 0.35)}${dotGrid(4.5, 6.2, 2, 2, 3.6, 0.85)}
+          ${ln(2.0, 12.6, 54.0, 12.6, 0.35)}
+          ${ln(39.0, 12.6, 39.0, 20.6, 0.35)}
+          ${txt(d.ownerU, 13.0, 8.0, 5.8, hf('f-golos'), 38.5, { w: 900, ls: 0.15 })}
+          ${txt(d.info, 4.0, 15.2, 2.05, mf('f-overm'), 33, { w: 700 })}
+          ${txt(d.foot, 4.0, 18.2, 1.6, mf('f-overm'), 33)}
+          ${txt(d.num, 46.5, 16.6, 4.2, hf('f-golos'), 11.5, { a: 'middle', w: 900 })}
+          ${Q()}
+        `),
+        r12: d => wrap(54, 12, 1.5, 10.5, `
+          ${rc(1.5, 1.8, 41.0, 8.4, 'i-s', 0.45)}
+          ${ln(7.2, 1.8, 7.2, 6.4, 0.3)}${dotGrid(3.15, 3.05, 2, 2, 2.4, 0.55)}
+          ${ln(1.5, 6.4, 42.5, 6.4, 0.3)}
+          ${ln(34.6, 6.4, 34.6, 10.2, 0.3)}
+          ${txt(d.ownerU, 9.0, 4.15, 3.2, hf('f-golos'), 31.5, { w: 900 })}
+          ${txt(d.sub12, 3.0, 8.35, 1.55, mf('f-overm'), 30)}
+          ${txt(d.num, 38.55, 8.35, 2.2, hf('f-golos'), 6, { a: 'middle', w: 900 })}
+          ${qr12()}
+        `),
+        r9: d => wrap(40, 9, 1, 8, `
+          ${rc(1.0, 1.2, 29.8, 6.6, 'i-s', 0.4)}
+          ${ln(5.6, 1.2, 5.6, 4.85, 0.28)}${dotGrid(2.35, 2.15, 2, 2, 1.9, 0.42)}
+          ${ln(1.0, 4.85, 30.8, 4.85, 0.28)}
+          ${ln(24.6, 4.85, 24.6, 7.8, 0.28)}
+          ${txt(d.ownerS.toUpperCase(), 7.0, 3.05, 2.4, hf('f-golos'), 22.4, { w: 900 })}
+          ${txt(sub9Of(d), 2.2, 6.35, 1.4, mf('f-overm'), 21.5)}
+          ${txt(d.num, 27.7, 6.35, 1.75, hf('f-golos'), 4.8, { a: 'middle', w: 900 })}
+          ${qr9()}
+        `),
+        rFlag: d => wrapFlag(d, `
+          ${rc(1.4, 1.7, 25.4, 8.6, 'i-s', 0.44)}
+          ${ln(6.8, 1.7, 6.8, 6.2, 0.3)}${dotGrid(2.9, 2.95, 2, 2, 2.3, 0.5)}
+          ${ln(1.4, 6.2, 26.8, 6.2, 0.3)}
+          ${ln(20.6, 6.2, 20.6, 10.3, 0.3)}
+          ${txt(d.ownerU, 8.4, 4.0, 2.9, hf('f-golos'), 17.0, { w: 900 })}
+          ${txt(itemLineOf(d), 2.8, 8.3, 1.55, mf('f-overm'), 16.8)}
+          ${txt(d.num, 23.7, 8.3, 1.9, hf('f-golos'), 4.8, { a: 'middle', w: 900 })}
+        `) },
+
+      { num: '57', cat: 'braun', name: 'Braun SK-4 Grille', font: 'Inter + JetBrains Mono', tape: 'tape-white',
+        desc: 'Фирменная перфорированная решётка динамика сверху.',
+        r24: d => wrap(72, 24, 3, 21, `
+          ${dotGrid(2.8, 4.4, 19, 2, 2.75, 0.55)}
+          ${txt(d.owner, 2.4, 11.6, 6.4, hf('f-inter'), 41, { w: 800 })}
+          ${txt(d.num, 53.6, 11.6, 3.4, hf('f-inter'), 9, { a: 'end', w: 900 })}
+          ${ln(2.4, 15.8, 53.6, 15.8, 0.34)}
+          ${txt(d.info, 2.4, 18.2, 1.95, mf('f-jb'), 29)}
+          ${txt(state.mode === 'student' ? CONTACT.tgHandle : d.ser, 53.6, 18.2, 1.75, mf('f-jb'), 21, { a: 'end' })}
+          ${Q()}
+        `),
+        r12: d => wrap(54, 12, 1.5, 10.5, `
+          ${dotGrid(2.2, 2.2, 15, 1, 2.8, 0.42)}
+          ${txt(d.owner, 2.0, 5.4, 3.6, hf('f-inter'), 31, { w: 800 })}
+          ${txt(d.num, 42.2, 5.4, 2.2, hf('f-inter'), 7, { a: 'end', w: 900 })}
+          ${ln(2.0, 7.6, 42.2, 7.6, 0.28)}
+          ${txt(d.sub12, 2.0, 9.25, 1.65, mf('f-jb'), 39.5)}
+          ${qr12()}
+        `),
+        r9: d => wrap(40, 9, 1, 8, `
+          ${dotGrid(1.4, 1.8, 10, 1, 2.9, 0.35)}
+          ${txt(d.ownerS, 1.4, 4.0, 3.0, hf('f-inter'), 21, { w: 800 })}
+          ${txt(d.num, 30.2, 4.0, 2.1, mf('f-jb'), 6, { a: 'end', w: 800 })}
+          ${txt(sub9Of(d), 1.4, 6.6, 1.6, mf('f-jb'), 29, { w: 700 })}
+          ${qr9()}
+        `),
+        rFlag: d => wrapFlag(d, `
+          ${dotGrid(1.8, 2.3, 8, 1, 3.2, 0.38)}
+          ${txt(d.owner, 1.8, 5.1, 3.3, hf('f-inter'), 24, { w: 800 })}
+          ${txt(itemLineOf(d), 1.8, 8.6, 1.85, mf('f-jb'), 24, { w: 700 })}
+        `) },
+
+      { num: '113', cat: 'gost', name: 'Warehouse Bin', font: 'Oswald + JetBrains Mono', tape: 'tape-white',
+        desc: 'Складской ярлык полки с мини-штрихкодом снизу.',
+        r24: d => wrap(72, 24, 3, 21, `
+          ${txt(d.ownerU, 2.4, 6.0, 4.8, hf('f-oswald'), 37, { w: 700, ls: 0.2 })}
+          ${rc(41.6, 3.4, 12.2, 5.6, 'i-f')}
+          ${txt(d.num, 47.7, 6.2, 3.5, mf('f-jb ko'), 10, { a: 'middle', w: 800 })}
+          ${txt(d.info, 2.4, 11.6, 2.0, mf('f-jb'), 50)}
+          ${barcode1D(2.4, 13.6, 51.2, 4.0, 77, 0.36)}
+          ${txt(d.foot, 28.0, 19.3, 1.6, mf('f-jb'), 50, { a: 'middle' })}
+          ${Q()}
+        `),
+        r12: d => wrap(54, 12, 1.5, 10.5, `
+          ${txt(d.ownerU, 1.8, 3.6, 3.3, hf('f-oswald'), 32, { w: 700, ls: 0.2 })}
+          ${rc(35.0, 1.8, 7.2, 3.4, 'i-f')}
+          ${txt(d.num, 38.6, 3.5, 2.1, mf('f-jb ko'), 6.0, { a: 'middle', w: 800 })}
+          ${barcode1D(1.8, 5.8, 40.4, 2.0, 77, 0.36)}
+          ${txt(d.sub12, 1.8, 9.25, 1.55, mf('f-jb'), 40)}
+          ${qr12()}
+        `),
+        r9: d => wrap(40, 9, 1, 8, `
+          ${txt(d.ownerS.toUpperCase(), 1.4, 3.0, 2.9, hf('f-oswald'), 21, { w: 700 })}
+          ${rc(24.0, 1.4, 6.4, 3.0, 'i-f')}
+          ${txt(d.num, 27.2, 2.9, 2.0, mf('f-jb ko'), 5.2, { a: 'middle', w: 800 })}
+          ${txt(sub9Of(d), 1.4, 6.3, 1.6, mf('f-jb'), 29, { w: 700 })}
+          ${qr9()}
+        `),
+        rFlag: d => wrapFlag(d, `
+          ${txt(d.ownerU, 1.6, 3.6, 3.1, hf('f-oswald'), 18.5, { w: 700 })}
+          ${rc(20.6, 1.8, 6.0, 3.2, 'i-f')}
+          ${txt(d.num, 23.6, 3.4, 2.0, mf('f-jb ko'), 5.0, { a: 'middle', w: 800 })}
+          ${barcode1D(1.6, 5.8, 25.0, 1.7, 77, 0.36)}
+          ${txt(itemLineOf(d), 1.6, 9.2, 1.55, mf('f-jb'), 25)}
+        `) }
+    ];
+
+    /* Renderer & events */
+    const THEME_KEY = 'shmelb_eskd_theme';
+    const themeMeta = document.querySelector('meta[name="color-scheme"]');
+    const themeToggleBtn = document.getElementById('theme-toggle-btn');
+    const themeToggleLabel = document.getElementById('theme-toggle-label');
+    const stampScale = document.getElementById('stamp-scale');
+    const mqlDark = window.matchMedia('(prefers-color-scheme: dark)');
+
+    const drawer = document.getElementById('settings-drawer');
+    const summaryStatus = document.getElementById('summary-status');
+    const styleSwitcher = document.getElementById('style-switcher');
+    const switcherProgress = document.getElementById('switcher-progress');
+    const designControls = document.getElementById('design-controls');
+    const pageSheetNum = document.getElementById('page-sheet-num');
+    const pageStepDots = document.getElementById('page-step-dots');
+    const pageSheetStats = document.getElementById('page-sheet-stats');
+    const pageSheetTitle = document.getElementById('page-sheet-title');
+    const navPrevTop = document.getElementById('nav-prev-top');
+    const navNextTop = document.getElementById('nav-next-top');
+    const navPrevBot = document.getElementById('nav-prev-bot');
+    const navNextBot = document.getElementById('nav-next-bot');
+    const skipPageBtn = document.getElementById('skip-page-btn');
+    const skipPageBottomBtn = document.getElementById('skip-page-bottom-btn');
+    const skipNotice = document.getElementById('skip-notice');
+    const resetPageBtn = document.getElementById('reset-page-btn');
+    const footSheet = document.getElementById('foot-sheet');
+    const filterPills = document.getElementById('filter-pills');
+    const matrixFilterBar = document.getElementById('matrix-filter-bar');
+    const mixerPanel = document.getElementById('mixer-panel');
+    const mixerRecipeEl = document.getElementById('mixer-recipe');
+    const selLat = document.getElementById('sel-lat');
+    const selCyr = document.getElementById('sel-cyr');
+    const selMono = document.getElementById('sel-mono');
+    const selMixerScope = document.getElementById('sel-mixer-scope');
+    const addMixerNoteBtn = document.getElementById('add-mixer-note-btn');
+    const copyMixerBtn = document.getElementById('copy-mixer-btn');
+    const copyFavBtn = document.getElementById('copy-fav-btn');
+    const copyCurrentBtn = document.getElementById('copy-current-btn');
+    const copyBatchBottomBtn = document.getElementById('copy-batch-bottom-btn');
+    const copyCurrentBottomBtn = document.getElementById('copy-current-bottom-btn');
+    const copyFallbackBox = document.getElementById('copy-fallback-box');
+    const copyFallbackText = document.getElementById('copy-fallback-text');
+    const copySelectBtn = document.getElementById('copy-select-btn');
+    const copyCloseBtn = document.getElementById('copy-close-btn');
+    const commentTopSheetCode = document.getElementById('comment-top-sheet-code');
+    const commentTopHeading = document.getElementById('comment-top-heading');
+    const commentTopStatus = document.getElementById('comment-top-status');
+    const designCommentTop = document.getElementById('design-comment-top');
+    const commentSheetCode = document.getElementById('comment-sheet-code');
+    const commentHeading = document.getElementById('comment-heading');
+    const commentStatus = document.getElementById('comment-status');
+    const designComment = document.getElementById('design-comment');
+    const cardsRoot = document.getElementById('cards-root');
+    const inItem = document.getElementById('in-item');
+    const inSpec = document.getElementById('in-spec');
+    const inNum = document.getElementById('in-num');
+    let copyResetTimer = null;
+    let resetArmTimer = null;
+    let resetArmed = false;
+    let lastCopyKind = 'batch';
+
+    const cyrChoices = [...LAB_FONTS.map(f => ({ cls: f.cls, name: f.name })), ...EXTRA_CYR_MIX.map(f => ({ cls: f.cls, name: f.name }))];
+    const latChoices = [...cyrChoices, ...LAT_ONLY_MIX.map(f => ({ cls: f.cls, name: f.name }))];
+    selLat.innerHTML = latChoices.map(f => `<option value="${f.cls}">${esc(f.name)}</option>`).join('');
+    selCyr.innerHTML = cyrChoices.map(f => `<option value="${f.cls}">${esc(f.name)}</option>`).join('');
+    selMono.innerHTML = MONO_OPTIONS.map(f => `<option value="${f.cls}">${esc(f.name)}</option>`).join('');
+    selMixerScope.value = state.mixerScope;
+
+    drawer.open = !IS_MOBILE;
+
+    function getStoredTheme() {
+      try { const v = localStorage.getItem(THEME_KEY); return (v === 'light' || v === 'dark') ? v : null; }
+      catch (e) { return null; }
+    }
+    function getSystemTheme() { return mqlDark.matches ? 'dark' : 'light'; }
+    function getEffectiveTheme() { return getStoredTheme() || getSystemTheme(); }
+    function syncThemeUI() {
+      const choice = getStoredTheme() || 'system';
+      const eff = getEffectiveTheme();
+      document.querySelectorAll('#theme-controls button[data-theme-choice]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.themeChoice === choice);
+      });
+      themeToggleLabel.textContent = eff === 'dark' ? 'САПР ◑' : 'Ватман ◐';
+      themeToggleBtn.setAttribute('aria-pressed', String(eff === 'dark'));
+      themeToggleBtn.title = eff === 'dark' ? 'Переключить на светлую тему (Ватман)' : 'Переключить на тёмную тему (САПР)';
+    }
+    function applyTheme(choice) {
+      if (choice === 'light' || choice === 'dark') {
+        themeMeta.content = choice; document.documentElement.dataset.theme = choice;
+        try { localStorage.setItem(THEME_KEY, choice); } catch (e) {}
+      } else {
+        themeMeta.content = 'light dark'; delete document.documentElement.dataset.theme;
+        try { localStorage.removeItem(THEME_KEY); } catch (e) {}
+      }
+      syncThemeUI();
+    }
+    themeToggleBtn.addEventListener('click', () => {
+      const target = getEffectiveTheme() === 'dark' ? 'light' : 'dark';
+      applyTheme(target === getSystemTheme() ? 'system' : target);
+    });
+    if (typeof mqlDark.addEventListener === 'function') mqlDark.addEventListener('change', syncThemeUI);
+    window.addEventListener('storage', e => {
+      if (e.key !== THEME_KEY) return;
+      const v = getStoredTheme();
+      if (v) { themeMeta.content = v; document.documentElement.dataset.theme = v; }
+      else { themeMeta.content = 'light dark'; delete document.documentElement.dataset.theme; }
+      syncThemeUI();
+    });
+    syncThemeUI();
+
+    function getDesignMeta(num) {
+      return DESIGNS.find(d => d.num === num) || DESIGNS[0];
+    }
+    function isPageDone(num) {
+      const p = state.pages[num];
+      return Boolean(p.skipped || p.favs.size > 0 || p.comment.trim().length > 0);
+    }
+    function getBatchStats() {
+      let styles = 0, totalFavs = 0, skippedCount = 0;
+      DESIGN_ORDER.forEach(num => {
+        const p = state.pages[num];
+        if (isPageDone(num)) styles++;
+        if (p.skipped) skippedCount++;
+        totalFavs += p.favs.size;
+      });
+      return { styles, totalFavs, skippedCount };
+    }
+    function renderDesignTabs() {
+      const b = getBatchStats();
+      if (switcherProgress) {
+        switcherProgress.textContent = `Пройдено: ${b.styles} из ${DESIGN_ORDER.length}` + (b.styles === DESIGN_ORDER.length ? ' · все готовы!' : '');
+      }
+      designControls.innerHTML = DESIGN_ORDER.map((num, idx) => {
+        const p = state.pages[num];
+        const fc = p.favs.size;
+        const hasC = p.comment.trim().length > 0;
+        const isActive = num === state.designNum;
+        const isSkipped = Boolean(p.skipped);
+        const hasPicks = !isSkipped && (fc > 0 || hasC);
+        const stateText = isSkipped ? '✕ пропущен' : (fc > 0 ? `✓ ★${fc}${hasC ? ' ✎' : ''}` : (hasC ? '✓ ✎' : 'не оценён'));
+        const cls = ['style-tile', isActive ? 'active' : '', isSkipped ? 'is-skipped' : '', hasPicks ? 'has-picks' : ''].filter(Boolean).join(' ');
+        return `<button type="button" role="tab" aria-selected="${isActive}" data-design="${num}" class="${cls}"><span class="tile-top"><span class="tile-step">${idx + 1}/${DESIGN_ORDER.length} · #${num}</span><span class="tile-state">${stateText}</span></span><span class="tile-name">${esc(DESIGN_SHORT[num] || num)}</span></button>`;
+      }).join('');
+    }
+    function renderPageBanner() {
+      const curIdx = DESIGN_ORDER.indexOf(state.designNum);
+      const idx = curIdx + 1;
+      const prevNum = DESIGN_ORDER[(curIdx - 1 + DESIGN_ORDER.length) % DESIGN_ORDER.length];
+      const nextNum = DESIGN_ORDER[(curIdx + 1) % DESIGN_ORDER.length];
+      const d = getDesignMeta(state.designNum);
+      const p = curPage();
+      const fc = p.favs.size;
+      const hasC = p.comment.trim().length > 0;
+      const b = getBatchStats();
+      pageSheetNum.textContent = `Макет ${idx} из ${DESIGN_ORDER.length}`;
+      if (pageStepDots) {
+        pageStepDots.innerHTML = DESIGN_ORDER.map(num => {
+          const sp = state.pages[num];
+          const cls = num === state.designNum ? 'step-dot is-active' : (sp.skipped ? 'step-dot is-skipped' : (isPageDone(num) ? 'step-dot is-done' : 'step-dot'));
+          return `<span class="${cls}"></span>`;
+        }).join('');
+      }
+      pageSheetStats.textContent = p.skipped ? '✕ пропущен (не понравился)' : `★${fc} · ${hasC ? 'комментарий сохранён' : 'без комментария'}`;
+      pageSheetTitle.textContent = `#${d.num} — ${d.name}`;
+      if (navPrevTop) navPrevTop.textContent = `← Пред.: #${prevNum} ${DESIGN_SHORT[prevNum]}`;
+      if (navNextTop) navNextTop.textContent = `След. макет: #${nextNum} ${DESIGN_SHORT[nextNum]} →`;
+      if (navPrevBot) navPrevBot.textContent = `← #${prevNum} ${DESIGN_SHORT[prevNum]}`;
+      if (navNextBot) navNextBot.textContent = `След.: #${nextNum} ${DESIGN_SHORT[nextNum]} →`;
+      if (skipPageBtn) {
+        skipPageBtn.classList.toggle('is-skipped-btn', Boolean(p.skipped));
+        skipPageBtn.textContent = p.skipped ? `↩ Вернуть макет #${d.num}` : '✕ Пропустить макет (не нравится)';
+      }
+      if (skipPageBottomBtn) {
+        skipPageBottomBtn.classList.toggle('is-skipped-btn', Boolean(p.skipped));
+        skipPageBottomBtn.textContent = p.skipped ? `↩ Вернуть #${d.num}` : `✕ Пропустить #${d.num}`;
+      }
+      if (skipNotice) {
+        skipNotice.hidden = !p.skipped;
+        if (p.skipped) {
+          skipNotice.textContent = `Макет #${d.num} пропущен (попадёт в статистику). Нажмите «Вернуть макет» или отметьте ☆ на любом шрифте, чтобы оценить его.` + (b.styles === DESIGN_ORDER.length ? ' Все 4 макета пройдены — можно жать «Скопировать всё пачкой».' : '');
+        }
+      }
+      if (footSheet) footSheet.textContent = `${idx} / ${DESIGN_ORDER.length}`;
+      const statusTxt = hasC ? `${p.comment.trim().length} симв. · в пачке` : 'попадёт в блок при копировании пачкой';
+      if (commentTopSheetCode) commentTopSheetCode.textContent = `Макет #${d.num}`;
+      if (commentTopHeading) commentTopHeading.textContent = `Комментарий к стилю «${d.name}»`;
+      if (commentTopStatus) commentTopStatus.textContent = statusTxt;
+      commentSheetCode.textContent = `Макет #${d.num}`;
+      commentHeading.textContent = `Комментарий к стилю «${d.name}»`;
+      commentStatus.textContent = statusTxt;
+      if (document.activeElement !== designCommentTop && designCommentTop.value !== p.comment) {
+        designCommentTop.value = p.comment;
+      }
+      if (document.activeElement !== designComment && designComment.value !== p.comment) {
+        designComment.value = p.comment;
+      }
+      if (!resetArmed) {
+        resetPageBtn.classList.remove('danger-arm');
+        resetPageBtn.textContent = 'Сбросить лист';
+      }
+    }
+    function syncCopyButtons() {
+      const b = getBatchStats();
+      const curCount = curPage().favs.size;
+      const batchLabel = `Скопировать всё пачкой (${b.styles} ст.)`;
+      const curLabel = `Только #${state.designNum} (${curCount})`;
+      if (!copyFavBtn.classList.contains('copied')) copyFavBtn.textContent = batchLabel;
+      if (!copyBatchBottomBtn.classList.contains('copied')) copyBatchBottomBtn.textContent = batchLabel;
+      if (!copyCurrentBtn.classList.contains('copied')) copyCurrentBtn.textContent = curLabel;
+      if (!copyCurrentBottomBtn.classList.contains('copied')) copyCurrentBottomBtn.textContent = curLabel;
+    }
+    function syncPageControls() {
+      const p = curPage();
+      clearActive('#latcase-controls button');
+      const lc = document.querySelector(`#latcase-controls button[data-latcase="${p.latCase}"]`);
+      if (lc) lc.classList.add('active');
+      clearActive('#cyrtrack-controls button');
+      const ct = document.querySelector(`#cyrtrack-controls button[data-cyrtrack="${p.cyrTrack}"]`);
+      if (ct) ct.classList.add('active');
+      clearActive('#weight-controls button');
+      const wt = document.querySelector(`#weight-controls button[data-weight="${p.weightOverride}"]`);
+      if (wt) wt.classList.add('active');
+      clearActive('#mono-controls button');
+      const mn = document.querySelector(`#mono-controls button[data-mono="${p.monoOverride}"]`);
+      if (mn) mn.classList.add('active');
+      clearActive('#global-tape-controls .swatch');
+      const tp = document.querySelector(`#global-tape-controls .swatch[data-tape="${p.globalTape}"]`);
+      if (tp) tp.classList.add('active');
+      selLat.value = p.mixerLat;
+      selCyr.value = p.mixerCyr;
+      selMono.value = p.mixerMono;
+      designCommentTop.value = p.comment;
+      designComment.value = p.comment;
+    }
+    function disarmReset() {
+      if (resetArmTimer) { clearTimeout(resetArmTimer); resetArmTimer = null; }
+      resetArmed = false;
+      resetPageBtn.classList.remove('danger-arm');
+      resetPageBtn.textContent = 'Сбросить лист';
+    }
+    function switchDesign(num, scrollToBar = false) {
+      if (!DESIGN_ORDER.includes(num)) return;
+      state.designNum = num;
+      disarmReset();
+      try { history.replaceState(null, '', '#style-' + num); } catch (e) {}
+      if (state.category === 'fav' && curPage().favs.size === 0) state.category = 'all';
+      syncPageControls();
+      renderDesignTabs();
+      renderPageBanner();
+      renderFilters();
+      updateSummary();
+      renderCards();
+      syncCopyBoxIfOpen();
+      if (scrollToBar) {
+        const anchor = styleSwitcher || document.querySelector('.lab-bar');
+        if (anchor && typeof anchor.scrollIntoView === 'function') anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function updateSummary() {
+      const sc = state.scale === 'auto' ? 'Авто' : `${state.scale}×`;
+      const fmt = state.format === 'all4' ? 'Все 4' : (state.format === 'small' ? '9 мм + Хлястик' : '24+12 мм');
+      const md = state.mode === 'home' ? 'Дома' : 'Студентам';
+      const idx = DESIGN_ORDER.indexOf(state.designNum) + 1;
+      summaryStatus.textContent = `${sc} / ${fmt} / Лист ${idx}/${DESIGN_ORDER.length} (#${state.designNum}) / ${md}`;
+      if (stampScale) stampScale.textContent = sc;
+    }
+
+    function renderFilters() {
+      const pg = curPage();
+      const counts = { all: LAB_FONTS.length, fav: pg.favs.size };
+      LAB_FONTS.forEach(f => { counts[f.cat] = (counts[f.cat] || 0) + 1; });
+      filterPills.innerHTML = FONT_CATS.map(c =>
+        `<button type="button" class="pill ${state.category === c.id ? 'active' : ''}" data-cat="${c.id}">${c.label} (${counts[c.id] || 0})</button>`
+      ).join('');
+      syncCopyButtons();
+    }
+
+    function fitAllText() {
+      document.querySelectorAll('.tape-svg text[data-max-w]').forEach(el => {
+        const origFs = parseFloat(el.dataset.origFs);
+        const maxW = parseFloat(el.dataset.maxW);
+        if (!origFs || !maxW) return;
+        el.setAttribute('font-size', origFs);
+        let box;
+        try { box = el.getBBox(); } catch (e) { return; }
+        if (box.width > maxW && box.width > 0) {
+          el.setAttribute('font-size', Math.max(1.2, origFs * (maxW / box.width) * 0.96).toFixed(2));
+        }
+      });
+    }
+
+    function applyScale() {
+      const isAuto = state.scale === 'auto';
+      cardsRoot.classList.toggle('single-col', !isAuto && state.scale >= 2);
+      document.querySelectorAll('.tape-stage').forEach(st => st.classList.toggle('fit-auto', isAuto));
+      document.querySelectorAll('.tape-svg').forEach(svg => {
+        const w = parseFloat(svg.dataset.w), h = parseFloat(svg.dataset.h);
+        const frame = svg.closest('.tape-frame');
+        if (isAuto) {
+          if (frame) { frame.style.width = '100%'; frame.style.maxWidth = `${w * 2.5}mm`; }
+          svg.style.width = '100%'; svg.style.maxWidth = 'none'; svg.style.height = 'auto';
+        } else {
+          if (frame) { frame.style.width = ''; frame.style.maxWidth = ''; }
+          svg.style.width = `${w * state.scale}mm`; svg.style.maxWidth = 'none'; svg.style.height = `${h * state.scale}mm`;
+        }
+      });
+    }
+
+    function renderFormatsFor(item, fmtMode) {
+      let html = '';
+      ['lat', 'cyr'].forEach(lk => {
+        activeLang = lk;
+        const d = getData(lk);
+        const lTag = lk === 'lat' ? ' · shmelb' : ' · ШМЕЛЬ';
+        if (fmtMode === 'all4' || fmtMode === 'big') {
+          html += `<div class="variant-row"><div class="variant-label">24 мм${lTag}</div><div class="tape-stage"><div class="tape-frame">${item.r24(d)}</div></div></div>`;
+          html += `<div class="variant-row"><div class="variant-label">12 мм${lTag}</div><div class="tape-stage"><div class="tape-frame">${item.r12(d)}</div></div></div>`;
+        }
+        if (fmtMode === 'all4' || fmtMode === 'small') {
+          html += `<div class="variant-row"><div class="variant-label">9 мм (shmlb/шмлб)${lTag}</div><div class="tape-stage"><div class="tape-frame">${item.r9(d)}</div></div></div>`;
+          html += `<div class="variant-row"><div class="variant-label">Хлястик на провод 12 мм (центр 18 мм пустой)${lTag}</div><div class="tape-stage"><div class="tape-frame">${item.rFlag(d)}</div></div></div>`;
+        }
+      });
+      return html;
+    }
+
+    function mixerRecipeText() {
+      const pg = curPage();
+      const lName = (ALL_FONT_META[pg.mixerLat] || {}).name || pg.mixerLat;
+      const cName = (ALL_FONT_META[pg.mixerCyr] || {}).name || pg.mixerCyr;
+      const mName = (ALL_FONT_META[pg.mixerMono] || {}).name || pg.mixerMono;
+      const caseLbl = pg.latCase === 'auto' ? 'по макету' : (pg.latCase === 'lower' ? 'shmelb (строчные)' : 'SHMELB (прописные)');
+      const wLbl = pg.weightOverride === 'auto' ? 'по макету' : pg.weightOverride;
+      return `Микс шрифтов (макет #${state.designNum}):\n- Латиница: ${lName}\n- Кириллица: ${cName}\n- Данные (Mono): ${mName}\n- Регистр Лат: ${caseLbl}\n- Трекинг Кир: ${pg.cyrTrack}\n- Вес: ${wLbl}`;
+    }
+
+    function renderCards() {
+      const isMixer = state.labMode === 'mixer';
+      const pg = curPage();
+      matrixFilterBar.hidden = isMixer;
+      mixerPanel.hidden = !isMixer;
+      const frag = document.createDocumentFragment();
+
+      if (isMixer) {
+        const lMeta = ALL_FONT_META[pg.mixerLat] || { fsScale: 0.95, name: pg.mixerLat };
+        const cMeta = ALL_FONT_META[pg.mixerCyr] || { fsScale: 0.95, name: pg.mixerCyr };
+        const mMeta = ALL_FONT_META[pg.mixerMono] || { name: pg.mixerMono };
+        mixerRecipeEl.textContent = `Лат: ${lMeta.name}  |  Кир: ${cMeta.name}  |  Mono: ${mMeta.name}  |  Трек Кир: ${pg.cyrTrack}`;
+        activeSpec = {
+          latCls: pg.mixerLat, cyrCls: pg.mixerCyr, monoCls: pg.mixerMono,
+          latScale: lMeta.fsScale || 0.95, cyrScale: cMeta.fsScale || 0.95,
+          latFixedW: lMeta.fixedWeight || null, cyrFixedW: cMeta.fixedWeight || null
+        };
+        const targetDesigns = state.mixerScope === 'all4' ? DESIGNS : [getDesignMeta(state.designNum)];
+        const fmtMode = state.mixerScope === 'all4' ? 'big' : 'all4';
+        targetDesigns.forEach(item => {
+          const tape = pg.cardTapes[item.num] || pg.globalTape;
+          const card = document.createElement('article');
+          card.className = `card ${tape}`;
+          card.dataset.num = item.num;
+          const swatches = TAPES.map(t => `<button type="button" class="swatch ${t.cls === tape ? 'active' : ''}" data-tape="${t.cls}" title="${t.title}" style="background:${t.bg};color:${t.fg};${t.dashed ? 'border-style:dashed;' : ''}">A</button>`).join('');
+          card.innerHTML = `
+            <div class="card-head">
+              <div class="card-head-left">
+                <div class="card-title-row">
+                  <span class="card-num">Поз. ${item.num}</span>
+                  <h2 class="card-name">${esc(item.name)}</h2>
+                  <span class="card-cat">Миксер Лат ≠ Кир</span>
+                </div>
+                <div class="card-desc">Лат: ${esc(lMeta.name)} · Кир: ${esc(cMeta.name)} · Mono: ${esc(mMeta.name)}</div>
+              </div>
+            </div>
+            <div class="card-body">${renderFormatsFor(item, fmtMode)}</div>
+            <div class="card-foot">
+              <span class="card-font-label">Лат≠Кир: ${esc(lMeta.name)} / ${esc(cMeta.name)}</span>
+              <div class="tape-picker">${swatches}</div>
+            </div>`;
+          frag.appendChild(card);
+        });
+      } else {
+        const activeDesign = getDesignMeta(state.designNum);
+        const list = LAB_FONTS.filter(f => state.category === 'all' ? true : state.category === 'fav' ? pg.favs.has(f.id) : f.cat === state.category);
+        if (!list.length) {
+          cardsRoot.innerHTML = `<div class="empty-state">На листе #${esc(activeDesign.num)} шрифты пока не отмечены. Нажмите <strong>☆</strong> на понравившихся карточках.</div>`;
+          return;
+        }
+        list.forEach(f => {
+          const tape = pg.cardTapes[f.id] || pg.globalTape;
+          const isFav = pg.favs.has(f.id);
+          const monoCls = pg.monoOverride === 'auto' ? f.mono : pg.monoOverride;
+          activeSpec = {
+            latCls: f.cls, cyrCls: f.cls, monoCls,
+            latScale: f.fsScale || 0.96, cyrScale: f.fsScale || 0.96,
+            latFixedW: f.fixedWeight || null, cyrFixedW: f.fixedWeight || null
+          };
+          const card = document.createElement('article');
+          card.className = `card ${tape}${isFav ? ' is-fav' : ''}`;
+          card.dataset.num = f.id;
+          const swatches = TAPES.map(t => `<button type="button" class="swatch ${t.cls === tape ? 'active' : ''}" data-tape="${t.cls}" title="${t.title}" style="background:${t.bg};color:${t.fg};${t.dashed ? 'border-style:dashed;' : ''}">A</button>`).join('');
+          card.innerHTML = `
+            <div class="card-head">
+              <div class="card-head-left">
+                <div class="card-title-row">
+                  <span class="card-num">Поз. ${f.id}</span>
+                  <h2 class="card-name">${esc(f.name)}</h2>
+                  <span class="card-cat">${FONT_CAT_LABELS[f.cat]} · макет #${activeDesign.num}</span>
+                </div>
+                <div class="card-desc">${esc(f.note)}</div>
+              </div>
+              <button type="button" class="fav-btn ${isFav ? 'active' : ''}" data-fav="${f.id}" aria-label="В избранное ${f.id}" aria-pressed="${isFav}">${isFav ? '★' : '☆'}</button>
+            </div>
+            <div class="card-body">${renderFormatsFor(activeDesign, state.format)}</div>
+            <div class="card-foot">
+              <span class="card-font-label">${esc(f.name)} + ${esc((ALL_FONT_META[monoCls]||{}).name||monoCls)}</span>
+              <div class="tape-picker">${swatches}</div>
+            </div>`;
+          frag.appendChild(card);
+        });
+      }
+
+      cardsRoot.innerHTML = '';
+      cardsRoot.appendChild(frag);
+      applyScale();
+      fitAllText();
+    }
+
+    const clearActive = sel => document.querySelectorAll(sel).forEach(el => el.classList.remove('active'));
+
+    function sortFontIds(set) {
+      return [...set].sort((a, b) => Number(a.slice(1)) - Number(b.slice(1)));
+    }
+    function buildSingleDesignText(num) {
+      const d = getDesignMeta(num);
+      const p = state.pages[num];
+      const ids = sortFontIds(p.favs);
+      const note = p.comment.trim();
+      const hasData = ids.length > 0 || note.length > 0 || Boolean(p.skipped);
+      const lines = [`[#${d.num} — ${d.name}]`];
+      const params = [];
+      if (p.cyrTrack !== 0) params.push(`трек Кир ${p.cyrTrack}`);
+      if (p.latCase !== 'auto') params.push(`регистр Лат ${p.latCase}`);
+      if (p.weightOverride !== 'auto') params.push(`вес ${p.weightOverride}`);
+      if (p.monoOverride !== 'auto') params.push(`mono ${(ALL_FONT_META[p.monoOverride] || {}).name || p.monoOverride}`);
+      if (params.length) lines.push(`Параметры: ${params.join(' | ')}`);
+      if (p.skipped) {
+        lines.push('- ПРОПУЩЕН (не понравился макет)');
+      } else if (ids.length) {
+        ids.forEach(id => {
+          const f = LAB_FONTS.find(x => x.id === id);
+          lines.push(f ? `- ${id} — ${f.name}` : `- ${id}`);
+        });
+      } else if (note) {
+        lines.push('- (шрифты не выбраны)');
+      }
+      if (note) lines.push(`Комментарий: ${note}`);
+      return { hasData, favCount: ids.length, text: lines.join('\n') };
+    }
+    function buildBatchText() {
+      const blocks = [];
+      let totalFavs = 0;
+      DESIGN_ORDER.forEach(num => {
+        const res = buildSingleDesignText(num);
+        if (res.hasData) {
+          blocks.push(res.text);
+          totalFavs += res.favCount;
+        }
+      });
+      const head = `Подбор шрифтов по стилям (${blocks.length} из ${DESIGN_ORDER.length}):`;
+      return { count: blocks.length, totalFavs, text: blocks.length ? `${head}\n\n${blocks.join('\n\n')}` : '' };
+    }
+    function fallbackExecCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.cssText = 'position:fixed;top:0;left:0;width:2em;height:2em;opacity:0.01;font-size:16px;';
+      document.body.appendChild(ta);
+      let ok = false;
+      try { ta.focus(); ta.select(); ta.setSelectionRange(0, text.length); ok = Boolean(document.execCommand && document.execCommand('copy')); }
+      catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+    async function copyText(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        try { await navigator.clipboard.writeText(text); return true; } catch (e) {}
+      }
+      return fallbackExecCopy(text);
+    }
+    async function handleCopy(btn, text, okLabel, kind = 'batch', scrollBoxOnFallback = false) {
+      lastCopyKind = kind;
+      if (copyResetTimer) { clearTimeout(copyResetTimer); copyResetTimer = null; }
+      copyFallbackText.value = text;
+      const copied = await copyText(text);
+      if (copied) {
+        copyFallbackBox.hidden = true;
+        btn.classList.add('copied');
+        const prev = btn.textContent;
+        btn.textContent = okLabel;
+        copyResetTimer = setTimeout(() => { btn.classList.remove('copied'); syncCopyButtons(); if (btn === copyMixerBtn) btn.textContent = prev; }, 1800);
+      } else {
+        copyFallbackBox.hidden = false;
+        btn.classList.remove('copied');
+        btn.textContent = 'Текст открыт выше ↑';
+        if (scrollBoxOnFallback && typeof copyFallbackBox.scrollIntoView === 'function') {
+          copyFallbackBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+        try { copyFallbackText.focus(); copyFallbackText.select(); copyFallbackText.setSelectionRange(0, text.length); } catch (e) {}
+      }
+    }
+    function syncCopyBoxIfOpen() {
+      if (copyFallbackBox.hidden) return;
+      if (lastCopyKind === 'mixer') {
+        copyFallbackText.value = mixerRecipeText();
+      } else if (lastCopyKind === 'single') {
+        const res = buildSingleDesignText(state.designNum);
+        if (!res.hasData) { copyFallbackBox.hidden = true; copyFallbackText.value = ''; }
+        else copyFallbackText.value = res.text;
+      } else {
+        const res = buildBatchText();
+        if (!res.count) { copyFallbackBox.hidden = true; copyFallbackText.value = ''; }
+        else copyFallbackText.value = res.text;
+      }
+    }
+    function triggerBatchCopy(btn, fromBottom) {
+      const res = buildBatchText();
+      if (!res.count) {
+        copyFallbackBox.hidden = true;
+        btn.textContent = 'Сначала отметьте ★ или напишите заметку';
+        copyResetTimer = setTimeout(syncCopyButtons, 1500);
+        return;
+      }
+      handleCopy(btn, res.text, `Скопировано (${res.count} ст.)`, 'batch', fromBottom);
+    }
+    function triggerSingleCopy(btn, fromBottom) {
+      const res = buildSingleDesignText(state.designNum);
+      if (!res.hasData) {
+        copyFallbackBox.hidden = true;
+        btn.textContent = 'На листе пусто';
+        copyResetTimer = setTimeout(syncCopyButtons, 1400);
+        return;
+      }
+      handleCopy(btn, res.text, `Скопирован #${state.designNum}`, 'single', fromBottom);
+    }
+
+    copyFavBtn.addEventListener('click', () => triggerBatchCopy(copyFavBtn, false));
+    copyBatchBottomBtn.addEventListener('click', () => triggerBatchCopy(copyBatchBottomBtn, true));
+    copyCurrentBtn.addEventListener('click', () => triggerSingleCopy(copyCurrentBtn, false));
+    copyCurrentBottomBtn.addEventListener('click', () => triggerSingleCopy(copyCurrentBottomBtn, true));
+    copyMixerBtn.addEventListener('click', () => {
+      handleCopy(copyMixerBtn, mixerRecipeText(), 'Рецепт скопирован', 'mixer', false);
+    });
+    addMixerNoteBtn.addEventListener('click', () => {
+      const pg = curPage();
+      const lName = (ALL_FONT_META[pg.mixerLat] || {}).name || pg.mixerLat;
+      const cName = (ALL_FONT_META[pg.mixerCyr] || {}).name || pg.mixerCyr;
+      const mName = (ALL_FONT_META[pg.mixerMono] || {}).name || pg.mixerMono;
+      const extras = [];
+      if (pg.cyrTrack !== 0) extras.push(`трек Кир ${pg.cyrTrack}`);
+      if (pg.latCase !== 'auto') extras.push(`Лат ${pg.latCase}`);
+      const line = `Микс: Лат ${lName} / Кир ${cName} / Mono ${mName}` + (extras.length ? ` (${extras.join(', ')})` : '');
+      setCommentValue((pg.comment.trim() ? `${pg.comment.trim()}\n${line}` : line));
+      savePages();
+      renderDesignTabs();
+      renderPageBanner();
+      syncCopyButtons();
+      syncCopyBoxIfOpen();
+      const prev = addMixerNoteBtn.textContent;
+      addMixerNoteBtn.classList.add('copied');
+      addMixerNoteBtn.textContent = 'Добавлено в заметку';
+      setTimeout(() => { addMixerNoteBtn.classList.remove('copied'); addMixerNoteBtn.textContent = prev; }, 1400);
+    });
+    copySelectBtn.addEventListener('click', () => {
+      const ok = fallbackExecCopy(copyFallbackText.value);
+      try { copyFallbackText.focus(); copyFallbackText.select(); copyFallbackText.setSelectionRange(0, copyFallbackText.value.length); } catch (e) {}
+      if (ok) {
+        copySelectBtn.classList.add('copied');
+        copySelectBtn.textContent = 'Скопировано';
+        setTimeout(() => { copySelectBtn.classList.remove('copied'); copySelectBtn.textContent = 'Выделить и копировать'; }, 1600);
+      }
+    });
+    copyCloseBtn.addEventListener('click', () => { copyFallbackBox.hidden = true; syncCopyButtons(); });
+
+    filterPills.addEventListener('click', e => {
+      const btn = e.target.closest('button[data-cat]');
+      if (!btn) return;
+      state.category = btn.dataset.cat;
+      renderFilters(); renderCards();
+    });
+
+    function toggleSkipCurrent() {
+      const p = curPage();
+      if (p.skipped) {
+        p.skipped = false;
+        savePages();
+        renderDesignTabs();
+        renderPageBanner();
+        renderFilters();
+        syncCopyBoxIfOpen();
+        return;
+      }
+      p.skipped = true;
+      p.favs.clear();
+      savePages();
+      const curIdx = DESIGN_ORDER.indexOf(state.designNum);
+      let nextUndone = null;
+      for (let i = 1; i < DESIGN_ORDER.length; i++) {
+        const cand = DESIGN_ORDER[(curIdx + i) % DESIGN_ORDER.length];
+        if (!isPageDone(cand)) { nextUndone = cand; break; }
+      }
+      if (nextUndone) {
+        switchDesign(nextUndone, true);
+      } else {
+        if (state.category === 'fav') state.category = 'all';
+        renderDesignTabs();
+        renderPageBanner();
+        renderFilters();
+        renderCards();
+        syncCopyBoxIfOpen();
+      }
+    }
+    if (skipPageBtn) skipPageBtn.addEventListener('click', toggleSkipCurrent);
+    if (skipPageBottomBtn) skipPageBottomBtn.addEventListener('click', toggleSkipCurrent);
+
+    designControls.addEventListener('click', e => {
+      const btn = e.target.closest('button[data-design]');
+      if (!btn) return;
+      switchDesign(btn.dataset.design, false);
+    });
+
+    document.querySelector('.lab-bar').addEventListener('click', e => {
+      const btn = e.target.closest('button');
+      if (!btn) return;
+      if (btn.closest('#lab-mode-controls')) {
+        state.labMode = btn.dataset.labmode;
+        clearActive('#lab-mode-controls button'); btn.classList.add('active');
+        renderCards();
+      }
+    });
+
+    document.addEventListener('click', e => {
+      const stepBtn = e.target.closest('button[data-step]');
+      if (!stepBtn) return;
+      const step = parseInt(stepBtn.dataset.step, 10);
+      const curIdx = DESIGN_ORDER.indexOf(state.designNum);
+      const nextIdx = (curIdx + step + DESIGN_ORDER.length) % DESIGN_ORDER.length;
+      switchDesign(DESIGN_ORDER[nextIdx], Boolean(stepBtn.closest('#design-comment-box')));
+    });
+
+    resetPageBtn.addEventListener('click', () => {
+      if (!resetArmed) {
+        resetArmed = true;
+        resetPageBtn.classList.add('danger-arm');
+        resetPageBtn.textContent = 'Точно очистить #' + state.designNum + '?';
+        resetArmTimer = setTimeout(disarmReset, 3200);
+        return;
+      }
+      state.pages[state.designNum] = createPage(state.designNum, false);
+      savePages();
+      disarmReset();
+      if (state.category === 'fav') state.category = 'all';
+      syncPageControls();
+      renderDesignTabs();
+      renderPageBanner();
+      renderFilters();
+      renderCards();
+      syncCopyBoxIfOpen();
+    });
+
+    function setCommentValue(val, sourceEl = null) {
+      const next = String(val).slice(0, 600);
+      curPage().comment = next;
+      if (sourceEl !== designCommentTop && designCommentTop.value !== next) designCommentTop.value = next;
+      if (sourceEl !== designComment && designComment.value !== next) designComment.value = next;
+    }
+    function handleCommentInput(el) {
+      setCommentValue(el.value, el);
+      savePages();
+      renderDesignTabs();
+      renderPageBanner();
+      syncCopyButtons();
+      syncCopyBoxIfOpen();
+    }
+    designCommentTop.addEventListener('input', () => handleCommentInput(designCommentTop));
+    designComment.addEventListener('input', () => handleCommentInput(designComment));
+
+    selLat.addEventListener('change', () => { curPage().mixerLat = selLat.value; savePages(); renderCards(); syncCopyBoxIfOpen(); });
+    selCyr.addEventListener('change', () => { curPage().mixerCyr = selCyr.value; savePages(); renderCards(); syncCopyBoxIfOpen(); });
+    selMono.addEventListener('change', () => { curPage().mixerMono = selMono.value; savePages(); renderCards(); syncCopyBoxIfOpen(); });
+    selMixerScope.addEventListener('change', () => { state.mixerScope = selMixerScope.value; renderCards(); });
+
+    drawer.addEventListener('click', e => {
+      const btn = e.target.closest('button');
+      if (!btn) return;
+      const pg = curPage();
+      if (btn.closest('#theme-controls')) { applyTheme(btn.dataset.themeChoice); }
+      else if (btn.closest('#format-controls')) { state.format = btn.dataset.format; clearActive('#format-controls button'); btn.classList.add('active'); updateSummary(); renderCards(); }
+      else if (btn.closest('#latcase-controls')) { pg.latCase = btn.dataset.latcase; savePages(); clearActive('#latcase-controls button'); btn.classList.add('active'); renderCards(); syncCopyBoxIfOpen(); }
+      else if (btn.closest('#cyrtrack-controls')) { pg.cyrTrack = parseFloat(btn.dataset.cyrtrack); savePages(); clearActive('#cyrtrack-controls button'); btn.classList.add('active'); renderCards(); syncCopyBoxIfOpen(); }
+      else if (btn.closest('#weight-controls')) { pg.weightOverride = btn.dataset.weight; savePages(); clearActive('#weight-controls button'); btn.classList.add('active'); renderCards(); syncCopyBoxIfOpen(); }
+      else if (btn.closest('#mono-controls')) { pg.monoOverride = btn.dataset.mono; savePages(); clearActive('#mono-controls button'); btn.classList.add('active'); renderCards(); syncCopyBoxIfOpen(); }
+      else if (btn.closest('#mode-controls')) { state.mode = btn.dataset.mode; clearActive('#mode-controls button'); btn.classList.add('active'); updateSummary(); renderCards(); }
+      else if (btn.closest('#qr-controls')) { state.qrMode = btn.dataset.qr; clearActive('#qr-controls button'); btn.classList.add('active'); renderCards(); }
+      else if (btn.closest('#scale-controls')) { const raw = btn.dataset.scale; state.scale = raw === 'auto' ? 'auto' : parseFloat(raw); clearActive('#scale-controls button'); btn.classList.add('active'); updateSummary(); applyScale(); }
+      else if (btn.closest('#global-tape-controls')) { const tape = btn.dataset.tape; pg.globalTape = tape; clearActive('#global-tape-controls .swatch'); btn.classList.add('active'); LAB_FONTS.forEach(f => { pg.cardTapes[f.id] = tape; }); DESIGNS.forEach(d => { pg.cardTapes[d.num] = tape; }); savePages(); renderCards(); }
+      else if (btn.closest('#preset-controls')) { const p = PRESETS[btn.dataset.preset]; if (!p) return; clearActive('#preset-controls button'); btn.classList.add('active'); state.item = p.item; state.specLat = p.specLat; state.specCyr = p.specCyr; state.customSpec = null; state.num = p.num; inItem.value = p.item; inSpec.value = p.specLat; inNum.value = p.num; renderCards(); }
+      else if (btn.id === 'toggle-guides') { state.guidesOn = !state.guidesOn; btn.classList.toggle('active', state.guidesOn); document.documentElement.style.setProperty('--guide-opacity', state.guidesOn ? '1' : '0'); }
+    });
+
+    inItem.addEventListener('input', () => { state.item = inItem.value; clearActive('#preset-controls button'); renderCards(); });
+    inSpec.addEventListener('input', () => { state.customSpec = inSpec.value; clearActive('#preset-controls button'); renderCards(); });
+    inNum.addEventListener('input', () => { state.num = inNum.value; clearActive('#preset-controls button'); renderCards(); });
+
+    cardsRoot.addEventListener('click', e => {
+      const pg = curPage();
+      const fav = e.target.closest('.fav-btn');
+      if (fav) {
+        const id = fav.dataset.fav;
+        if (pg.favs.has(id)) pg.favs.delete(id);
+        else { pg.favs.add(id); pg.skipped = false; }
+        savePages();
+        const card = fav.closest('.card'), active = pg.favs.has(id);
+        fav.classList.toggle('active', active); fav.setAttribute('aria-pressed', String(active)); fav.textContent = active ? '★' : '☆';
+        card.classList.toggle('is-fav', active);
+        renderDesignTabs();
+        renderPageBanner();
+        renderFilters();
+        syncCopyBoxIfOpen();
+        if (state.category === 'fav') renderCards();
+        return;
+      }
+      const sw = e.target.closest('.tape-picker .swatch');
+      if (sw) {
+        const card = sw.closest('.card'), tape = sw.dataset.tape;
+        pg.cardTapes[card.dataset.num] = tape;
+        savePages();
+        TAPES.forEach(t => card.classList.remove(t.cls));
+        card.classList.add(tape);
+        card.querySelectorAll('.tape-picker .swatch').forEach(b => b.classList.remove('active'));
+        sw.classList.add('active');
+      }
+    });
+
+    syncPageControls();
+    renderDesignTabs();
+    renderPageBanner();
+    renderFilters();
+    updateSummary();
+    renderCards();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAllText);
+    window.addEventListener('load', fitAllText);
+  </script>
+</body>
+</html>
